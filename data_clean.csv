@@ -1,0 +1,1270 @@
+voyage_id,departure_date,month,season,port,vessel_type,destination,design_deadweight_t,cargo_loaded_t,load_factor,sea_level_m,low_water_month,trains_arrived_that_day,train_group,storm_days_prev7,containers_waiting,wait_hours,wait_over_48h
+V00001,2023-01-02,2023-01-01,winter,Kuryk,ferry,Alat,6890.0,1367.9,0.1985,-28.37,False,1,0-2 trains,0,98,30.2,False
+V00002,2023-01-04,2023-01-01,winter,Kuryk,ferry,Alat,5470.0,1134.1,0.2073,-28.37,False,0,0-2 trains,0,81,53.1,True
+V00003,2023-01-04,2023-01-01,winter,Aktau,dry cargo,Alat,3840.0,3080.7,0.8023,-28.37,False,1,0-2 trains,0,300,47.1,False
+V00004,2023-01-05,2023-01-01,winter,Kuryk,ferry,Turkmenbashi,6870.0,1532.2,0.223,-28.37,False,3,3+ trains,0,109,8.4,False
+V00005,2023-01-06,2023-01-01,winter,Kuryk,ferry,Turkmenbashi,7770.0,4001.1,0.5149,-28.37,False,1,0-2 trains,0,286,,
+V00006,2023-01-08,2023-01-01,winter,Aktau,container,Alat,4230.0,3526.5,0.8337,-28.37,False,0,0-2 trains,0,490,,
+V00007,2023-01-10,2023-01-01,winter,Kuryk,ferry,Turkmenbashi,4530.0,4056.8,0.8955,-28.37,False,0,0-2 trains,0,290,70.9,True
+V00008,2023-01-13,2023-01-01,winter,Aktau,container,Alat,4320.0,3737.5,0.8652,-28.37,False,2,0-2 trains,1,1086,151.5,True
+V00009,2023-01-16,2023-01-01,winter,Aktau,container,Alat,4320.0,3530.0,0.8171,-28.37,False,1,0-2 trains,1,1751,158.7,True
+V00010,2023-01-19,2023-01-01,winter,Kuryk,ferry,Alat,6760.0,6315.3,0.9342,-28.37,False,0,0-2 trains,2,611,154.5,True
+V00011,2023-01-20,2023-01-01,winter,Aktau,container,Alat,5600.0,4979.8,0.8892,-28.37,False,1,0-2 trains,1,1307,173.4,True
+V00012,2023-01-20,2023-01-01,winter,Aktau,container,Turkmenbashi,4520.0,3817.6,0.8446,-28.37,False,1,0-2 trains,1,951,143.8,True
+V00013,2023-01-20,2023-01-01,winter,Aktau,container,Alat,5850.0,5472.4,0.9355,-28.37,False,1,0-2 trains,1,1698,197.0,True
+V00014,2023-01-23,2023-01-01,winter,Aktau,dry cargo,Alat,6460.0,5353.7,0.8287,-28.37,False,2,0-2 trains,1,1055,198.1,True
+V00015,2023-01-23,2023-01-01,winter,Kuryk,ferry,Alat,6700.0,5838.7,0.8714,-28.37,False,1,0-2 trains,0,669,99.8,True
+V00016,2023-01-25,2023-01-01,winter,Aktau,container,Alat,4040.0,3279.6,0.8118,-28.37,False,3,3+ trains,2,1226,201.5,True
+V00017,2023-01-25,2023-01-01,winter,Kuryk,ferry,Alat,5870.0,5179.5,0.8824,-28.37,False,1,0-2 trains,0,370,59.8,True
+V00018,2023-01-27,2023-01-01,winter,Aktau,dry cargo,Alat,5130.0,4478.2,0.8729,-28.37,False,5,3+ trains,1,1945,167.8,True
+V00019,2023-01-28,2023-01-01,winter,Aktau,ferry,Turkmenbashi,5180.0,4682.8,0.904,-28.37,False,0,0-2 trains,1,1626,120.8,True
+V00020,2023-01-29,2023-01-01,winter,Kuryk,ferry,Alat,7270.0,4349.1,0.5982,-28.37,False,1,0-2 trains,2,311,29.9,False
+V00021,2023-02-01,2023-02-01,winter,Aktau,container,Alat,5960.0,4724.8,0.7928,-28.37,False,1,0-2 trains,0,2194,199.5,True
+V00022,2023-02-02,2023-02-01,winter,Kuryk,ferry,Alat,7280.0,6166.9,0.8471,-28.37,False,0,0-2 trains,3,440,63.7,True
+V00023,2023-02-05,2023-02-01,winter,Aktau,dry cargo,Alat,4020.0,3319.7,0.8258,-28.37,False,2,0-2 trains,1,2253,263.0,True
+V00024,2023-02-06,2023-02-01,winter,Kuryk,dry cargo,Alat,4870.0,1423.5,0.2923,-28.37,False,4,3+ trains,1,286,32.1,False
+V00025,2023-02-07,2023-02-01,winter,Aktau,dry cargo,Alat,3930.0,3286.9,0.8364,-28.37,False,3,3+ trains,1,2485,311.7,True
+V00026,2023-02-10,2023-02-01,winter,Kuryk,ferry,Alat,4890.0,4241.5,0.8674,-28.37,False,6,3+ trains,0,1209,116.6,True
+V00027,2023-02-10,2023-02-01,winter,Kuryk,ferry,Alat,5950.0,5133.4,0.8628,-28.37,False,6,3+ trains,0,906,71.5,True
+V00028,2023-02-11,2023-02-01,winter,Aktau,dry cargo,Alat,5650.0,4750.2,0.8407,-28.37,False,1,0-2 trains,0,2437,374.1,True
+V00029,2023-02-11,2023-02-01,winter,Aktau,ferry,Alat,6490.0,5364.9,0.8266,-28.37,False,1,0-2 trains,0,2010,333.4,True
+V00030,2023-02-13,2023-02-01,winter,Aktau,ferry,Alat,5310.0,4679.5,0.8813,-28.37,False,1,0-2 trains,0,1714,343.9,True
+V00031,2023-02-13,2023-02-01,winter,Aktau,container,Turkmenbashi,6100.0,5632.3,0.9233,-28.37,False,1,0-2 trains,0,1380,305.8,True
+V00032,2023-02-16,2023-02-01,winter,Aktau,container,Alat,6500.0,5900.5,0.9078,-28.37,False,0,0-2 trains,0,1246,313.8,True
+V00033,2023-02-17,2023-02-01,winter,Aktau,dry cargo,Turkmenbashi,5700.0,4571.8,0.8021,-28.37,False,0,0-2 trains,0,,263.4,True
+V00034,2023-02-17,2023-02-01,winter,Aktau,dry cargo,Alat,6900.0,5405.7,0.7834,-28.37,False,0,0-2 trains,0,498,145.0,True
+V00035,2023-02-17,2023-02-01,winter,Kuryk,ferry,Turkmenbashi,7760.0,6546.6,0.8436,-28.37,False,2,0-2 trains,2,1141,172.9,True
+V00036,2023-02-18,2023-02-01,winter,Kuryk,ferry,Alat,5630.0,5371.0,0.954,-28.37,False,3,3+ trains,2,1043,144.9,True
+V00037,2023-02-19,2023-02-01,winter,Aktau,dry cargo,Turkmenbashi,6000.0,5101.3,0.8502,-28.37,False,,,0,627,69.6,True
+V00038,2023-02-21,2023-02-01,winter,Kuryk,ferry,Alat,6760.0,6298.3,0.9317,-28.37,False,1,0-2 trains,2,872,,
+V00039,2023-02-23,2023-02-01,winter,Aktau,ferry,Turkmenbashi,4830.0,4128.6,0.8548,-28.37,False,2,0-2 trains,0,1143,112.5,True
+V00040,2023-02-25,2023-02-01,winter,Kuryk,ferry,Alat,6170.0,4033.3,0.6537,-28.37,False,2,0-2 trains,2,288,75.5,True
+V00041,2023-02-25,2023-02-01,winter,Kuryk,dry cargo,Turkmenbashi,6630.0,5397.5,0.8141,-28.37,False,2,0-2 trains,2,769,156.0,True
+V00042,2023-02-25,2023-02-01,winter,Aktau,container,Alat,5770.0,5191.7,0.8998,-28.37,False,2,0-2 trains,0,1172,135.1,True
+V00043,2023-02-25,2023-02-01,winter,Aktau,container,Turkmenbashi,5140.0,4054.0,0.7887,-28.37,False,2,0-2 trains,0,508,56.0,True
+V00044,2023-02-25,2023-02-01,winter,Aktau,dry cargo,Turkmenbashi,5310.0,4099.5,0.772,-28.37,False,2,0-2 trains,0,801,87.8,True
+V00045,2023-02-26,2023-02-01,winter,Aktau,ferry,Alat,7340.0,6001.1,0.8176,-28.37,False,2,0-2 trains,0,429,21.7,False
+V00046,2023-02-27,2023-02-01,winter,Kuryk,ferry,Alat,6820.0,2896.5,0.4247,-28.37,False,2,0-2 trains,2,311,49.8,True
+V00047,2023-03-02,2023-03-01,spring,Aktau,ferry,Turkmenbashi,4610.0,4163.3,0.9031,-28.32,False,1,0-2 trains,1,297,,
+V00048,2023-03-03,2023-03-01,spring,Aktau,ferry,Alat,4910.0,4518.9,0.9203,-28.32,False,7,3+ trains,1,726,29.5,False
+V00049,2023-03-03,2023-03-01,spring,Kuryk,ferry,Alat,6440.0,4786.2,0.7432,-28.32,False,1,0-2 trains,1,342,73.8,True
+V00050,2023-03-04,2023-03-01,spring,Aktau,ferry,Turkmenbashi,7750.0,5646.8,0.7286,-28.32,False,0,0-2 trains,1,403,40.2,False
+V00051,2023-03-04,2023-03-01,spring,Kuryk,dry cargo,Alat,5520.0,1389.1,0.2516,-28.32,False,1,0-2 trains,0,99,27.3,False
+V00052,2023-03-05,2023-03-01,spring,Kuryk,ferry,Turkmenbashi,5640.0,1696.6,0.3008,-28.32,False,0,0-2 trains,0,121,,
+V00053,2023-03-07,2023-03-01,spring,Aktau,dry cargo,Alat,3570.0,2960.6,0.8293,-28.32,False,3,3+ trains,1,654,56.4,True
+V00054,2023-03-07,2023-03-01,spring,Aktau,dry cargo,Alat,6030.0,5563.4,0.9226,-28.32,False,3,3+ trains,1,442,42.7,False
+V00055,2023-03-10,2023-03-01,spring,Kuryk,ferry,Alat,7020.0,6748.4,0.9613,-28.32,False,2,0-2 trains,0,528,48.4,True
+V00056,2023-03-10,2023-03-01,spring,Aktau,container,Alat,4370.0,4105.5,0.9395,-28.32,False,2,0-2 trains,2,606,61.9,True
+V00057,2023-03-10,2023-03-01,spring,Aktau,dry cargo,Alat,4530.0,3804.3,0.8398,-28.32,False,2,0-2 trains,2,666,,
+V00058,2023-03-11,2023-03-01,spring,Kuryk,dry cargo,Alat,4590.0,3872.6,0.8437,-28.32,False,2,0-2 trains,0,350,29.5,False
+V00059,2023-03-11,2023-03-01,spring,Aktau,ferry,Alat,7120.0,215.6,0.0303,-28.32,False,2,0-2 trains,2,114,,
+V00060,2023-03-11,2023-03-01,spring,Aktau,dry cargo,Alat,4710.0,4168.0,0.8849,-28.32,False,2,0-2 trains,2,411,44.6,False
+V00061,2023-03-12,2023-03-01,spring,Kuryk,ferry,Alat,4780.0,1021.0,0.2136,-28.32,False,0,0-2 trains,0,73,44.8,False
+V00062,2023-03-12,2023-03-01,spring,Aktau,dry cargo,Alat,6160.0,5321.9,0.8639,-28.32,False,2,0-2 trains,2,423,22.0,False
+V00063,2023-03-17,2023-03-01,spring,Aktau,dry cargo,Alat,6020.0,4994.4,0.8296,-28.32,False,2,0-2 trains,1,735,92.0,True
+V00064,2023-03-17,2023-03-01,spring,Aktau,dry cargo,Alat,6640.0,5702.7,0.8588,-28.32,False,2,0-2 trains,1,474,47.5,False
+V00065,2023-03-19,2023-03-01,spring,Aktau,ferry,Alat,7290.0,5582.7,0.7658,-28.32,False,1,0-2 trains,1,399,31.2,False
+V00066,2023-03-21,2023-03-01,spring,Aktau,container,Alat,5540.0,3921.3,0.7078,-28.32,False,1,0-2 trains,1,280,29.3,False
+V00067,2023-03-26,2023-03-01,spring,Kuryk,ferry,Alat,7510.0,7064.6,0.9407,-28.32,False,0,0-2 trains,0,1609,292.4,True
+V00068,2023-03-26,2023-03-01,spring,Kuryk,dry cargo,Alat,3900.0,3462.2,0.8877,-28.32,False,0,0-2 trains,0,1104,242.4,True
+V00069,2023-03-28,2023-03-01,spring,Aktau,container,Alat,4140.0,3918.4,0.9465,-28.32,False,0,0-2 trains,2,1297,134.1,True
+V00070,2023-03-29,2023-03-01,spring,Aktau,container,Alat,5920.0,5467.3,0.9235,-28.32,False,2,0-2 trains,2,1217,101.5,True
+V00071,2023-03-29,2023-03-01,spring,Kuryk,ferry,Alat,7370.0,6146.9,0.834,-28.32,False,,,0,1115,281.0,True
+V00072,2023-03-30,2023-03-01,spring,Aktau,dry cargo,Alat,4710.0,4065.0,0.8631,-28.32,False,1,0-2 trains,1,827,99.7,True
+V00073,2023-03-30,2023-03-01,spring,Aktau,dry cargo,Turkmenbashi,3360.0,2951.5,0.8784,-28.32,False,1,0-2 trains,1,537,95.8,True
+V00074,2023-03-30,2023-03-01,spring,Kuryk,dry cargo,Alat,6840.0,5099.7,0.7456,-28.32,False,0,0-2 trains,0,364,81.4,True
+V00075,2023-03-30,2023-03-01,spring,Kuryk,ferry,Turkmenbashi,4750.0,4370.1,0.92,-28.32,False,0,0-2 trains,0,676,183.3,True
+V00076,2023-04-02,2023-04-01,spring,Kuryk,ferry,Alat,6220.0,4297.6,0.6909,-28.287,False,2,0-2 trains,0,307,,
+V00077,2023-04-05,2023-04-01,spring,Aktau,container,Alat,4530.0,3825.3,0.8444,-28.287,False,1,0-2 trains,1,1176,195.0,True
+V00078,2023-04-06,2023-04-01,spring,Aktau,dry cargo,Alat,4480.0,3987.3,0.89,-28.287,False,1,0-2 trains,1,1004,163.0,True
+V00079,2023-04-07,2023-04-01,spring,Aktau,container,Alat,4030.0,3372.2,0.8368,-28.287,False,1,0-2 trains,1,911,181.8,True
+V00080,2023-04-07,2023-04-01,spring,Aktau,dry cargo,Alat,3250.0,2815.8,0.8664,-28.287,False,1,0-2 trains,1,670,149.9,True
+V00081,2023-04-10,2023-04-01,spring,Aktau,ferry,Alat,6300.0,5859.2,0.93,-28.287,False,4,3+ trains,1,1249,163.3,True
+V00082,2023-04-11,2023-04-01,spring,Aktau,container,Alat,4180.0,3889.6,0.9305,-28.287,False,1,0-2 trains,0,943,85.9,True
+V00083,2023-04-12,2023-04-01,spring,Kuryk,ferry,Turkmenbashi,7510.0,6676.3,0.889,-28.287,False,0,0-2 trains,0,856,129.6,True
+V00084,2023-04-12,2023-04-01,spring,Aktau,dry cargo,Alat,4750.0,3967.2,0.8352,-28.287,False,0,0-2 trains,0,283,53.3,True
+V00085,2023-04-12,2023-04-01,spring,Aktau,dry cargo,Alat,6120.0,5350.1,0.8742,-28.287,False,0,0-2 trains,0,666,59.3,True
+V00086,2023-04-13,2023-04-01,spring,Kuryk,dry cargo,Alat,3550.0,3130.8,0.8819,-28.287,False,1,0-2 trains,0,379,67.6,True
+V00087,2023-04-14,2023-04-01,spring,Kuryk,ferry,Turkmenbashi,7070.0,3314.8,0.4689,-28.287,False,1,0-2 trains,0,237,74.3,True
+V00088,2023-04-16,2023-04-01,spring,Kuryk,ferry,Turkmenbashi,6300.0,4351.8,0.6908,-28.287,False,2,0-2 trains,0,311,,
+V00089,2023-04-17,2023-04-01,spring,Aktau,dry cargo,Alat,6130.0,5110.1,0.8336,-28.287,False,0,0-2 trains,0,1421,109.7,True
+V00090,2023-04-18,2023-04-01,spring,Aktau,container,Alat,4850.0,4103.2,0.846,-28.287,False,1,0-2 trains,0,1173,124.8,True
+V00091,2023-04-18,2023-04-01,spring,Aktau,container,Turkmenbashi,6280.0,5707.1,0.9088,-28.287,False,1,0-2 trains,0,,111.4,True
+V00092,2023-04-19,2023-04-01,spring,Aktau,container,Alat,5430.0,4612.5,0.8494,-28.287,False,1,0-2 trains,0,553,,
+V00093,2023-04-19,2023-04-01,spring,Aktau,dry cargo,Alat,4140.0,2002.8,0.4838,-28.287,False,1,0-2 trains,0,143,49.4,True
+V00094,2023-04-19,2023-04-01,spring,Kuryk,ferry,Alat,6090.0,3605.9,0.5921,-28.287,False,0,0-2 trains,0,258,39.9,False
+V00095,2023-04-20,2023-04-01,spring,Kuryk,ferry,Alat,6550.0,1293.4,0.1975,-28.287,False,1,0-2 trains,0,92,12.2,False
+V00096,2023-04-21,2023-04-01,spring,Aktau,dry cargo,Alat,3470.0,2894.4,0.8341,-28.287,False,3,3+ trains,1,254,38.6,False
+V00097,2023-04-22,2023-04-01,spring,Aktau,ferry,Alat,6460.0,4900.1,0.7585,-28.287,False,0,0-2 trains,1,350,24.7,False
+V00098,2023-04-25,2023-04-01,spring,Aktau,container,Turkmenbashi,4980.0,2488.2,0.4996,-28.287,False,0,0-2 trains,1,178,33.7,False
+V00099,2023-04-27,2023-04-01,spring,Kuryk,ferry,Alat,7370.0,6375.0,0.865,-28.287,False,1,0-2 trains,1,1233,139.2,True
+V00100,2023-04-28,2023-04-01,spring,Aktau,container,Alat,4370.0,3642.7,0.8336,-28.287,False,4,3+ trains,0,471,46.5,False
+V00101,2023-05-02,2023-05-01,spring,Kuryk,ferry,Alat,4910.0,4543.8,0.9254,-28.187,False,5,3+ trains,0,1667,242.4,True
+V00102,2023-05-02,2023-05-01,spring,Aktau,ferry,Alat,5120.0,4859.2,0.9491,-28.187,False,2,0-2 trains,1,1010,96.0,True
+V00103,2023-05-02,2023-05-01,spring,Kuryk,dry cargo,Alat,5350.0,4819.2,0.9008,-28.187,False,5,3+ trains,0,1430,201.2,True
+V00104,2023-05-04,2023-05-01,spring,Aktau,container,Alat,4870.0,4767.3,0.9789,-28.187,False,1,0-2 trains,1,769,71.4,True
+V00105,2023-05-05,2023-05-01,spring,Aktau,ferry,Alat,7780.0,6001.5,0.7714,-28.187,False,2,0-2 trains,1,520,81.6,True
+V00106,2023-05-06,2023-05-01,spring,Aktau,dry cargo,Alat,4880.0,2394.1,0.4906,-28.187,False,1,0-2 trains,1,171,27.4,False
+V00107,2023-05-07,2023-05-01,spring,Aktau,container,Turkmenbashi,6270.0,4608.8,0.7351,-28.187,False,2,0-2 trains,1,329,18.6,False
+V00108,2023-05-07,2023-05-01,spring,Kuryk,dry cargo,Alat,5760.0,4995.4,0.8673,-28.187,False,1,0-2 trains,0,1447,223.2,True
+V00109,2023-05-08,2023-05-01,spring,Aktau,dry cargo,Alat,6350.0,1216.2,0.1915,-28.187,False,1,0-2 trains,0,87,14.9,False
+V00110,2023-05-09,2023-05-01,spring,Aktau,ferry,Alat,6410.0,1696.4,0.2646,-28.187,False,1,0-2 trains,0,121,10.7,False
+V00111,2023-05-10,2023-05-01,spring,Aktau,ferry,Alat,5460.0,1207.3,0.2211,-28.187,False,1,0-2 trains,0,86,10.6,False
+V00112,2023-05-11,2023-05-01,spring,Kuryk,ferry,Turkmenbashi,5230.0,4951.0,0.9467,-28.187,False,0,0-2 trains,1,1302,262.5,True
+V00113,2023-05-12,2023-05-01,spring,Kuryk,ferry,Alat,6720.0,6289.0,0.9359,-28.187,False,1,0-2 trains,1,1037,242.1,True
+V00114,2023-05-13,2023-05-01,spring,Aktau,container,Alat,6500.0,5228.3,0.8044,-28.187,False,2,0-2 trains,1,373,32.0,False
+V00115,2023-05-16,2023-05-01,spring,Aktau,container,Alat,5990.0,5275.0,0.8806,-28.187,False,1,0-2 trains,1,377,50.9,True
+V00116,2023-05-16,2023-05-01,spring,Aktau,ferry,Alat,6170.0,1699.1,0.2754,-28.187,False,1,0-2 trains,1,121,9.7,False
+V00117,2023-05-17,2023-05-01,spring,Aktau,dry cargo,Alat,3850.0,2689.2,0.6985,-28.187,False,2,0-2 trains,1,192,14.0,False
+V00118,2023-05-19,2023-05-01,spring,Aktau,ferry,Alat,7050.0,5804.0,0.8233,-28.187,False,3,3+ trains,1,415,25.9,False
+V00119,2023-05-19,2023-05-01,spring,Kuryk,dry cargo,Turkmenbashi,6020.0,5448.4,0.905,-28.187,False,0,0-2 trains,1,1870,304.8,True
+V00120,2023-05-24,2023-05-01,spring,Aktau,dry cargo,Alat,5810.0,5113.5,0.8801,-28.187,False,2,0-2 trains,0,396,78.0,True
+V00121,2023-05-24,2023-05-01,spring,Kuryk,dry cargo,Alat,3010.0,2904.0,0.9648,-28.187,False,0,0-2 trains,0,1778,325.4,True
+V00122,2023-05-25,2023-05-01,spring,Kuryk,ferry,Alat,7970.0,6875.7,0.8627,-28.187,False,0,0-2 trains,0,1570,272.3,True
+V00123,2023-05-25,2023-05-01,spring,Aktau,dry cargo,Alat,5900.0,4886.1,0.8282,-28.187,False,3,3+ trains,0,512,26.7,False
+V00124,2023-05-28,2023-05-01,spring,Aktau,container,Turkmenbashi,4960.0,4409.7,0.8891,-28.187,False,0,0-2 trains,0,382,67.6,True
+V00125,2023-05-29,2023-05-01,spring,Kuryk,ferry,Alat,6800.0,6753.1,0.9931,-28.187,False,1,0-2 trains,0,1177,301.9,True
+V00126,2023-05-29,2023-05-01,spring,Kuryk,ferry,Alat,6730.0,5847.1,0.8688,-28.187,False,1,0-2 trains,0,694,266.6,True
+V00127,2023-05-30,2023-05-01,spring,Aktau,dry cargo,Alat,3840.0,3266.4,0.8506,-28.187,False,2,0-2 trains,0,453,50.8,True
+V00128,2023-05-31,2023-05-01,spring,Aktau,dry cargo,Alat,4820.0,4327.1,0.8977,-28.187,False,0,0-2 trains,0,309,48.6,True
+V00129,2023-06-02,2023-06-01,summer,Kuryk,ferry,Turkmenbashi,4900.0,4687.4,0.9566,-28.11,False,3,3+ trains,0,1047,209.9,True
+V00130,2023-06-03,2023-06-01,summer,Kuryk,ferry,Turkmenbashi,7660.0,7181.9,0.9376,-28.11,False,0,0-2 trains,0,796,96.7,True
+V00131,2023-06-03,2023-06-01,summer,Kuryk,ferry,Alat,4840.0,3962.0,0.8186,-28.11,False,0,0-2 trains,0,283,35.6,False
+V00132,2023-06-05,2023-06-01,summer,Aktau,dry cargo,Alat,6760.0,5538.2,0.8193,-28.11,False,3,3+ trains,0,852,74.4,True
+V00133,2023-06-06,2023-06-01,summer,Aktau,dry cargo,Turkmenbashi,3850.0,3323.0,0.8631,-28.11,False,1,0-2 trains,0,554,52.4,True
+V00134,2023-06-08,2023-06-01,summer,Kuryk,ferry,Alat,7870.0,3846.1,0.4887,-28.11,False,0,0-2 trains,0,275,56.5,True
+V00135,2023-06-09,2023-06-01,summer,Aktau,dry cargo,Turkmenbashi,3180.0,2853.1,0.8972,-28.11,False,2,0-2 trains,0,1141,100.8,True
+V00136,2023-06-10,2023-06-01,summer,Aktau,dry cargo,Alat,3600.0,3007.5,0.8354,-28.11,False,0,0-2 trains,0,937,92.2,True
+V00137,2023-06-11,2023-06-01,summer,Kuryk,ferry,Alat,7270.0,1481.3,0.2038,-28.11,False,1,0-2 trains,0,106,26.2,False
+V00138,2023-06-12,2023-06-01,summer,Aktau,container,Alat,4370.0,4128.4,0.9447,-28.11,False,3,3+ trains,0,1168,123.5,True
+V00139,2023-06-14,2023-06-01,summer,Aktau,ferry,Alat,5510.0,5445.6,0.9883,-28.11,False,1,0-2 trains,1,836,79.5,True
+V00140,2023-06-14,2023-06-01,summer,Aktau,container,Alat,6000.0,5949.3,0.9916,-28.11,False,1,0-2 trains,1,1154,140.6,True
+V00141,2023-06-15,2023-06-01,summer,Aktau,ferry,Alat,5950.0,5453.1,0.9165,-28.11,False,1,0-2 trains,1,567,65.0,True
+V00142,2023-06-16,2023-06-01,summer,Aktau,ferry,Alat,6270.0,2488.0,0.3968,-28.11,False,4,3+ trains,1,469,50.9,True
+V00143,2023-06-16,2023-06-01,summer,Aktau,dry cargo,Alat,4030.0,3719.5,0.923,-28.11,False,4,3+ trains,1,406,18.6,False
+V00144,2023-06-16,2023-06-01,summer,Kuryk,ferry,Turkmenbashi,4560.0,4379.5,0.9604,-28.11,False,1,0-2 trains,0,402,97.0,True
+V00145,2023-06-17,2023-06-01,summer,Aktau,container,Alat,6100.0,1013.9,0.1662,-28.11,False,3,3+ trains,1,72,20.3,False
+V00146,2023-06-17,2023-06-01,summer,Aktau,container,Alat,5570.0,4960.9,0.8906,-28.11,False,3,3+ trains,1,427,29.2,False
+V00148,2023-06-19,2023-06-01,summer,Aktau,dry cargo,Turkmenbashi,3100.0,2770.5,0.8937,-28.11,False,0,0-2 trains,1,198,32.2,False
+V00149,2023-06-22,2023-06-01,summer,Aktau,dry cargo,Alat,6600.0,6163.6,0.9339,-28.11,False,0,0-2 trains,0,682,45.6,False
+V00150,2023-06-22,2023-06-01,summer,Aktau,dry cargo,Alat,6950.0,3387.6,0.4874,-28.11,False,0,0-2 trains,0,242,48.4,True
+V00151,2023-06-23,2023-06-01,summer,Kuryk,ferry,Alat,7670.0,7544.1,0.9836,-28.11,False,3,3+ trains,0,797,97.0,True
+V00152,2023-06-24,2023-06-01,summer,Kuryk,ferry,Alat,5370.0,3619.9,0.6741,-28.11,False,0,0-2 trains,0,259,35.0,False
+V00153,2023-06-25,2023-06-01,summer,Aktau,container,Alat,6370.0,5443.2,0.8545,-28.11,False,1,0-2 trains,0,537,47.4,False
+V00154,2023-06-27,2023-06-01,summer,Aktau,container,Alat,4040.0,2081.4,0.5152,-28.11,False,2,0-2 trains,0,261,58.3,True
+V00155,2023-06-28,2023-06-01,summer,Aktau,dry cargo,Alat,6430.0,4173.6,0.6491,-28.11,False,4,3+ trains,0,404,29.7,False
+V00156,2023-06-29,2023-06-01,summer,Kuryk,ferry,Alat,6990.0,6891.5,0.9859,-28.11,False,4,3+ trains,0,,60.3,True
+V00157,2023-06-29,2023-06-01,summer,Kuryk,ferry,Turkmenbashi,4990.0,164.0,0.0329,-28.11,False,4,3+ trains,0,232,10.7,False
+V00158,2023-06-29,2023-06-01,summer,Aktau,dry cargo,Turkmenbashi,5060.0,4263.3,0.8425,-28.11,False,4,3+ trains,0,705,38.7,False
+V00159,2023-06-30,2023-06-01,summer,Aktau,ferry,Alat,6860.0,5606.4,0.8173,-28.11,False,,,0,497,,
+V00160,2023-07-01,2023-07-01,summer,Kuryk,dry cargo,Alat,4820.0,316.2,0.0656,-28.118,False,0,0-2 trains,0,23,56.2,True
+V00161,2023-07-01,2023-07-01,summer,Kuryk,dry cargo,Turkmenbashi,4590.0,4276.8,0.9318,-28.118,False,0,0-2 trains,0,328,60.4,True
+V00162,2023-07-02,2023-07-01,summer,Aktau,container,Alat,6310.0,5680.0,0.9002,-28.118,False,0,0-2 trains,0,406,39.4,False
+V00163,2023-07-03,2023-07-01,summer,Aktau,container,Alat,5310.0,1501.5,0.2828,-28.118,False,1,0-2 trains,0,107,4.7,False
+V00164,2023-07-06,2023-07-01,summer,Kuryk,dry cargo,Alat,3280.0,1214.1,0.3702,-28.118,False,0,0-2 trains,0,87,63.1,True
+V00165,2023-07-11,2023-07-01,summer,Aktau,dry cargo,Alat,4880.0,4800.0,0.9836,-28.118,False,2,0-2 trains,0,662,148.2,True
+V00166,2023-07-12,2023-07-01,summer,Aktau,container,Alat,4220.0,3943.8,0.9345,-28.118,False,0,0-2 trains,0,403,74.8,True
+V00167,2023-07-13,2023-07-01,summer,Aktau,container,Alat,5870.0,1695.1,0.2888,-28.118,False,2,0-2 trains,0,121,58.3,True
+V00168,2023-07-15,2023-07-01,summer,Kuryk,ferry,Alat,5130.0,3712.9,0.7238,-28.118,False,0,0-2 trains,0,265,129.1,True
+V00169,2023-07-15,2023-07-01,summer,Aktau,dry cargo,Alat,5180.0,4778.7,0.9225,-28.118,False,4,3+ trains,1,691,45.6,False
+V00170,2023-07-16,2023-07-01,summer,Kuryk,ferry,Turkmenbashi,5610.0,3791.7,0.6759,-28.118,False,3,3+ trains,0,271,15.3,False
+V00171,2023-07-16,2023-07-01,summer,Aktau,dry cargo,Turkmenbashi,3630.0,3008.6,0.8288,-28.118,False,0,0-2 trains,1,349,27.5,False
+V00172,2023-07-17,2023-07-01,summer,Aktau,container,Alat,4390.0,1882.2,0.4287,-28.118,False,0,0-2 trains,1,134,57.5,True
+V00173,2023-07-20,2023-07-01,summer,Kuryk,ferry,Alat,4600.0,3686.7,0.8015,-28.118,False,0,0-2 trains,0,263,34.4,False
+V00174,2023-07-21,2023-07-01,summer,Kuryk,ferry,Alat,5300.0,2357.8,0.4449,-28.118,False,2,0-2 trains,0,168,20.5,False
+V00175,2023-07-22,2023-07-01,summer,Kuryk,ferry,Alat,6270.0,1333.3,0.2126,-28.118,False,1,0-2 trains,0,95,27.9,False
+V00176,2023-07-24,2023-07-01,summer,Aktau,dry cargo,Turkmenbashi,5400.0,4838.3,0.896,-28.118,False,1,0-2 trains,0,794,129.6,True
+V00177,2023-07-24,2023-07-01,summer,Kuryk,ferry,Turkmenbashi,5160.0,1692.2,0.3279,-28.118,False,2,0-2 trains,0,121,24.2,False
+V00178,2023-07-25,2023-07-01,summer,Aktau,dry cargo,Alat,4110.0,3620.5,0.8809,-28.118,False,2,0-2 trains,0,624,71.8,True
+V00179,2023-07-26,2023-07-01,summer,Kuryk,ferry,Turkmenbashi,5670.0,5330.9,0.9402,-28.118,False,1,0-2 trains,0,386,43.5,False
+V00180,2023-07-26,2023-07-01,summer,Aktau,dry cargo,Alat,3070.0,2595.8,0.8455,-28.118,False,0,0-2 trains,0,365,76.7,True
+V00181,2023-07-27,2023-07-01,summer,Aktau,container,Alat,5210.0,3636.6,0.698,-28.118,False,1,0-2 trains,0,260,39.6,False
+V00182,2023-07-29,2023-07-01,summer,Kuryk,ferry,Alat,6900.0,4716.6,0.6836,-28.118,False,1,0-2 trains,0,337,48.2,True
+V00183,2023-07-29,2023-07-01,summer,Aktau,dry cargo,Alat,4820.0,2753.3,0.5712,-28.118,False,0,0-2 trains,1,197,20.7,False
+V00184,2023-07-31,2023-07-01,summer,Kuryk,ferry,Turkmenbashi,7230.0,5710.6,0.7898,-28.118,False,4,3+ trains,0,408,13.5,False
+V00185,2023-07-31,2023-07-01,summer,Aktau,ferry,Alat,6730.0,1156.0,0.1718,-28.118,False,1,0-2 trains,1,83,12.6,False
+V00186,2023-08-01,2023-08-01,summer,Kuryk,ferry,Turkmenbashi,7370.0,3544.4,0.4809,-28.247,False,2,0-2 trains,0,253,19.3,False
+V00187,2023-08-02,2023-08-01,summer,Aktau,container,Turkmenbashi,5000.0,1365.7,0.2731,-28.247,False,1,0-2 trains,1,,14.4,False
+V00188,2023-08-03,2023-08-01,summer,Aktau,dry cargo,Alat,6230.0,4281.9,0.6873,-28.247,False,3,3+ trains,1,306,21.7,False
+V00189,2023-08-05,2023-08-01,summer,Aktau,container,Turkmenbashi,5240.0,2585.8,0.4935,-28.247,False,2,0-2 trains,0,185,17.2,False
+V00190,2023-08-07,2023-08-01,summer,Aktau,dry cargo,Turkmenbashi,4160.0,3605.0,0.8666,-28.247,False,1,0-2 trains,0,301,37.3,False
+V00191,2023-08-07,2023-08-01,summer,Aktau,dry cargo,Alat,6990.0,605.8,0.0867,-28.247,False,1,0-2 trains,0,43,38.3,False
+V00192,2023-08-10,2023-08-01,summer,Aktau,container,Turkmenbashi,4460.0,315.2,0.0707,-28.247,False,1,0-2 trains,0,23,13.7,False
+V00193,2023-08-10,2023-08-01,summer,Aktau,dry cargo,Alat,5190.0,4761.8,0.9175,-28.247,False,1,0-2 trains,0,470,61.8,True
+V00194,2023-08-11,2023-08-01,summer,Kuryk,ferry,Alat,5450.0,4898.0,0.8987,-28.247,False,1,0-2 trains,1,1184,120.3,True
+V00195,2023-08-11,2023-08-01,summer,Kuryk,ferry,Alat,7340.0,7219.4,0.9836,-28.247,False,1,0-2 trains,1,835,58.8,True
+V00196,2023-08-13,2023-08-01,summer,Aktau,container,Alat,5170.0,1507.0,0.2915,-28.247,False,0,0-2 trains,1,108,77.1,True
+V00197,2023-08-14,2023-08-01,summer,Kuryk,ferry,Turkmenbashi,5540.0,5503.8,0.9935,-28.247,False,2,0-2 trains,1,,93.4,True
+V00198,2023-08-14,2023-08-01,summer,Aktau,ferry,Alat,5680.0,2938.7,0.5174,-28.247,False,2,0-2 trains,1,210,9.8,False
+V00199,2023-08-15,2023-08-01,summer,Kuryk,ferry,Alat,7630.0,6052.4,0.7932,-28.247,False,0,0-2 trains,1,432,38.0,False
+V00200,2023-08-18,2023-08-01,summer,Aktau,dry cargo,Alat,4270.0,4043.1,0.9469,-28.247,False,2,0-2 trains,1,653,51.4,True
+V00201,2023-08-18,2023-08-01,summer,Aktau,container,Alat,4570.0,4060.0,0.8884,-28.247,False,2,0-2 trains,1,735,75.8,True
+V00202,2023-08-21,2023-08-01,summer,Aktau,dry cargo,Turkmenbashi,5700.0,4764.7,0.8359,-28.247,False,0,0-2 trains,0,676,84.8,True
+V00203,2023-08-23,2023-08-01,summer,Kuryk,dry cargo,Alat,3120.0,2808.3,0.9001,-28.247,False,0,0-2 trains,0,845,164.6,True
+V00204,2023-08-23,2023-08-01,summer,Kuryk,dry cargo,Alat,4600.0,4151.9,0.9026,-28.247,False,0,0-2 trains,0,1141,187.3,True
+V00205,2023-08-25,2023-08-01,summer,Aktau,dry cargo,Alat,3870.0,3170.4,0.8192,-28.247,False,1,0-2 trains,0,1031,165.4,True
+V00206,2023-08-25,2023-08-01,summer,Kuryk,ferry,Alat,4560.0,4236.7,0.9291,-28.247,False,1,0-2 trains,0,734,165.2,True
+V00207,2023-08-26,2023-08-01,summer,Aktau,dry cargo,Turkmenbashi,6780.0,5789.4,0.8539,-28.247,False,0,0-2 trains,0,804,106.4,True
+V00208,2023-08-28,2023-08-01,summer,Aktau,dry cargo,Alat,3260.0,2818.5,0.8646,-28.247,False,2,0-2 trains,0,485,120.9,True
+V00209,2023-08-28,2023-08-01,summer,Aktau,container,Alat,6390.0,5330.7,0.8342,-28.247,False,2,0-2 trains,0,498,,
+V00210,2023-08-28,2023-08-01,summer,Kuryk,ferry,Alat,5230.0,4557.8,0.8715,-28.247,False,3,3+ trains,1,708,175.0,True
+V00211,2023-08-29,2023-08-01,summer,Kuryk,ferry,Turkmenbashi,4960.0,4860.4,0.9799,-28.247,False,3,3+ trains,1,1016,105.1,True
+V00212,2023-08-29,2023-08-01,summer,Kuryk,ferry,Alat,7190.0,6407.4,0.8912,-28.247,False,3,3+ trains,1,669,34.1,False
+V00213,2023-08-29,2023-08-01,summer,Kuryk,ferry,Turkmenbashi,5430.0,2954.1,0.544,-28.247,False,3,3+ trains,1,211,21.5,False
+V00214,2023-08-29,2023-08-01,summer,Aktau,container,Alat,6480.0,1646.7,0.2541,-28.247,False,1,0-2 trains,0,,28.1,False
+V00215,2023-08-31,2023-08-01,summer,Kuryk,ferry,Alat,5340.0,4362.9,0.817,-28.247,False,0,0-2 trains,1,312,27.7,False
+V00216,2023-09-02,2023-09-01,autumn,Kuryk,ferry,Alat,5460.0,2394.8,0.4386,-28.303,False,1,0-2 trains,1,171,18.9,False
+V00217,2023-09-02,2023-09-01,autumn,Aktau,dry cargo,Alat,4100.0,3402.7,0.8299,-28.303,False,4,3+ trains,0,904,,
+V00218,2023-09-03,2023-09-01,autumn,Kuryk,ferry,Turkmenbashi,5570.0,1390.4,0.2496,-28.303,False,1,0-2 trains,1,,21.8,False
+V00219,2023-09-04,2023-09-01,autumn,Kuryk,ferry,Alat,5890.0,1374.2,0.2333,-28.303,False,1,0-2 trains,0,98,13.4,False
+V00220,2023-09-05,2023-09-01,autumn,Aktau,dry cargo,Alat,3090.0,2458.6,0.7957,-28.303,False,0,0-2 trains,0,1555,120.5,True
+V00221,2023-09-05,2023-09-01,autumn,Aktau,dry cargo,Alat,4060.0,3470.1,0.8547,-28.303,False,0,0-2 trains,0,1379,90.7,True
+V00222,2023-09-08,2023-09-01,autumn,Kuryk,dry cargo,Alat,4620.0,3764.3,0.8148,-28.303,False,1,0-2 trains,0,269,35.9,False
+V00223,2023-09-09,2023-09-01,autumn,Kuryk,dry cargo,Alat,3040.0,1544.4,0.508,-28.303,False,,,0,110,,
+V00224,2023-09-10,2023-09-01,autumn,Aktau,dry cargo,Turkmenbashi,3740.0,3158.5,0.8445,-28.303,False,2,0-2 trains,2,1933,192.8,True
+V00225,2023-09-11,2023-09-01,autumn,Kuryk,dry cargo,Turkmenbashi,3140.0,1140.1,0.3631,-28.303,False,0,0-2 trains,0,81,40.1,False
+V00226,2023-09-11,2023-09-01,autumn,Aktau,container,Turkmenbashi,5080.0,4171.0,0.8211,-28.303,False,0,0-2 trains,2,1914,201.9,True
+V00227,2023-09-11,2023-09-01,autumn,Aktau,container,Alat,5360.0,4461.5,0.8324,-28.303,False,0,0-2 trains,2,1616,172.3,True
+V00228,2023-09-12,2023-09-01,autumn,Kuryk,ferry,Alat,5720.0,1265.7,0.2213,-28.303,False,1,0-2 trains,0,90,17.4,False
+V00229,2023-09-12,2023-09-01,autumn,Aktau,dry cargo,Alat,4940.0,4509.7,0.9129,-28.303,False,0,0-2 trains,2,1297,192.8,True
+V00230,2023-09-13,2023-09-01,autumn,Kuryk,ferry,Alat,4560.0,4009.0,0.8792,-28.303,False,3,3+ trains,0,286,28.6,False
+V00231,2023-09-16,2023-09-01,autumn,Aktau,ferry,Alat,5370.0,4584.2,0.8537,-28.303,False,2,0-2 trains,1,1652,236.7,True
+V00232,2023-09-17,2023-09-01,autumn,Kuryk,ferry,Alat,6550.0,1524.1,0.2327,-28.303,False,3,3+ trains,1,312,42.0,False
+V00233,2023-09-19,2023-09-01,autumn,Kuryk,ferry,Alat,6530.0,6311.2,0.9665,-28.303,False,1,0-2 trains,2,538,54.1,True
+V00234,2023-09-22,2023-09-01,autumn,Aktau,container,Alat,4870.0,4688.6,0.9628,-28.303,False,4,3+ trains,1,1916,317.7,True
+V00235,2023-09-22,2023-09-01,autumn,Aktau,container,Alat,4650.0,4414.0,0.9492,-28.303,False,4,3+ trains,1,2231,349.9,True
+V00236,2023-09-23,2023-09-01,autumn,Kuryk,ferry,Alat,5440.0,4633.8,0.8518,-28.303,False,2,0-2 trains,1,423,62.0,True
+V00237,2023-09-24,2023-09-01,autumn,Kuryk,ferry,Alat,7040.0,1294.2,0.1838,-28.303,False,3,3+ trains,1,198,,
+V00238,2023-09-25,2023-09-01,autumn,Kuryk,dry cargo,Turkmenbashi,4690.0,4109.7,0.8763,-28.303,False,1,0-2 trains,1,313,25.6,False
+V00239,2023-09-25,2023-09-01,autumn,Aktau,dry cargo,Alat,3330.0,2525.2,0.7583,-28.303,False,0,0-2 trains,1,1965,275.3,True
+V00240,2023-09-25,2023-09-01,autumn,Aktau,ferry,Alat,7130.0,5991.5,0.8403,-28.303,False,0,0-2 trains,1,1785,259.1,True
+V00241,2023-09-28,2023-09-01,autumn,Kuryk,ferry,Turkmenbashi,7840.0,6908.6,0.8812,-28.303,False,1,0-2 trains,0,668,61.4,True
+V00242,2023-09-29,2023-09-01,autumn,Kuryk,ferry,Alat,5450.0,2449.2,0.4494,-28.303,False,0,0-2 trains,0,175,42.2,False
+V00243,2023-09-29,2023-09-01,autumn,Aktau,dry cargo,Alat,6780.0,6230.5,0.919,-28.303,False,0,0-2 trains,0,1443,286.7,True
+V00244,2023-09-30,2023-09-01,autumn,Aktau,dry cargo,Alat,5970.0,5059.2,0.8474,-28.303,False,0,0-2 trains,0,998,212.0,True
+V00245,2023-10-03,2023-10-01,autumn,Aktau,ferry,Alat,5720.0,4772.4,0.8343,-28.41,False,0,0-2 trains,0,952,254.4,True
+V00246,2023-10-05,2023-10-01,autumn,Kuryk,ferry,Turkmenbashi,6460.0,5304.0,0.8211,-28.41,False,1,0-2 trains,1,391,61.7,True
+V00247,2023-10-05,2023-10-01,autumn,Aktau,ferry,Alat,7280.0,6818.6,0.9366,-28.41,False,3,3+ trains,0,971,68.0,True
+V00248,2023-10-05,2023-10-01,autumn,Aktau,container,Alat,4970.0,3947.8,0.7943,-28.41,False,3,3+ trains,0,1253,255.0,True
+V00249,2023-10-06,2023-10-01,autumn,Kuryk,dry cargo,Alat,4970.0,4163.6,0.8377,-28.41,False,2,0-2 trains,1,331,25.1,False
+V00250,2023-10-06,2023-10-01,autumn,Aktau,container,Alat,5130.0,4113.7,0.8019,-28.41,False,2,0-2 trains,0,337,21.2,False
+V00251,2023-10-06,2023-10-01,autumn,Aktau,ferry,Turkmenbashi,5260.0,4965.8,0.9441,-28.41,False,2,0-2 trains,0,594,41.1,False
+V00252,2023-10-08,2023-10-01,autumn,Kuryk,ferry,Turkmenbashi,5700.0,5471.4,0.9599,-28.41,False,2,0-2 trains,1,448,,
+V00253,2023-10-08,2023-10-01,autumn,Kuryk,dry cargo,Alat,5230.0,807.3,0.1544,-28.41,False,2,0-2 trains,1,58,13.4,False
+V00254,2023-10-08,2023-10-01,autumn,Aktau,dry cargo,Alat,5360.0,2133.4,0.398,-28.41,False,1,0-2 trains,0,152,34.1,False
+V00256,2023-10-10,2023-10-01,autumn,Aktau,ferry,Alat,4630.0,4045.0,0.8737,-28.41,False,0,0-2 trains,0,295,37.0,False
+V00257,2023-10-12,2023-10-01,autumn,Kuryk,dry cargo,Alat,3970.0,3309.2,0.8336,-28.41,False,1,0-2 trains,0,383,79.5,True
+V00258,2023-10-13,2023-10-01,autumn,Aktau,container,Alat,4260.0,3586.7,0.8419,-28.41,False,1,0-2 trains,0,379,41.3,False
+V00259,2023-10-14,2023-10-01,autumn,Aktau,ferry,Alat,7860.0,2892.3,0.368,-28.41,False,3,3+ trains,0,303,36.3,False
+V00260,2023-10-14,2023-10-01,autumn,Aktau,container,Turkmenbashi,5750.0,2477.8,0.4309,-28.41,False,3,3+ trains,0,177,22.4,False
+V00261,2023-10-15,2023-10-01,autumn,Aktau,container,Turkmenbashi,6460.0,1551.6,0.2402,-28.41,False,2,0-2 trains,0,111,6.7,False
+V00262,2023-10-18,2023-10-01,autumn,Aktau,container,Alat,6130.0,5484.7,0.8947,-28.41,False,5,3+ trains,0,956,73.6,True
+V00263,2023-10-20,2023-10-01,autumn,Kuryk,ferry,Turkmenbashi,5540.0,5306.3,0.9578,-28.41,False,0,0-2 trains,1,667,212.8,True
+V00264,2023-10-22,2023-10-01,autumn,Aktau,dry cargo,Alat,5250.0,4011.3,0.7641,-28.41,False,0,0-2 trains,0,789,118.6,True
+V00265,2023-10-23,2023-10-01,autumn,Aktau,ferry,Turkmenbashi,5260.0,4233.0,0.8048,-28.41,False,1,0-2 trains,0,502,128.9,True
+V00266,2023-10-23,2023-10-01,autumn,Kuryk,ferry,Alat,7480.0,4036.2,0.5396,-28.41,False,0,0-2 trains,1,288,167.8,True
+V00267,2023-10-25,2023-10-01,autumn,Kuryk,ferry,Turkmenbashi,7030.0,1143.4,0.1626,-28.41,False,0,0-2 trains,1,82,47.5,False
+V00268,2023-10-25,2023-10-01,autumn,Aktau,dry cargo,Alat,5180.0,4180.1,0.807,-28.41,False,0,0-2 trains,1,398,110.2,True
+V00269,2023-10-28,2023-10-01,autumn,Kuryk,ferry,Alat,7850.0,6586.0,0.839,-28.41,False,3,3+ trains,2,470,28.4,False
+V00270,2023-10-28,2023-10-01,autumn,Aktau,dry cargo,Alat,6370.0,668.0,0.1049,-28.41,False,1,0-2 trains,2,48,17.5,False
+V00271,2023-10-28,2023-10-01,autumn,Aktau,dry cargo,Alat,5660.0,4810.7,0.8499,-28.41,False,1,0-2 trains,2,391,68.0,True
+V00272,2023-10-29,2023-10-01,autumn,Kuryk,dry cargo,Alat,6180.0,2982.8,0.4827,-28.41,False,1,0-2 trains,1,213,12.3,False
+V00273,2023-10-29,2023-10-01,autumn,Aktau,dry cargo,Alat,5220.0,1316.7,0.2522,-28.41,False,1,0-2 trains,2,94,10.2,False
+V00274,2023-11-01,2023-11-01,autumn,Aktau,container,Alat,4500.0,3816.7,0.8482,-28.463,False,2,0-2 trains,1,790,47.9,False
+V00275,2023-11-02,2023-11-01,autumn,Aktau,container,Alat,5730.0,4741.4,0.8275,-28.463,False,3,3+ trains,1,893,68.0,True
+V00276,2023-11-03,2023-11-01,autumn,Kuryk,ferry,Turkmenbashi,5470.0,4984.2,0.9112,-28.463,False,1,0-2 trains,1,1102,95.8,True
+V00277,2023-11-05,2023-11-01,autumn,Kuryk,dry cargo,Alat,4710.0,4161.9,0.8836,-28.463,False,2,0-2 trains,0,1039,123.7,True
+V00279,2023-11-06,2023-11-01,autumn,Aktau,container,Turkmenbashi,4090.0,3351.8,0.8195,-28.463,False,0,0-2 trains,0,975,103.1,True
+V00280,2023-11-07,2023-11-01,autumn,Aktau,container,Alat,5540.0,4977.5,0.8985,-28.463,False,0,0-2 trains,0,736,107.6,True
+V00281,2023-11-08,2023-11-01,autumn,Aktau,container,Turkmenbashi,5350.0,4474.2,0.8363,-28.463,False,0,0-2 trains,0,380,103.1,True
+V00282,2023-11-10,2023-11-01,autumn,Aktau,container,Turkmenbashi,4480.0,3594.1,0.8023,-28.463,False,0,0-2 trains,0,257,57.6,True
+V00283,2023-11-10,2023-11-01,autumn,Kuryk,ferry,Alat,7000.0,6258.7,0.8941,-28.463,False,1,0-2 trains,2,1154,200.7,True
+V00284,2023-11-11,2023-11-01,autumn,Kuryk,ferry,Alat,5000.0,4326.7,0.8653,-28.463,False,3,3+ trains,2,1086,177.9,True
+V00285,2023-11-11,2023-11-01,autumn,Kuryk,ferry,Alat,6900.0,6477.5,0.9388,-28.463,False,3,3+ trains,2,615,87.8,True
+V00286,2023-11-12,2023-11-01,autumn,Kuryk,dry cargo,Alat,3470.0,2942.9,0.8481,-28.463,False,1,0-2 trains,2,314,34.7,False
+V00287,2023-11-12,2023-11-01,autumn,Aktau,container,Alat,6410.0,2806.0,0.4378,-28.463,False,1,0-2 trains,0,,40.7,False
+V00288,2023-11-14,2023-11-01,autumn,Aktau,ferry,Alat,7490.0,7008.1,0.9357,-28.463,False,4,3+ trains,0,691,39.3,False
+V00289,2023-11-14,2023-11-01,autumn,Aktau,container,Alat,5780.0,2667.0,0.4614,-28.463,False,4,3+ trains,0,190,23.7,False
+V00290,2023-11-16,2023-11-01,autumn,Kuryk,ferry,Alat,7800.0,6940.6,0.8898,-28.463,False,1,0-2 trains,1,637,78.6,True
+V00291,2023-11-18,2023-11-01,autumn,Aktau,ferry,Alat,5990.0,5189.5,0.8664,-28.463,False,1,0-2 trains,0,723,70.1,True
+V00292,2023-11-19,2023-11-01,autumn,Kuryk,dry cargo,Alat,5990.0,5074.1,0.8471,-28.463,False,2,0-2 trains,2,551,59.7,True
+V00293,2023-11-19,2023-11-01,autumn,Aktau,ferry,Turkmenbashi,7050.0,4936.5,0.7002,-28.463,False,2,0-2 trains,0,,57.7,True
+V00294,2023-11-23,2023-11-01,autumn,Aktau,ferry,Alat,6460.0,5450.8,0.8438,-28.463,False,2,0-2 trains,0,511,92.0,True
+V00295,2023-11-24,2023-11-01,autumn,Kuryk,ferry,Alat,7420.0,6258.2,0.8434,-28.463,False,1,0-2 trains,1,504,91.8,True
+V00296,2023-11-26,2023-11-01,autumn,Aktau,dry cargo,Alat,3370.0,1330.8,0.3949,-28.463,False,2,0-2 trains,0,,8.2,False
+V00297,2023-11-26,2023-11-01,autumn,Kuryk,ferry,Alat,6720.0,3178.6,0.473,-28.463,False,2,0-2 trains,0,227,27.4,False
+V00298,2023-11-26,2023-11-01,autumn,Aktau,container,Alat,5230.0,811.9,0.1552,-28.463,False,2,0-2 trains,0,58,10.6,False
+V00299,2023-11-26,2023-11-01,autumn,Aktau,dry cargo,Alat,6180.0,4710.0,0.7621,-28.463,False,2,0-2 trains,0,394,40.5,False
+V00300,2023-11-26,2023-11-01,autumn,Aktau,ferry,Alat,5060.0,4328.9,0.8555,-28.463,False,2,0-2 trains,0,704,78.1,True
+V00301,2023-11-28,2023-11-01,autumn,Aktau,container,Alat,5910.0,4153.3,0.7028,-28.463,False,2,0-2 trains,1,297,40.2,False
+V00302,2023-11-29,2023-11-01,autumn,Aktau,container,Alat,4330.0,3018.8,0.6972,-28.463,False,0,0-2 trains,1,216,26.5,False
+V00303,2023-11-30,2023-11-01,autumn,Aktau,container,Alat,5780.0,3144.2,0.544,-28.463,False,2,0-2 trains,1,225,15.0,False
+V00304,2023-11-30,2023-11-01,autumn,Kuryk,dry cargo,Alat,5660.0,4992.0,0.882,-28.463,False,1,0-2 trains,0,391,58.6,True
+V00305,2023-12-02,2023-12-01,winter,Aktau,ferry,Turkmenbashi,5030.0,2630.0,0.5229,-28.52,True,2,0-2 trains,1,188,12.1,False
+V00306,2023-12-04,2023-12-01,winter,Aktau,dry cargo,Alat,3470.0,1427.6,0.4114,-28.52,True,1,0-2 trains,1,102,23.1,False
+V00307,2023-12-05,2023-12-01,winter,Kuryk,dry cargo,Alat,4230.0,3464.7,0.8191,-28.52,True,0,0-2 trains,1,754,125.3,True
+V00308,2023-12-08,2023-12-01,winter,Kuryk,ferry,Alat,5660.0,5368.5,0.9485,-28.52,True,3,3+ trains,2,1088,135.9,True
+V00309,2023-12-09,2023-12-01,winter,Kuryk,ferry,Alat,6650.0,4610.6,0.6933,-28.52,True,0,0-2 trains,2,329,44.3,False
+V00310,2023-12-09,2023-12-01,winter,Kuryk,ferry,Turkmenbashi,7260.0,6811.2,0.9382,-28.52,True,0,0-2 trains,2,816,,
+V00311,2023-12-10,2023-12-01,winter,Aktau,dry cargo,Alat,6340.0,4688.8,0.7396,-28.52,True,1,0-2 trains,1,1783,102.8,True
+V00312,2023-12-10,2023-12-01,winter,Aktau,ferry,Turkmenbashi,6040.0,4850.3,0.803,-28.52,True,1,0-2 trains,1,1448,105.5,True
+V00313,2023-12-12,2023-12-01,winter,Aktau,dry cargo,Turkmenbashi,4450.0,3582.3,0.805,-28.52,True,3,3+ trains,1,1809,130.6,True
+V00314,2023-12-12,2023-12-01,winter,Aktau,ferry,Turkmenbashi,5630.0,4736.5,0.8413,-28.52,True,3,3+ trains,1,1730,127.2,True
+V00315,2023-12-13,2023-12-01,winter,Kuryk,ferry,Alat,6200.0,1363.5,0.2199,-28.52,True,0,0-2 trains,1,97,36.7,False
+V00316,2023-12-14,2023-12-01,winter,Aktau,dry cargo,Turkmenbashi,3910.0,2991.3,0.765,-28.52,True,2,0-2 trains,1,1605,155.4,True
+V00317,2023-12-17,2023-12-01,winter,Aktau,ferry,Alat,5130.0,4215.5,0.8217,-28.52,True,0,0-2 trains,2,1983,192.0,True
+V00318,2023-12-18,2023-12-01,winter,Kuryk,dry cargo,Turkmenbashi,4220.0,3401.4,0.806,-28.52,True,2,0-2 trains,1,932,93.6,True
+V00319,2023-12-19,2023-12-01,winter,Aktau,dry cargo,Alat,6470.0,5150.2,0.796,-28.52,True,2,0-2 trains,2,2058,201.9,True
+V00320,2023-12-21,2023-12-01,winter,Aktau,container,Alat,5980.0,5041.4,0.843,-28.52,True,0,0-2 trains,1,1879,231.3,True
+V00321,2023-12-24,2023-12-01,winter,Aktau,dry cargo,Alat,4260.0,3344.9,0.7852,-28.52,True,0,0-2 trains,0,1635,284.6,True
+V00322,2023-12-26,2023-12-01,winter,Kuryk,ferry,Turkmenbashi,7670.0,6929.7,0.9035,-28.52,True,1,0-2 trains,0,1576,258.7,True
+V00323,2023-12-28,2023-12-01,winter,Aktau,container,Alat,5930.0,4699.4,0.7925,-28.52,True,2,0-2 trains,1,2536,352.0,True
+V00324,2023-12-28,2023-12-01,winter,Kuryk,ferry,Alat,4560.0,3878.2,0.8505,-28.52,True,0,0-2 trains,0,1174,258.9,True
+V00325,2023-12-29,2023-12-01,winter,Kuryk,ferry,Alat,5500.0,4992.0,0.9076,-28.52,True,1,0-2 trains,0,897,,
+V00326,2023-12-30,2023-12-01,winter,Aktau,ferry,Turkmenbashi,5510.0,4464.6,0.8103,-28.52,True,0,0-2 trains,1,2411,372.5,True
+V00327,2024-01-02,2024-01-01,winter,Kuryk,ferry,Alat,7970.0,7360.8,0.9236,-28.54,True,0,0-2 trains,0,766,218.7,True
+V00328,2024-01-03,2024-01-01,winter,Aktau,container,Alat,5940.0,4930.7,0.8301,-28.54,True,2,0-2 trains,2,2351,,
+V00329,2024-01-03,2024-01-01,winter,Aktau,dry cargo,Alat,4330.0,3495.1,0.8072,-28.54,True,2,0-2 trains,2,2170,362.4,True
+V00330,2024-01-04,2024-01-01,winter,Aktau,ferry,Turkmenbashi,6190.0,5525.8,0.8927,-28.54,True,2,0-2 trains,1,2155,279.9,True
+V00331,2024-01-04,2024-01-01,winter,Aktau,dry cargo,Turkmenbashi,6350.0,4921.3,0.775,-28.54,True,2,0-2 trains,1,1760,258.5,True
+V00332,2024-01-04,2024-01-01,winter,Aktau,dry cargo,Alat,6100.0,4811.3,0.7887,-28.54,True,2,0-2 trains,1,1288,211.1,True
+V00334,2024-01-06,2024-01-01,winter,Kuryk,ferry,Alat,6550.0,6125.7,0.9352,-28.54,True,1,0-2 trains,0,605,129.7,True
+V00335,2024-01-08,2024-01-01,winter,Aktau,container,Alat,6240.0,5010.8,0.803,-28.54,True,0,0-2 trains,1,1327,197.4,True
+V00336,2024-01-08,2024-01-01,winter,Aktau,ferry,Alat,7380.0,6264.5,0.8488,-28.54,True,0,0-2 trains,1,969,114.2,True
+V00337,2024-01-09,2024-01-01,winter,Aktau,dry cargo,Turkmenbashi,6280.0,4956.3,0.7892,-28.54,True,2,0-2 trains,0,521,84.4,True
+V00338,2024-01-11,2024-01-01,winter,Aktau,ferry,Turkmenbashi,5460.0,5043.0,0.9236,-28.54,True,1,0-2 trains,0,360,73.5,True
+V00339,2024-01-13,2024-01-01,winter,Aktau,container,Alat,4780.0,3106.5,0.6499,-28.54,True,0,0-2 trains,1,222,39.7,False
+V00340,2024-01-15,2024-01-01,winter,Kuryk,dry cargo,Alat,3790.0,3286.8,0.8672,-28.54,True,1,0-2 trains,0,1169,229.7,True
+V00341,2024-01-15,2024-01-01,winter,Aktau,dry cargo,Alat,4370.0,1155.2,0.2643,-28.54,True,1,0-2 trains,1,83,14.1,False
+V00342,2024-01-15,2024-01-01,winter,Aktau,dry cargo,Alat,3890.0,2896.6,0.7446,-28.54,True,1,0-2 trains,1,289,26.2,False
+V00343,2024-01-16,2024-01-01,winter,Kuryk,ferry,Alat,7190.0,5666.2,0.7881,-28.54,True,1,0-2 trains,0,1148,123.7,True
+V00344,2024-01-17,2024-01-01,winter,Aktau,dry cargo,Alat,3060.0,2556.9,0.8356,-28.54,True,3,3+ trains,1,323,29.1,False
+V00345,2024-01-19,2024-01-01,winter,Aktau,dry cargo,Alat,3120.0,2634.6,0.8444,-28.54,True,0,0-2 trains,1,263,34.2,False
+V00346,2024-01-19,2024-01-01,winter,Aktau,container,Alat,4290.0,3367.4,0.7849,-28.54,True,0,0-2 trains,1,866,57.8,True
+V00347,2024-01-19,2024-01-01,winter,Aktau,dry cargo,Alat,6120.0,5067.9,0.8281,-28.54,True,0,0-2 trains,1,625,26.6,False
+V00348,2024-01-20,2024-01-01,winter,Aktau,ferry,Turkmenbashi,7470.0,1333.3,0.1785,-28.54,True,1,0-2 trains,0,95,7.7,False
+V00349,2024-01-20,2024-01-01,winter,Aktau,dry cargo,Alat,3290.0,1047.8,0.3185,-28.54,True,1,0-2 trains,0,75,72.7,True
+V00350,2024-01-23,2024-01-01,winter,Kuryk,ferry,Alat,7330.0,6611.6,0.902,-28.54,True,0,0-2 trains,0,1471,263.8,True
+V00351,2024-01-24,2024-01-01,winter,Aktau,container,Alat,6060.0,4892.4,0.8073,-28.54,True,3,3+ trains,1,640,65.2,True
+V00352,2024-01-24,2024-01-01,winter,Aktau,container,Alat,4220.0,3730.5,0.884,-28.54,True,3,3+ trains,1,379,45.6,False
+V00353,2024-01-24,2024-01-01,winter,Kuryk,ferry,Alat,4680.0,4253.8,0.9089,-28.54,True,1,0-2 trains,0,1111,212.6,True
+V00354,2024-01-25,2024-01-01,winter,Aktau,dry cargo,Alat,6890.0,2781.9,0.4038,-28.54,True,1,0-2 trains,1,199,33.5,False
+V00355,2024-01-28,2024-01-01,winter,Aktau,ferry,Alat,5550.0,4416.3,0.7957,-28.54,True,1,0-2 trains,2,334,52.6,True
+V00356,2024-01-29,2024-01-01,winter,Kuryk,dry cargo,Alat,4430.0,3587.7,0.8099,-28.54,True,0,0-2 trains,1,999,294.2,True
+V00357,2024-01-29,2024-01-01,winter,Aktau,ferry,Alat,7240.0,1667.4,0.2303,-28.54,True,0,0-2 trains,2,119,36.0,False
+V00358,2024-01-30,2024-01-01,winter,Kuryk,ferry,Alat,5490.0,4575.0,0.8333,-28.54,True,0,0-2 trains,1,743,283.7,True
+V00359,2024-01-31,2024-01-01,winter,Aktau,dry cargo,Alat,6710.0,5614.0,0.8367,-28.54,True,5,3+ trains,1,866,45.8,False
+V00360,2024-02-01,2024-02-01,winter,Kuryk,ferry,Alat,7480.0,5821.9,0.7783,-28.57,True,2,0-2 trains,1,416,189.2,True
+V00361,2024-02-02,2024-02-01,winter,Aktau,container,Turkmenbashi,5070.0,3959.8,0.781,-28.57,True,3,3+ trains,1,906,57.4,True
+V00362,2024-02-02,2024-02-01,winter,Aktau,dry cargo,Alat,6050.0,4444.5,0.7346,-28.57,True,3,3+ trains,1,438,24.7,False
+V00363,2024-02-02,2024-02-01,winter,Aktau,container,Alat,4860.0,3948.8,0.8125,-28.57,True,3,3+ trains,1,623,47.5,False
+V00364,2024-02-03,2024-02-01,winter,Kuryk,ferry,Alat,6780.0,5527.6,0.8153,-28.57,True,0,0-2 trains,0,395,49.3,True
+V00365,2024-02-04,2024-02-01,winter,Aktau,container,Alat,5870.0,4494.3,0.7656,-28.57,True,0,0-2 trains,0,492,42.1,False
+V00366,2024-02-06,2024-02-01,winter,Aktau,ferry,Alat,5550.0,4207.9,0.7582,-28.57,True,2,0-2 trains,0,842,76.7,True
+V00367,2024-02-06,2024-02-01,winter,Aktau,container,Alat,4910.0,4176.0,0.8505,-28.57,True,2,0-2 trains,0,427,29.9,False
+V00368,2024-02-07,2024-02-01,winter,Aktau,container,Alat,5120.0,3409.5,0.6659,-28.57,True,1,0-2 trains,0,244,41.4,False
+V00369,2024-02-10,2024-02-01,winter,Aktau,dry cargo,Turkmenbashi,5020.0,3798.4,0.7567,-28.57,True,0,0-2 trains,1,935,,
+V00370,2024-02-10,2024-02-01,winter,Aktau,dry cargo,Alat,4440.0,3258.6,0.7339,-28.57,True,0,0-2 trains,1,664,55.5,True
+V00371,2024-02-10,2024-02-01,winter,Kuryk,ferry,Turkmenbashi,5340.0,4723.4,0.8845,-28.57,True,1,0-2 trains,0,1169,143.0,True
+V00372,2024-02-11,2024-02-01,winter,Aktau,ferry,Turkmenbashi,5600.0,4648.5,0.8301,-28.57,True,2,0-2 trains,1,631,64.4,True
+V00373,2024-02-11,2024-02-01,winter,Aktau,dry cargo,Alat,3700.0,1386.2,0.3746,-28.57,True,2,0-2 trains,1,194,45.7,False
+V00374,2024-02-12,2024-02-01,winter,Aktau,ferry,Alat,6470.0,4361.4,0.6741,-28.57,True,1,0-2 trains,1,312,34.7,False
+V00375,2024-02-12,2024-02-01,winter,Kuryk,ferry,Alat,6660.0,5657.3,0.8494,-28.57,True,0,0-2 trains,1,1009,131.9,True
+V00376,2024-02-14,2024-02-01,winter,Kuryk,ferry,Alat,4800.0,4052.7,0.8443,-28.57,True,1,0-2 trains,1,691,157.9,True
+V00377,2024-02-14,2024-02-01,winter,Kuryk,ferry,Alat,6410.0,5307.9,0.8281,-28.57,True,1,0-2 trains,1,,81.8,True
+V00378,2024-02-15,2024-02-01,winter,Kuryk,ferry,Alat,6450.0,1585.5,0.2458,-28.57,True,3,3+ trains,1,113,23.9,False
+V00379,2024-02-18,2024-02-01,winter,Aktau,container,Alat,5570.0,4323.5,0.7762,-28.57,True,0,0-2 trains,3,918,123.8,True
+V00380,2024-02-18,2024-02-01,winter,Kuryk,ferry,Turkmenbashi,7830.0,6906.6,0.8821,-28.57,True,1,0-2 trains,2,581,45.4,False
+V00381,2024-02-18,2024-02-01,winter,Kuryk,ferry,Alat,5050.0,1227.4,0.243,-28.57,True,1,0-2 trains,2,88,15.9,False
+V00382,2024-02-19,2024-02-01,winter,Aktau,ferry,Alat,6380.0,4383.4,0.6871,-28.57,True,1,0-2 trains,3,313,54.2,True
+V00383,2024-02-19,2024-02-01,winter,Aktau,dry cargo,Alat,5460.0,4145.4,0.7592,-28.57,True,1,0-2 trains,3,701,122.7,True
+V00384,2024-02-20,2024-02-01,winter,Aktau,dry cargo,Alat,3380.0,2823.8,0.8354,-28.57,True,4,3+ trains,3,517,34.8,False
+V00385,2024-02-21,2024-02-01,winter,Aktau,container,Alat,6030.0,4626.9,0.7673,-28.57,True,3,3+ trains,3,615,45.8,False
+V00386,2024-02-22,2024-02-01,winter,Aktau,dry cargo,Alat,6300.0,4750.7,0.7541,-28.57,True,2,0-2 trains,2,498,26.6,False
+V00387,2024-02-23,2024-02-01,winter,Aktau,dry cargo,Alat,6270.0,2222.4,0.3544,-28.57,True,0,0-2 trains,1,159,42.6,False
+V00388,2024-02-24,2024-02-01,winter,Aktau,container,Alat,6320.0,2448.5,0.3874,-28.57,True,2,0-2 trains,1,175,12.7,False
+V00389,2024-02-26,2024-02-01,winter,Kuryk,dry cargo,Alat,4210.0,3555.9,0.8446,-28.57,True,1,0-2 trains,2,741,160.6,True
+V00390,2024-03-02,2024-03-01,spring,Kuryk,dry cargo,Turkmenbashi,4490.0,3917.7,0.8725,-28.525,True,1,0-2 trains,1,1045,142.4,True
+V00391,2024-03-02,2024-03-01,spring,Kuryk,ferry,Alat,4880.0,4461.9,0.9143,-28.525,True,1,0-2 trains,1,1363,232.4,True
+V00392,2024-03-03,2024-03-01,spring,Aktau,ferry,Alat,5420.0,4225.3,0.7796,-28.525,True,2,0-2 trains,1,1344,166.5,True
+V00393,2024-03-03,2024-03-01,spring,Aktau,container,Alat,5330.0,4133.0,0.7754,-28.525,True,2,0-2 trains,1,1042,119.2,True
+V00394,2024-03-05,2024-03-01,spring,Aktau,container,Alat,5860.0,5391.5,0.9201,-28.525,True,0,0-2 trains,0,1060,116.3,True
+V00395,2024-03-05,2024-03-01,spring,Kuryk,ferry,Alat,5190.0,4334.4,0.8351,-28.525,True,2,0-2 trains,2,975,159.6,True
+V00396,2024-03-06,2024-03-01,spring,Kuryk,dry cargo,Alat,4680.0,4152.6,0.8873,-28.525,True,1,0-2 trains,2,866,160.9,True
+V00397,2024-03-07,2024-03-01,spring,Aktau,container,Alat,5640.0,4847.5,0.8595,-28.525,True,4,3+ trains,0,1100,125.1,True
+V00398,2024-03-07,2024-03-01,spring,Kuryk,ferry,Alat,5060.0,4306.4,0.8511,-28.525,True,0,0-2 trains,2,649,126.0,True
+V00399,2024-03-08,2024-03-01,spring,Kuryk,ferry,Alat,7990.0,7037.2,0.8808,-28.525,True,2,0-2 trains,1,,63.2,True
+V00400,2024-03-10,2024-03-01,spring,Aktau,container,Alat,6480.0,5071.8,0.7827,-28.525,True,2,0-2 trains,0,1055,98.1,True
+V00401,2024-03-10,2024-03-01,spring,Aktau,dry cargo,Alat,3390.0,2527.2,0.7455,-28.525,True,2,0-2 trains,0,693,75.5,True
+V00402,2024-03-10,2024-03-01,spring,Aktau,dry cargo,Alat,4680.0,3682.7,0.7869,-28.525,True,2,0-2 trains,0,1318,164.2,True
+V00403,2024-03-16,2024-03-01,spring,Aktau,dry cargo,Alat,5450.0,4163.4,0.7639,-28.525,True,0,0-2 trains,0,894,202.0,True
+V00404,2024-03-16,2024-03-01,spring,Kuryk,ferry,Alat,5430.0,4590.0,0.8453,-28.525,True,0,0-2 trains,0,672,154.9,True
+V00405,2024-03-16,2024-03-01,spring,Kuryk,ferry,Alat,7160.0,4811.7,0.672,-28.525,True,0,0-2 trains,0,344,81.1,True
+V00406,2024-03-17,2024-03-01,spring,Kuryk,ferry,Alat,5820.0,1309.1,0.2249,-28.525,True,1,0-2 trains,0,94,,
+V00407,2024-03-17,2024-03-01,spring,Aktau,ferry,Alat,6150.0,5522.0,0.8979,-28.525,True,0,0-2 trains,0,597,169.6,True
+V00408,2024-03-21,2024-03-01,spring,Aktau,ferry,Alat,6820.0,5546.1,0.8132,-28.525,True,4,3+ trains,2,683,42.8,False
+V00409,2024-03-21,2024-03-01,spring,Aktau,container,Turkmenbashi,5820.0,5140.9,0.8833,-28.525,True,4,3+ trains,2,1133,119.9,True
+V00410,2024-03-22,2024-03-01,spring,Kuryk,ferry,Turkmenbashi,7440.0,1300.1,0.1747,-28.525,True,1,0-2 trains,0,93,83.9,True
+V00411,2024-03-23,2024-03-01,spring,Aktau,dry cargo,Turkmenbashi,5540.0,5006.4,0.9037,-28.525,True,1,0-2 trains,2,478,50.5,True
+V00412,2024-03-25,2024-03-01,spring,Kuryk,ferry,Alat,6110.0,5270.6,0.8626,-28.525,True,,,0,503,60.6,True
+V00413,2024-03-25,2024-03-01,spring,Aktau,dry cargo,Alat,6600.0,157.5,0.0239,-28.525,True,2,0-2 trains,2,11,7.5,False
+V00414,2024-03-25,2024-03-01,spring,Aktau,container,Alat,5720.0,4600.7,0.8043,-28.525,True,2,0-2 trains,2,340,55.2,True
+V00415,2024-03-26,2024-03-01,spring,Kuryk,ferry,Alat,5800.0,3415.0,0.5888,-28.525,True,,,0,244,40.1,False
+V00416,2024-03-26,2024-03-01,spring,Aktau,dry cargo,Alat,4770.0,1505.5,0.3156,-28.525,True,0,0-2 trains,1,108,24.7,False
+V00417,2024-03-28,2024-03-01,spring,Aktau,container,Alat,5740.0,467.9,0.0815,-28.525,True,0,0-2 trains,0,33,27.8,False
+V00418,2024-03-28,2024-03-01,spring,Aktau,dry cargo,Turkmenbashi,3110.0,2699.1,0.8679,-28.525,True,0,0-2 trains,0,226,21.9,False
+V00419,2024-03-29,2024-03-01,spring,Aktau,dry cargo,Turkmenbashi,3230.0,2475.7,0.7665,-28.525,True,2,0-2 trains,0,177,12.3,False
+V00420,2024-03-30,2024-03-01,spring,Kuryk,ferry,Alat,7760.0,1549.0,0.1996,-28.525,True,1,0-2 trains,0,111,17.2,False
+V00421,2024-03-30,2024-03-01,spring,Kuryk,ferry,Alat,5880.0,3835.6,0.6523,-28.525,True,1,0-2 trains,0,274,27.5,False
+V00422,2024-03-30,2024-03-01,spring,Aktau,ferry,Alat,4970.0,4416.0,0.8885,-28.525,True,6,3+ trains,0,611,13.6,False
+V00423,2024-04-01,2024-04-01,spring,Kuryk,ferry,Alat,7920.0,1178.2,0.1488,-28.48,False,1,0-2 trains,0,84,29.1,False
+V00424,2024-04-01,2024-04-01,spring,Aktau,container,Alat,4620.0,3797.1,0.8219,-28.48,False,2,0-2 trains,0,902,57.3,True
+V00425,2024-04-02,2024-04-01,spring,Kuryk,dry cargo,Alat,6870.0,3201.2,0.466,-28.48,False,2,0-2 trains,0,229,17.8,False
+V00426,2024-04-03,2024-04-01,spring,Aktau,dry cargo,Alat,4430.0,3704.9,0.8363,-28.48,False,0,0-2 trains,0,582,79.8,True
+V00427,2024-04-03,2024-04-01,spring,Aktau,container,Alat,5610.0,4440.0,0.7914,-28.48,False,0,0-2 trains,0,317,45.4,False
+V00428,2024-04-03,2024-04-01,spring,Aktau,ferry,Alat,6570.0,6002.7,0.9137,-28.48,False,0,0-2 trains,0,1011,85.3,True
+V00429,2024-04-04,2024-04-01,spring,Aktau,dry cargo,Alat,5720.0,3074.2,0.5374,-28.48,False,4,3+ trains,0,305,19.7,False
+V00430,2024-04-04,2024-04-01,spring,Aktau,dry cargo,Alat,5440.0,2639.4,0.4852,-28.48,False,4,3+ trains,0,189,16.9,False
+V00431,2024-04-04,2024-04-01,spring,Kuryk,dry cargo,Alat,4850.0,1489.6,0.3071,-28.48,False,1,0-2 trains,0,106,53.1,True
+V00432,2024-04-05,2024-04-01,spring,Aktau,ferry,Turkmenbashi,6230.0,856.1,0.1374,-28.48,False,3,3+ trains,0,61,19.2,False
+V00433,2024-04-05,2024-04-01,spring,Aktau,container,Alat,4570.0,4068.0,0.8902,-28.48,False,3,3+ trains,0,352,19.8,False
+V00434,2024-04-08,2024-04-01,spring,Kuryk,ferry,Alat,5000.0,4754.7,0.9509,-28.48,False,0,0-2 trains,0,582,75.4,True
+V00435,2024-04-09,2024-04-01,spring,Aktau,dry cargo,Alat,5350.0,4240.4,0.7926,-28.48,False,,,0,743,71.2,True
+V00436,2024-04-09,2024-04-01,spring,Kuryk,dry cargo,Alat,5740.0,3388.1,0.5903,-28.48,False,1,0-2 trains,0,242,61.2,True
+V00437,2024-04-10,2024-04-01,spring,Aktau,container,Alat,5550.0,5065.0,0.9126,-28.48,False,1,0-2 trains,0,660,75.6,True
+V00438,2024-04-13,2024-04-01,spring,Aktau,container,Alat,4310.0,3566.1,0.8274,-28.48,False,1,0-2 trains,0,493,108.5,True
+V00439,2024-04-14,2024-04-01,spring,Aktau,ferry,Turkmenbashi,4810.0,4030.2,0.8379,-28.48,False,2,0-2 trains,0,332,46.4,False
+V00440,2024-04-14,2024-04-01,spring,Kuryk,dry cargo,Alat,4230.0,3625.3,0.857,-28.48,False,1,0-2 trains,0,310,85.2,True
+V00441,2024-04-15,2024-04-01,spring,Kuryk,ferry,Turkmenbashi,5600.0,2199.2,0.3927,-28.48,False,0,0-2 trains,0,157,31.6,False
+V00442,2024-04-16,2024-04-01,spring,Aktau,dry cargo,Alat,6510.0,4676.8,0.7184,-28.48,False,1,0-2 trains,0,334,45.1,False
+V00443,2024-04-18,2024-04-01,spring,Aktau,dry cargo,Alat,5640.0,3102.0,0.55,-28.48,False,3,3+ trains,0,324,49.3,True
+V00444,2024-04-19,2024-04-01,spring,Kuryk,dry cargo,Alat,4680.0,3220.3,0.6881,-28.48,False,1,0-2 trains,0,230,21.4,False
+V00445,2024-04-20,2024-04-01,spring,Kuryk,dry cargo,Alat,3620.0,1400.9,0.387,-28.48,False,1,0-2 trains,0,100,20.8,False
+V00446,2024-04-23,2024-04-01,spring,Aktau,container,Alat,5430.0,4496.5,0.8281,-28.48,False,2,0-2 trains,0,1159,115.6,True
+V00447,2024-04-24,2024-04-01,spring,Aktau,dry cargo,Alat,5220.0,4358.2,0.8349,-28.48,False,0,0-2 trains,0,926,130.7,True
+V00448,2024-04-25,2024-04-01,spring,Aktau,dry cargo,Alat,6340.0,5172.5,0.8159,-28.48,False,2,0-2 trains,0,694,124.8,True
+V00449,2024-04-25,2024-04-01,spring,Aktau,container,Alat,5830.0,3427.9,0.588,-28.48,False,2,0-2 trains,0,245,65.3,True
+V00450,2024-04-25,2024-04-01,spring,Kuryk,ferry,Alat,7350.0,6451.5,0.8778,-28.48,False,1,0-2 trains,0,624,73.2,True
+V00451,2024-04-28,2024-04-01,spring,Kuryk,ferry,Turkmenbashi,6740.0,3439.1,0.5103,-28.48,False,0,0-2 trains,1,246,79.2,True
+V00452,2024-04-29,2024-04-01,spring,Aktau,ferry,Alat,5080.0,4383.9,0.863,-28.48,False,1,0-2 trains,0,563,83.4,True
+V00453,2024-04-29,2024-04-01,spring,Aktau,dry cargo,Alat,6900.0,3500.7,0.5073,-28.48,False,1,0-2 trains,0,250,45.2,False
+V00454,2024-05-02,2024-05-01,spring,Aktau,dry cargo,Turkmenbashi,4910.0,3876.5,0.7895,-28.377,False,2,0-2 trains,0,306,40.8,False
+V00455,2024-05-03,2024-05-01,spring,Aktau,container,Alat,6370.0,1916.3,0.3008,-28.377,False,0,0-2 trains,0,137,33.4,False
+V00456,2024-05-07,2024-05-01,spring,Aktau,ferry,Alat,6830.0,4352.1,0.6372,-28.377,False,2,0-2 trains,0,311,59.7,True
+V00457,2024-05-10,2024-05-01,spring,Aktau,dry cargo,Alat,3990.0,2774.6,0.6954,-28.377,False,2,0-2 trains,0,198,36.1,False
+V00458,2024-05-11,2024-05-01,spring,Kuryk,dry cargo,Turkmenbashi,6040.0,4954.4,0.8203,-28.377,False,0,0-2 trains,1,420,,
+V00459,2024-05-11,2024-05-01,spring,Kuryk,ferry,Alat,4970.0,4510.4,0.9075,-28.377,False,0,0-2 trains,1,743,231.1,True
+V00460,2024-05-13,2024-05-01,spring,Aktau,ferry,Alat,7090.0,2569.1,0.3624,-28.377,False,2,0-2 trains,0,184,52.3,True
+V00461,2024-05-15,2024-05-01,spring,Kuryk,ferry,Alat,7660.0,7346.9,0.9591,-28.377,False,0,0-2 trains,1,599,75.1,True
+V00462,2024-05-16,2024-05-01,spring,Aktau,container,Alat,5840.0,3739.1,0.6403,-28.377,False,0,0-2 trains,1,267,,
+V00463,2024-05-17,2024-05-01,spring,Kuryk,ferry,Alat,6030.0,2533.6,0.4202,-28.377,False,0,0-2 trains,1,181,,
+V00464,2024-05-19,2024-05-01,spring,Aktau,dry cargo,Turkmenbashi,5610.0,4151.4,0.74,-28.377,False,3,3+ trains,1,416,47.0,False
+V00465,2024-05-20,2024-05-01,spring,Aktau,ferry,Turkmenbashi,7960.0,4759.8,0.598,-28.377,False,0,0-2 trains,1,340,28.2,False
+V00466,2024-05-22,2024-05-01,spring,Aktau,ferry,Turkmenbashi,6270.0,1373.7,0.2191,-28.377,False,2,0-2 trains,1,98,22.6,False
+V00467,2024-05-23,2024-05-01,spring,Kuryk,ferry,Alat,6370.0,3764.0,0.5909,-28.377,False,1,0-2 trains,1,269,95.2,True
+V00468,2024-05-23,2024-05-01,spring,Kuryk,dry cargo,Turkmenbashi,6670.0,1557.1,0.2334,-28.377,False,1,0-2 trains,1,111,12.6,False
+V00469,2024-05-24,2024-05-01,spring,Kuryk,ferry,Turkmenbashi,7740.0,1590.7,0.2055,-28.377,False,1,0-2 trains,0,114,,
+V00470,2024-05-25,2024-05-01,spring,Aktau,container,Alat,4300.0,1356.7,0.3155,-28.377,False,0,0-2 trains,0,97,77.1,True
+V00471,2024-05-26,2024-05-01,spring,Kuryk,ferry,Alat,7470.0,4734.3,0.6338,-28.377,False,3,3+ trains,0,338,13.7,False
+V00472,2024-05-29,2024-05-01,spring,Aktau,container,Alat,6090.0,4255.0,0.6987,-28.377,False,2,0-2 trains,0,304,29.6,False
+V00473,2024-05-31,2024-05-01,spring,Kuryk,ferry,Alat,6580.0,5938.3,0.9025,-28.377,False,1,0-2 trains,0,599,78.8,True
+V00474,2024-06-01,2024-06-01,summer,Kuryk,ferry,Turkmenbashi,4910.0,2454.6,0.4999,-28.255,False,2,0-2 trains,0,175,35.7,False
+V00475,2024-06-01,2024-06-01,summer,Aktau,container,Turkmenbashi,5700.0,4784.0,0.8393,-28.255,False,2,0-2 trains,0,610,74.5,True
+V00476,2024-06-03,2024-06-01,summer,Aktau,dry cargo,Alat,6440.0,5101.7,0.7922,-28.255,False,2,0-2 trains,0,547,50.9,True
+V00477,2024-06-03,2024-06-01,summer,Kuryk,ferry,Alat,4880.0,4427.1,0.9072,-28.255,False,1,0-2 trains,0,316,41.0,False
+V00478,2024-06-05,2024-06-01,summer,Kuryk,ferry,Alat,5040.0,4331.5,0.8594,-28.255,False,2,0-2 trains,0,309,32.4,False
+V00479,2024-06-05,2024-06-01,summer,Aktau,dry cargo,Turkmenbashi,5860.0,4560.7,0.7783,-28.255,False,5,3+ trains,0,877,,
+V00480,2024-06-06,2024-06-01,summer,Aktau,ferry,Alat,6390.0,5660.9,0.8859,-28.255,False,1,0-2 trains,0,551,31.8,False
+V00481,2024-06-07,2024-06-01,summer,Aktau,container,Alat,5070.0,3281.8,0.6473,-28.255,False,1,0-2 trains,0,234,36.4,False
+V00482,2024-06-08,2024-06-01,summer,Aktau,dry cargo,Alat,6680.0,1660.0,0.2485,-28.255,False,,,0,119,23.7,False
+V00483,2024-06-10,2024-06-01,summer,Aktau,dry cargo,Alat,4330.0,3788.8,0.875,-28.255,False,1,0-2 trains,0,420,54.7,True
+V00484,2024-06-10,2024-06-01,summer,Kuryk,ferry,Turkmenbashi,6480.0,4192.7,0.647,-28.255,False,1,0-2 trains,0,299,70.0,True
+V00485,2024-06-12,2024-06-01,summer,Aktau,dry cargo,Alat,4590.0,2089.0,0.4551,-28.255,False,1,0-2 trains,0,149,,
+V00486,2024-06-15,2024-06-01,summer,Aktau,dry cargo,Alat,3750.0,2821.6,0.7524,-28.255,False,0,0-2 trains,0,202,62.4,True
+V00487,2024-06-15,2024-06-01,summer,Kuryk,dry cargo,Alat,3880.0,3788.6,0.9764,-28.255,False,,,0,512,,
+V00488,2024-06-18,2024-06-01,summer,Kuryk,ferry,Alat,5770.0,5482.2,0.9501,-28.255,False,1,0-2 trains,1,813,90.6,True
+V00489,2024-06-19,2024-06-01,summer,Aktau,container,Alat,4760.0,4583.7,0.963,-28.255,False,3,3+ trains,0,375,24.1,False
+V00490,2024-06-21,2024-06-01,summer,Aktau,container,Alat,4660.0,3920.4,0.8413,-28.255,False,2,0-2 trains,0,511,45.2,False
+V00491,2024-06-22,2024-06-01,summer,Aktau,ferry,Turkmenbashi,7310.0,6442.1,0.8813,-28.255,False,2,0-2 trains,0,460,22.5,False
+V00492,2024-06-23,2024-06-01,summer,Aktau,dry cargo,Alat,4450.0,2875.4,0.6462,-28.255,False,2,0-2 trains,0,205,16.6,False
+V00493,2024-06-23,2024-06-01,summer,Kuryk,ferry,Alat,7780.0,7348.0,0.9445,-28.255,False,2,0-2 trains,1,815,133.6,True
+V00494,2024-06-26,2024-06-01,summer,Kuryk,ferry,Alat,7890.0,6897.4,0.8742,-28.255,False,2,0-2 trains,0,914,120.2,True
+V00495,2024-06-26,2024-06-01,summer,Kuryk,dry cargo,Alat,4710.0,4057.7,0.8615,-28.255,False,2,0-2 trains,0,331,41.4,False
+V00496,2024-06-27,2024-06-01,summer,Aktau,ferry,Alat,5310.0,4476.6,0.8431,-28.255,False,1,0-2 trains,0,503,61.3,True
+V00497,2024-06-28,2024-06-01,summer,Kuryk,ferry,Turkmenbashi,5060.0,1842.9,0.3642,-28.255,False,,,0,132,54.4,True
+V00498,2024-06-29,2024-06-01,summer,Aktau,ferry,Alat,6640.0,6445.5,0.9707,-28.255,False,2,0-2 trains,0,697,63.3,True
+V00499,2024-06-29,2024-06-01,summer,Kuryk,ferry,Turkmenbashi,6540.0,4631.9,0.7082,-28.255,False,3,3+ trains,0,331,10.3,False
+V00500,2024-06-30,2024-06-01,summer,Aktau,ferry,Turkmenbashi,7860.0,4758.4,0.6054,-28.255,False,2,0-2 trains,0,340,30.4,False
+V00501,2024-07-01,2024-07-01,summer,Aktau,dry cargo,Turkmenbashi,4460.0,1227.8,0.2753,-28.292,False,1,0-2 trains,0,88,18.5,False
+V00502,2024-07-02,2024-07-01,summer,Kuryk,ferry,Turkmenbashi,6080.0,5280.6,0.8685,-28.292,False,3,3+ trains,0,377,20.7,False
+V00503,2024-07-02,2024-07-01,summer,Aktau,dry cargo,Alat,5460.0,2648.9,0.4851,-28.292,False,4,3+ trains,0,189,24.0,False
+V00504,2024-07-02,2024-07-01,summer,Aktau,container,Alat,4700.0,3857.1,0.8207,-28.292,False,4,3+ trains,0,465,18.4,False
+V00505,2024-07-03,2024-07-01,summer,Aktau,container,Alat,4170.0,1657.9,0.3976,-28.292,False,1,0-2 trains,0,118,18.2,False
+V00506,2024-07-05,2024-07-01,summer,Aktau,ferry,Alat,6030.0,1502.9,0.2492,-28.292,False,2,0-2 trains,0,212,38.2,False
+V00507,2024-07-06,2024-07-01,summer,Aktau,container,Alat,5310.0,3055.4,0.5754,-28.292,False,,,0,218,37.3,False
+V00508,2024-07-12,2024-07-01,summer,Aktau,dry cargo,Alat,5310.0,4893.2,0.9215,-28.292,False,0,0-2 trains,0,452,119.4,True
+V00509,2024-07-15,2024-07-01,summer,Kuryk,dry cargo,Alat,5330.0,4518.3,0.8477,-28.292,False,0,0-2 trains,1,1579,260.0,True
+V00510,2024-07-15,2024-07-01,summer,Kuryk,dry cargo,Alat,4420.0,3822.8,0.8649,-28.292,False,0,0-2 trains,1,1256,198.9,True
+V00511,2024-07-18,2024-07-01,summer,Aktau,dry cargo,Turkmenbashi,3920.0,3147.8,0.803,-28.292,False,0,0-2 trains,1,678,109.8,True
+V00513,2024-07-18,2024-07-01,summer,Kuryk,ferry,Alat,6530.0,6402.7,0.9805,-28.292,False,0,0-2 trains,1,773,167.5,True
+V00514,2024-07-18,2024-07-01,summer,Kuryk,ferry,Alat,5020.0,4332.7,0.8631,-28.292,False,0,0-2 trains,1,1082,,
+V00515,2024-07-21,2024-07-01,summer,Aktau,dry cargo,Alat,3790.0,3254.9,0.8588,-28.292,False,1,0-2 trains,1,649,148.1,True
+V00516,2024-07-23,2024-07-01,summer,Kuryk,ferry,Alat,7180.0,6588.6,0.9176,-28.292,False,0,0-2 trains,0,717,186.7,True
+V00517,2024-07-24,2024-07-01,summer,Aktau,ferry,Alat,5530.0,5198.0,0.94,-28.292,False,2,0-2 trains,1,614,178.9,True
+V00518,2024-07-26,2024-07-01,summer,Aktau,ferry,Alat,5240.0,4887.3,0.9327,-28.292,False,1,0-2 trains,1,511,94.4,True
+V00519,2024-07-27,2024-07-01,summer,Kuryk,dry cargo,Alat,6710.0,5937.2,0.8848,-28.292,False,1,0-2 trains,1,666,122.0,True
+V00520,2024-07-28,2024-07-01,summer,Aktau,dry cargo,Alat,3760.0,3252.5,0.865,-28.292,False,0,0-2 trains,1,280,59.7,True
+V00521,2024-07-28,2024-07-01,summer,Aktau,dry cargo,Alat,3230.0,669.5,0.2073,-28.292,False,0,0-2 trains,1,48,41.7,False
+V00522,2024-07-29,2024-07-01,summer,Kuryk,ferry,Alat,7990.0,3143.6,0.3934,-28.292,False,1,0-2 trains,1,225,,
+V00523,2024-07-29,2024-07-01,summer,Kuryk,ferry,Alat,4790.0,4468.3,0.9328,-28.292,False,1,0-2 trains,1,544,100.8,True
+V00524,2024-07-31,2024-07-01,summer,Kuryk,ferry,Alat,4520.0,2925.9,0.6473,-28.292,False,2,0-2 trains,1,209,17.1,False
+V00527,2024-08-04,2024-08-01,summer,Aktau,container,Turkmenbashi,4240.0,3930.3,0.927,-28.367,False,1,0-2 trains,0,341,59.5,True
+V00528,2024-08-05,2024-08-01,summer,Aktau,container,Turkmenbashi,4500.0,2351.4,0.5225,-28.367,False,1,0-2 trains,0,168,27.7,False
+V00529,2024-08-08,2024-08-01,summer,Aktau,dry cargo,Turkmenbashi,7000.0,5624.1,0.8034,-28.367,False,2,0-2 trains,0,575,37.3,False
+V00530,2024-08-10,2024-08-01,summer,Aktau,ferry,Turkmenbashi,5100.0,3788.1,0.7428,-28.367,False,1,0-2 trains,0,271,43.3,False
+V00531,2024-08-11,2024-08-01,summer,Kuryk,ferry,Alat,5350.0,5118.8,0.9568,-28.367,False,0,0-2 trains,0,1195,,
+V00532,2024-08-12,2024-08-01,summer,Aktau,dry cargo,Alat,5860.0,1285.2,0.2193,-28.367,False,2,0-2 trains,0,92,10.6,False
+V00533,2024-08-13,2024-08-01,summer,Aktau,container,Turkmenbashi,5540.0,2650.6,0.4784,-28.367,False,1,0-2 trains,0,189,28.2,False
+V00534,2024-08-16,2024-08-01,summer,Aktau,dry cargo,Alat,3820.0,3297.6,0.8632,-28.367,False,4,3+ trains,0,507,41.6,False
+V00535,2024-08-20,2024-08-01,summer,Kuryk,dry cargo,Alat,5950.0,5596.7,0.9406,-28.367,False,0,0-2 trains,1,998,308.9,True
+V00536,2024-08-20,2024-08-01,summer,Kuryk,ferry,Alat,4700.0,4306.7,0.9163,-28.367,False,0,0-2 trains,1,1305,343.9,True
+V00538,2024-08-23,2024-08-01,summer,Aktau,container,Alat,5820.0,5024.7,0.8634,-28.367,False,1,0-2 trains,0,1012,116.6,True
+V00539,2024-08-23,2024-08-01,summer,Aktau,dry cargo,Alat,4650.0,3742.6,0.8049,-28.367,False,1,0-2 trains,0,1468,175.2,True
+V00540,2024-08-24,2024-08-01,summer,Kuryk,dry cargo,Alat,3730.0,3587.6,0.9618,-28.367,False,1,0-2 trains,2,998,311.4,True
+V00541,2024-08-26,2024-08-01,summer,Aktau,container,Alat,5040.0,4129.3,0.8193,-28.367,False,1,0-2 trains,0,955,171.5,True
+V00542,2024-08-26,2024-08-01,summer,Aktau,dry cargo,Alat,4400.0,4019.4,0.9135,-28.367,False,1,0-2 trains,0,363,72.0,True
+V00543,2024-08-26,2024-08-01,summer,Kuryk,ferry,Alat,4750.0,4428.1,0.9322,-28.367,False,1,0-2 trains,1,430,83.6,True
+V00544,2024-08-26,2024-08-01,summer,Kuryk,ferry,Alat,7850.0,7428.4,0.9463,-28.367,False,1,0-2 trains,1,1057,167.6,True
+V00545,2024-08-26,2024-08-01,summer,Aktau,dry cargo,Alat,5160.0,4157.2,0.8057,-28.367,False,1,0-2 trains,0,660,139.9,True
+V00546,2024-08-28,2024-08-01,summer,Aktau,ferry,Alat,5090.0,4370.5,0.8586,-28.367,False,1,0-2 trains,0,451,36.8,False
+V00547,2024-08-29,2024-08-01,summer,Kuryk,ferry,Turkmenbashi,6060.0,5680.0,0.9373,-28.367,False,0,0-2 trains,1,513,69.9,True
+V00548,2024-08-30,2024-08-01,summer,Kuryk,ferry,Turkmenbashi,6690.0,1501.0,0.2244,-28.367,False,0,0-2 trains,0,107,48.0,False
+V00549,2024-09-01,2024-09-01,autumn,Aktau,container,Alat,4370.0,3660.0,0.8375,-28.427,False,1,0-2 trains,0,415,,
+V00550,2024-09-02,2024-09-01,autumn,Kuryk,ferry,Alat,5870.0,4910.1,0.8365,-28.427,False,2,0-2 trains,0,473,43.7,False
+V00551,2024-09-03,2024-09-01,autumn,Aktau,container,Alat,6440.0,3311.7,0.5142,-28.427,False,0,0-2 trains,0,237,45.0,False
+V00552,2024-09-03,2024-09-01,autumn,Aktau,dry cargo,Alat,3560.0,3079.0,0.8649,-28.427,False,0,0-2 trains,0,456,69.5,True
+V00553,2024-09-04,2024-09-01,autumn,Aktau,dry cargo,Alat,6220.0,4446.8,0.7149,-28.427,False,3,3+ trains,0,318,16.5,False
+V00554,2024-09-05,2024-09-01,autumn,Kuryk,ferry,Alat,5100.0,4894.5,0.9597,-28.427,False,1,0-2 trains,1,397,48.2,True
+V00555,2024-09-05,2024-09-01,autumn,Kuryk,ferry,Alat,6090.0,666.8,0.1095,-28.427,False,1,0-2 trains,1,48,21.2,False
+V00556,2024-09-08,2024-09-01,autumn,Aktau,dry cargo,Turkmenbashi,4740.0,1326.2,0.2798,-28.427,False,2,0-2 trains,0,216,44.5,False
+V00557,2024-09-12,2024-09-01,autumn,Kuryk,ferry,Alat,6360.0,5826.7,0.9161,-28.427,False,1,0-2 trains,0,1280,138.5,True
+V00558,2024-09-13,2024-09-01,autumn,Aktau,dry cargo,Alat,6390.0,5747.8,0.8995,-28.427,False,2,0-2 trains,2,578,96.8,True
+V00559,2024-09-13,2024-09-01,autumn,Aktau,container,Turkmenbashi,6270.0,4001.7,0.6382,-28.427,False,2,0-2 trains,2,286,22.6,False
+V00560,2024-09-15,2024-09-01,autumn,Kuryk,ferry,Turkmenbashi,7290.0,6010.0,0.8244,-28.427,False,0,0-2 trains,1,945,160.0,True
+V00561,2024-09-19,2024-09-01,autumn,Kuryk,ferry,Turkmenbashi,6370.0,5209.5,0.8178,-28.427,False,1,0-2 trains,2,911,,
+V00562,2024-09-21,2024-09-01,autumn,Kuryk,dry cargo,Alat,5260.0,4714.0,0.8962,-28.427,False,1,0-2 trains,1,420,47.1,False
+V00563,2024-09-21,2024-09-01,autumn,Kuryk,ferry,Turkmenbashi,5510.0,4845.4,0.8794,-28.427,False,1,0-2 trains,1,855,168.6,True
+V00565,2024-09-22,2024-09-01,autumn,Aktau,container,Turkmenbashi,4580.0,4021.1,0.878,-28.427,False,5,3+ trains,2,2515,212.5,True
+V00566,2024-09-22,2024-09-01,autumn,Kuryk,ferry,Alat,7210.0,2407.2,0.3339,-28.427,False,0,0-2 trains,1,172,41.2,False
+V00567,2024-09-22,2024-09-01,autumn,Aktau,ferry,Alat,5500.0,4942.1,0.8986,-28.427,False,5,3+ trains,2,1750,72.3,True
+V00568,2024-09-23,2024-09-01,autumn,Aktau,container,Alat,4790.0,3858.1,0.8054,-28.427,False,1,0-2 trains,2,,71.7,True
+V00569,2024-09-23,2024-09-01,autumn,Aktau,dry cargo,Alat,6800.0,5065.0,0.7449,-28.427,False,1,0-2 trains,2,,75.1,True
+V00570,2024-09-26,2024-09-01,autumn,Aktau,container,Alat,4480.0,4079.7,0.9106,-28.427,False,2,0-2 trains,1,1409,,
+V00571,2024-09-26,2024-09-01,autumn,Kuryk,dry cargo,Turkmenbashi,5340.0,3101.8,0.5809,-28.427,False,,,0,222,41.2,False
+V00572,2024-09-27,2024-09-01,autumn,Aktau,dry cargo,Alat,6240.0,4890.4,0.7837,-28.427,False,2,0-2 trains,1,1234,127.5,True
+V00573,2024-09-28,2024-09-01,autumn,Kuryk,ferry,Alat,7110.0,1140.2,0.1604,-28.427,False,0,0-2 trains,0,81,43.9,False
+V00574,2024-09-29,2024-09-01,autumn,Kuryk,ferry,Alat,6240.0,1430.1,0.2292,-28.427,False,1,0-2 trains,0,102,12.5,False
+V00575,2024-09-30,2024-09-01,autumn,Aktau,container,Alat,5630.0,3775.8,0.6707,-28.427,False,2,0-2 trains,0,270,37.9,False
+V00576,2024-09-30,2024-09-01,autumn,Aktau,dry cargo,Turkmenbashi,5000.0,4178.1,0.8356,-28.427,False,2,0-2 trains,0,688,59.6,True
+V00577,2024-09-30,2024-09-01,autumn,Aktau,container,Alat,6400.0,5422.7,0.8473,-28.427,False,2,0-2 trains,0,955,93.6,True
+V00578,2024-09-30,2024-09-01,autumn,Aktau,container,Alat,5490.0,4577.8,0.8338,-28.427,False,,,0,1282,133.1,True
+V00579,2024-09-30,2024-09-01,autumn,Aktau,ferry,Alat,4710.0,4161.7,0.8836,-28.427,False,2,0-2 trains,0,1699,189.7,True
+V00580,2024-10-01,2024-10-01,autumn,Aktau,container,Alat,6480.0,4852.0,0.7488,-28.583,True,2,0-2 trains,0,388,23.7,False
+V00581,2024-10-04,2024-10-01,autumn,Aktau,container,Alat,4160.0,3352.2,0.8058,-28.583,True,1,0-2 trains,0,1227,61.2,True
+V00582,2024-10-04,2024-10-01,autumn,Kuryk,ferry,Alat,7990.0,1450.2,0.1815,-28.583,True,1,0-2 trains,2,104,105.3,True
+V00583,2024-10-05,2024-10-01,autumn,Aktau,dry cargo,Alat,3200.0,2517.6,0.7867,-28.583,True,1,0-2 trains,0,987,69.6,True
+V00584,2024-10-07,2024-10-01,autumn,Aktau,dry cargo,Alat,5640.0,4308.0,0.7638,-28.583,True,0,0-2 trains,1,958,108.7,True
+V00585,2024-10-07,2024-10-01,autumn,Aktau,dry cargo,Alat,3060.0,2481.4,0.8109,-28.583,True,0,0-2 trains,1,1135,99.2,True
+V00586,2024-10-08,2024-10-01,autumn,Aktau,container,Alat,5920.0,5112.4,0.8636,-28.583,True,1,0-2 trains,1,742,,
+V00587,2024-10-09,2024-10-01,autumn,Aktau,container,Turkmenbashi,5250.0,4228.0,0.8053,-28.583,True,3,3+ trains,1,684,88.1,True
+V00588,2024-10-10,2024-10-01,autumn,Kuryk,ferry,Turkmenbashi,5460.0,4946.6,0.906,-28.583,True,1,0-2 trains,2,506,74.0,True
+V00589,2024-10-11,2024-10-01,autumn,Kuryk,ferry,Alat,5370.0,4748.6,0.8843,-28.583,True,2,0-2 trains,1,467,42.3,False
+V00590,2024-10-13,2024-10-01,autumn,Kuryk,dry cargo,Alat,6500.0,4703.2,0.7236,-28.583,True,0,0-2 trains,2,336,49.3,True
+V00591,2024-10-16,2024-10-01,autumn,Kuryk,ferry,Alat,5350.0,4076.8,0.762,-28.583,True,0,0-2 trains,1,291,34.2,False
+V00592,2024-10-19,2024-10-01,autumn,Aktau,container,Turkmenbashi,4760.0,4254.2,0.8937,-28.583,True,0,0-2 trains,1,1942,261.2,True
+V00593,2024-10-20,2024-10-01,autumn,Aktau,container,Alat,5950.0,5005.7,0.8413,-28.583,True,1,0-2 trains,1,1741,253.5,True
+V00594,2024-10-21,2024-10-01,autumn,Kuryk,ferry,Alat,6490.0,1489.8,0.2296,-28.583,True,1,0-2 trains,1,106,7.9,False
+V00595,2024-10-22,2024-10-01,autumn,Kuryk,dry cargo,Alat,3500.0,1316.5,0.3761,-28.583,True,2,0-2 trains,1,94,9.7,False
+V00596,2024-10-23,2024-10-01,autumn,Aktau,container,Alat,4740.0,3689.0,0.7783,-28.583,True,1,0-2 trains,1,1581,263.1,True
+V00597,2024-10-23,2024-10-01,autumn,Kuryk,ferry,Alat,6810.0,1560.1,0.2291,-28.583,True,1,0-2 trains,1,111,15.4,False
+V00598,2024-10-25,2024-10-01,autumn,Kuryk,ferry,Alat,6390.0,5594.6,0.8755,-28.583,True,1,0-2 trains,1,440,32.2,False
+V00599,2024-10-26,2024-10-01,autumn,Kuryk,dry cargo,Alat,4880.0,3861.9,0.7914,-28.583,True,4,3+ trains,1,479,24.9,False
+V00600,2024-10-27,2024-10-01,autumn,Aktau,container,Alat,4110.0,3329.4,0.8101,-28.583,True,1,0-2 trains,1,1677,362.9,True
+V00601,2024-10-29,2024-10-01,autumn,Kuryk,dry cargo,Alat,4830.0,3577.3,0.7406,-28.583,True,1,0-2 trains,0,508,81.6,True
+V00602,2024-10-30,2024-10-01,autumn,Aktau,dry cargo,Turkmenbashi,4140.0,3042.0,0.7348,-28.583,True,1,0-2 trains,1,1767,404.7,True
+V00603,2024-11-02,2024-11-01,autumn,Kuryk,ferry,Alat,7300.0,7026.2,0.9625,-28.607,True,4,3+ trains,0,960,111.1,True
+V00604,2024-11-03,2024-11-01,autumn,Kuryk,ferry,Alat,4820.0,4655.9,0.966,-28.607,True,,,0,873,55.3,True
+V00605,2024-11-04,2024-11-01,autumn,Aktau,dry cargo,Alat,4910.0,3939.8,0.8024,-28.607,True,2,0-2 trains,2,2198,414.8,True
+V00606,2024-11-04,2024-11-01,autumn,Aktau,container,Alat,5980.0,4638.5,0.7757,-28.607,True,2,0-2 trains,2,2529,481.0,True
+V00607,2024-11-04,2024-11-01,autumn,Kuryk,dry cargo,Alat,5270.0,4893.6,0.9286,-28.607,True,3,3+ trains,0,350,23.7,False
+V00608,2024-11-04,2024-11-01,autumn,Kuryk,ferry,Alat,7310.0,6950.6,0.9508,-28.607,True,3,3+ trains,0,846,38.4,False
+V00609,2024-11-06,2024-11-01,autumn,Aktau,container,Alat,4820.0,3903.1,0.8098,-28.607,True,0,0-2 trains,2,2467,369.8,True
+V00610,2024-11-07,2024-11-01,autumn,Aktau,container,Alat,4780.0,4001.7,0.8372,-28.607,True,0,0-2 trains,2,2188,306.4,True
+V00611,2024-11-07,2024-11-01,autumn,Kuryk,ferry,Alat,7670.0,5745.9,0.7491,-28.607,True,1,0-2 trains,1,410,36.8,False
+V00612,2024-11-08,2024-11-01,autumn,Aktau,container,Alat,5970.0,4941.6,0.8277,-28.607,True,2,0-2 trains,2,1792,192.1,True
+V00613,2024-11-08,2024-11-01,autumn,Aktau,container,Alat,5880.0,4609.9,0.784,-28.607,True,2,0-2 trains,2,2121,271.8,True
+V00614,2024-11-09,2024-11-01,autumn,Aktau,container,Alat,4630.0,3476.0,0.7508,-28.607,True,3,3+ trains,2,1702,227.1,True
+V00615,2024-11-10,2024-11-01,autumn,Aktau,container,Alat,6330.0,5328.5,0.8418,-28.607,True,0,0-2 trains,1,1453,207.2,True
+V00616,2024-11-10,2024-11-01,autumn,Kuryk,ferry,Alat,4920.0,4177.3,0.849,-28.607,True,4,3+ trains,1,381,37.3,False
+V00617,2024-11-11,2024-11-01,autumn,Aktau,dry cargo,Alat,6880.0,5117.9,0.7439,-28.607,True,2,0-2 trains,1,1073,169.1,True
+V00618,2024-11-11,2024-11-01,autumn,Aktau,container,Turkmenbashi,4580.0,3671.5,0.8016,-28.607,True,2,0-2 trains,1,707,142.7,True
+V00619,2024-11-12,2024-11-01,autumn,Kuryk,ferry,Alat,5550.0,3965.0,0.7144,-28.607,True,2,0-2 trains,1,283,47.2,False
+V00620,2024-11-15,2024-11-01,autumn,Aktau,dry cargo,Alat,4220.0,3528.6,0.8362,-28.607,True,2,0-2 trains,0,669,,
+V00621,2024-11-17,2024-11-01,autumn,Aktau,container,Alat,5350.0,4104.2,0.7671,-28.607,True,3,3+ trains,0,979,189.7,True
+V00622,2024-11-17,2024-11-01,autumn,Aktau,ferry,Turkmenbashi,5060.0,4345.0,0.8587,-28.607,True,3,3+ trains,0,686,102.3,True
+V00623,2024-11-17,2024-11-01,autumn,Aktau,container,Alat,5700.0,718.3,0.126,-28.607,True,3,3+ trains,0,287,52.6,True
+V00624,2024-11-18,2024-11-01,autumn,Aktau,ferry,Alat,6940.0,5304.4,0.7643,-28.607,True,3,3+ trains,0,588,36.2,False
+V00625,2024-11-19,2024-11-01,autumn,Kuryk,ferry,Alat,5730.0,5435.2,0.9486,-28.607,True,1,0-2 trains,1,967,159.6,True
+V00626,2024-11-19,2024-11-01,autumn,Aktau,container,Alat,4810.0,2925.3,0.6082,-28.607,True,2,0-2 trains,0,209,29.2,False
+V00627,2024-11-21,2024-11-01,autumn,Aktau,ferry,Alat,7240.0,5643.1,0.7794,-28.607,True,1,0-2 trains,0,403,46.5,False
+V00628,2024-11-22,2024-11-01,autumn,Kuryk,ferry,Turkmenbashi,4910.0,4591.0,0.935,-28.607,True,1,0-2 trains,1,547,118.3,True
+V00629,2024-11-22,2024-11-01,autumn,Kuryk,ferry,Alat,5820.0,5735.5,0.9855,-28.607,True,1,0-2 trains,1,957,181.5,True
+V00630,2024-11-24,2024-11-01,autumn,Aktau,dry cargo,Alat,4710.0,3605.7,0.7655,-28.607,True,4,3+ trains,0,392,23.0,False
+V00631,2024-11-25,2024-11-01,autumn,Kuryk,ferry,Alat,5390.0,5026.4,0.9325,-28.607,True,1,0-2 trains,0,393,68.3,True
+V00632,2024-11-25,2024-11-01,autumn,Kuryk,ferry,Alat,6990.0,2155.5,0.3084,-28.607,True,1,0-2 trains,0,154,11.3,False
+V00633,2024-11-27,2024-11-01,autumn,Aktau,dry cargo,Alat,5630.0,4416.8,0.7845,-28.607,True,0,0-2 trains,0,544,67.7,True
+V00634,2024-11-27,2024-11-01,autumn,Aktau,container,Alat,4690.0,3199.4,0.6822,-28.607,True,0,0-2 trains,0,229,,
+V00635,2024-11-28,2024-11-01,autumn,Aktau,container,Alat,4430.0,1231.8,0.2781,-28.607,True,1,0-2 trains,0,88,18.6,False
+V00636,2024-11-28,2024-11-01,autumn,Kuryk,ferry,Turkmenbashi,6230.0,4020.5,0.6453,-28.607,True,2,0-2 trains,0,287,18.4,False
+V00637,2024-11-29,2024-11-01,autumn,Aktau,dry cargo,Alat,5850.0,4208.9,0.7195,-28.607,True,4,3+ trains,0,382,29.6,False
+V00638,2024-11-30,2024-11-01,autumn,Aktau,container,Alat,4040.0,1133.4,0.2805,-28.607,True,1,0-2 trains,0,81,31.6,False
+V00639,2024-12-01,2024-12-01,winter,Kuryk,dry cargo,Alat,6770.0,4572.0,0.6753,-28.66,True,2,0-2 trains,0,327,60.1,True
+V00640,2024-12-02,2024-12-01,winter,Aktau,container,Turkmenbashi,4960.0,4037.2,0.814,-28.66,True,2,0-2 trains,0,527,38.9,False
+V00641,2024-12-02,2024-12-01,winter,Kuryk,ferry,Alat,6190.0,4870.2,0.7868,-28.66,True,2,0-2 trains,0,348,29.2,False
+V00642,2024-12-03,2024-12-01,winter,Aktau,ferry,Alat,7970.0,1391.7,0.1746,-28.66,True,3,3+ trains,0,99,15.4,False
+V00643,2024-12-03,2024-12-01,winter,Aktau,container,Turkmenbashi,6300.0,4633.9,0.7355,-28.66,True,3,3+ trains,0,549,40.8,False
+V00644,2024-12-05,2024-12-01,winter,Aktau,ferry,Turkmenbashi,6450.0,4529.7,0.7023,-28.66,True,1,0-2 trains,0,324,35.3,False
+V00645,2024-12-05,2024-12-01,winter,Kuryk,ferry,Turkmenbashi,5390.0,1689.3,0.3134,-28.66,True,0,0-2 trains,0,121,20.9,False
+V00646,2024-12-07,2024-12-01,winter,Kuryk,dry cargo,Alat,5130.0,2578.4,0.5026,-28.66,True,2,0-2 trains,0,184,12.2,False
+V00647,2024-12-09,2024-12-01,winter,Aktau,container,Turkmenbashi,4390.0,3467.3,0.7898,-28.66,True,2,0-2 trains,0,754,79.7,True
+V00648,2024-12-09,2024-12-01,winter,Kuryk,dry cargo,Turkmenbashi,4790.0,1411.9,0.2948,-28.66,True,0,0-2 trains,0,101,27.5,False
+V00649,2024-12-10,2024-12-01,winter,Aktau,container,Alat,6060.0,4756.2,0.7849,-28.66,True,,,0,776,101.9,True
+V00650,2024-12-12,2024-12-01,winter,Aktau,dry cargo,Alat,6560.0,5257.2,0.8014,-28.66,True,1,0-2 trains,0,626,82.0,True
+V00651,2024-12-12,2024-12-01,winter,Kuryk,ferry,Alat,6820.0,3767.3,0.5524,-28.66,True,3,3+ trains,0,,19.3,False
+V00652,2024-12-14,2024-12-01,winter,Aktau,dry cargo,Alat,5980.0,4284.8,0.7165,-28.66,True,0,0-2 trains,0,360,62.7,True
+V00653,2024-12-15,2024-12-01,winter,Kuryk,ferry,Alat,6550.0,2524.0,0.3853,-28.66,True,0,0-2 trains,2,180,43.5,False
+V00654,2024-12-16,2024-12-01,winter,Aktau,dry cargo,Alat,3150.0,2037.6,0.6469,-28.66,True,2,0-2 trains,0,146,38.9,False
+V00655,2024-12-17,2024-12-01,winter,Aktau,container,Alat,4420.0,1657.0,0.3749,-28.66,True,1,0-2 trains,0,118,19.0,False
+V00656,2024-12-18,2024-12-01,winter,Kuryk,ferry,Alat,5450.0,1666.2,0.3057,-28.66,True,1,0-2 trains,2,119,31.9,False
+V00657,2024-12-19,2024-12-01,winter,Aktau,container,Alat,6470.0,4268.2,0.6597,-28.66,True,0,0-2 trains,0,305,32.2,False
+V00658,2024-12-21,2024-12-01,winter,Aktau,ferry,Turkmenbashi,5650.0,5087.8,0.9005,-28.66,True,1,0-2 trains,0,390,32.3,False
+V00659,2024-12-21,2024-12-01,winter,Kuryk,dry cargo,Turkmenbashi,6980.0,3978.6,0.57,-28.66,True,0,0-2 trains,1,284,60.5,True
+V00660,2024-12-22,2024-12-01,winter,Aktau,container,Alat,4610.0,377.9,0.082,-28.66,True,2,0-2 trains,0,133,23.0,False
+V00661,2024-12-23,2024-12-01,winter,Aktau,dry cargo,Alat,6740.0,2835.3,0.4207,-28.66,True,0,0-2 trains,0,203,27.1,False
+V00662,2024-12-24,2024-12-01,winter,Aktau,container,Turkmenbashi,6340.0,1287.8,0.2031,-28.66,True,3,3+ trains,0,202,17.0,False
+V00663,2024-12-24,2024-12-01,winter,Kuryk,dry cargo,Alat,4150.0,3812.3,0.9186,-28.66,True,1,0-2 trains,1,272,28.8,False
+V00664,2024-12-25,2024-12-01,winter,Aktau,dry cargo,Alat,6020.0,4672.5,0.7762,-28.66,True,2,0-2 trains,0,451,25.7,False
+V00665,2024-12-27,2024-12-01,winter,Aktau,dry cargo,Turkmenbashi,3680.0,2746.1,0.7462,-28.66,True,0,0-2 trains,0,508,38.2,False
+V00666,2024-12-29,2024-12-01,winter,Aktau,ferry,Alat,4960.0,4185.6,0.8439,-28.66,True,1,0-2 trains,0,635,86.4,True
+V00667,2024-12-29,2024-12-01,winter,Aktau,dry cargo,Alat,4260.0,3270.7,0.7678,-28.66,True,1,0-2 trains,0,248,32.6,False
+V00668,2024-12-30,2024-12-01,winter,Aktau,dry cargo,Turkmenbashi,5930.0,1439.9,0.2428,-28.66,True,2,0-2 trains,0,103,,
+V00669,2024-12-31,2024-12-01,winter,Aktau,container,Alat,6360.0,2377.2,0.3738,-28.66,True,1,0-2 trains,0,170,31.2,False
+V00670,2025-01-01,2025-01-01,winter,Aktau,container,Turkmenbashi,6480.0,1351.3,0.2085,-28.71,True,0,0-2 trains,0,97,28.2,False
+V00671,2025-01-02,2025-01-01,winter,Aktau,dry cargo,Alat,5180.0,12.3,0.0024,-28.71,True,4,3+ trains,0,1,18.0,False
+V00672,2025-01-02,2025-01-01,winter,Aktau,dry cargo,Alat,4550.0,3314.8,0.7285,-28.71,True,4,3+ trains,0,424,25.4,False
+V00673,2025-01-02,2025-01-01,winter,Aktau,dry cargo,Alat,3320.0,2609.8,0.7861,-28.71,True,4,3+ trains,0,187,17.7,False
+V00674,2025-01-05,2025-01-01,winter,Kuryk,ferry,Alat,7730.0,7366.3,0.9529,-28.71,True,0,0-2 trains,3,1759,221.2,True
+V00675,2025-01-05,2025-01-01,winter,Aktau,dry cargo,Alat,3390.0,2604.5,0.7683,-28.71,True,0,0-2 trains,1,216,46.1,False
+V00676,2025-01-06,2025-01-01,winter,Aktau,ferry,Turkmenbashi,6440.0,417.2,0.0648,-28.71,True,0,0-2 trains,1,30,52.5,True
+V00677,2025-01-07,2025-01-01,winter,Kuryk,dry cargo,Alat,3660.0,3452.5,0.9433,-28.71,True,1,0-2 trains,4,1350,180.2,True
+V00678,2025-01-08,2025-01-01,winter,Kuryk,ferry,Alat,7000.0,6565.8,0.938,-28.71,True,3,3+ trains,4,1432,156.0,True
+V00679,2025-01-11,2025-01-01,winter,Kuryk,ferry,Turkmenbashi,6750.0,6441.7,0.9543,-28.71,True,1,0-2 trains,3,1059,193.5,True
+V00680,2025-01-12,2025-01-01,winter,Aktau,container,Alat,6170.0,5254.4,0.8516,-28.71,True,0,0-2 trains,1,924,102.4,True
+V00681,2025-01-13,2025-01-01,winter,Aktau,dry cargo,Alat,3700.0,2753.4,0.7442,-28.71,True,1,0-2 trains,1,549,98.2,True
+V00682,2025-01-13,2025-01-01,winter,Aktau,container,Alat,6360.0,4619.5,0.7263,-28.71,True,,,1,448,74.3,True
+V00683,2025-01-15,2025-01-01,winter,Kuryk,ferry,Alat,7540.0,7215.9,0.957,-28.71,True,0,0-2 trains,2,813,196.5,True
+V00684,2025-01-17,2025-01-01,winter,Aktau,dry cargo,Turkmenbashi,5750.0,4057.4,0.7056,-28.71,True,0,0-2 trains,1,721,88.8,True
+V00685,2025-01-17,2025-01-01,winter,Kuryk,ferry,Alat,5220.0,1755.3,0.3363,-28.71,True,0,0-2 trains,1,125,30.7,False
+V00686,2025-01-17,2025-01-01,winter,Kuryk,ferry,Alat,5950.0,5543.8,0.9317,-28.71,True,0,0-2 trains,1,521,111.1,True
+V00687,2025-01-18,2025-01-01,winter,Aktau,container,Alat,6120.0,4474.8,0.7312,-28.71,True,3,3+ trains,1,739,72.3,True
+V00688,2025-01-18,2025-01-01,winter,Aktau,dry cargo,Turkmenbashi,5660.0,4327.9,0.7646,-28.71,True,3,3+ trains,1,419,38.7,False
+V00689,2025-01-21,2025-01-01,winter,Kuryk,ferry,Alat,5220.0,4423.6,0.8474,-28.71,True,2,0-2 trains,0,,23.7,False
+V00690,2025-01-23,2025-01-01,winter,Aktau,ferry,Turkmenbashi,5180.0,4368.2,0.8433,-28.71,True,0,0-2 trains,1,436,81.1,True
+V00691,2025-01-23,2025-01-01,winter,Aktau,container,Alat,5760.0,1740.2,0.3021,-28.71,True,0,0-2 trains,1,124,37.1,False
+V00692,2025-01-23,2025-01-01,winter,Kuryk,ferry,Alat,4670.0,2636.4,0.5645,-28.71,True,1,0-2 trains,0,188,39.7,False
+V00693,2025-01-26,2025-01-01,winter,Aktau,container,Turkmenbashi,4150.0,1022.1,0.2463,-28.71,True,1,0-2 trains,0,73,22.4,False
+V00694,2025-01-26,2025-01-01,winter,Aktau,ferry,Alat,5900.0,4551.9,0.7715,-28.71,True,1,0-2 trains,0,398,46.2,False
+V00695,2025-01-27,2025-01-01,winter,Kuryk,ferry,Alat,7650.0,1458.4,0.1906,-28.71,True,1,0-2 trains,2,104,16.8,False
+V00696,2025-01-28,2025-01-01,winter,Aktau,dry cargo,Alat,6690.0,3895.1,0.5822,-28.71,True,0,0-2 trains,0,278,30.5,False
+V00697,2025-01-29,2025-01-01,winter,Kuryk,ferry,Alat,6260.0,1128.7,0.1803,-28.71,True,1,0-2 trains,2,81,38.7,False
+V00698,2025-01-30,2025-01-01,winter,Aktau,container,Alat,4930.0,4177.9,0.8474,-28.71,True,1,0-2 trains,0,607,26.0,False
+V00699,2025-01-31,2025-01-01,winter,Aktau,container,Turkmenbashi,4220.0,1434.8,0.34,-28.71,True,0,0-2 trains,0,102,43.3,False
+V00700,2025-01-31,2025-01-01,winter,Aktau,dry cargo,Alat,3570.0,2887.3,0.8088,-28.71,True,0,0-2 trains,0,309,65.4,True
+V00701,2025-02-01,2025-02-01,winter,Aktau,container,Alat,4800.0,1287.6,0.2682,-28.663,True,1,0-2 trains,0,92,9.3,False
+V00702,2025-02-02,2025-02-01,winter,Aktau,container,Alat,5060.0,2481.4,0.4904,-28.663,True,2,0-2 trains,0,,15.2,False
+V00703,2025-02-02,2025-02-01,winter,Kuryk,ferry,Turkmenbashi,5000.0,4711.2,0.9422,-28.663,True,0,0-2 trains,1,502,86.4,True
+V00704,2025-02-03,2025-02-01,winter,Kuryk,ferry,Alat,5340.0,2316.6,0.4338,-28.663,True,2,0-2 trains,0,261,65.7,True
+V00705,2025-02-04,2025-02-01,winter,Kuryk,dry cargo,Alat,5550.0,2720.2,0.4901,-28.663,True,2,0-2 trains,0,194,16.3,False
+V00706,2025-02-04,2025-02-01,winter,Kuryk,ferry,Alat,6390.0,2964.6,0.4639,-28.663,True,2,0-2 trains,0,299,36.3,False
+V00707,2025-02-06,2025-02-01,winter,Kuryk,ferry,Alat,6840.0,1393.3,0.2037,-28.663,True,0,0-2 trains,0,100,51.4,True
+V00708,2025-02-08,2025-02-01,winter,Kuryk,ferry,Alat,4750.0,1285.4,0.2706,-28.663,True,0,0-2 trains,0,92,23.7,False
+V00709,2025-02-10,2025-02-01,winter,Aktau,dry cargo,Alat,4170.0,2985.8,0.716,-28.663,True,0,0-2 trains,1,992,184.6,True
+V00710,2025-02-14,2025-02-01,winter,Aktau,ferry,Alat,6720.0,5991.3,0.8916,-28.663,True,1,0-2 trains,0,1016,,
+V00711,2025-02-15,2025-02-01,winter,Aktau,dry cargo,Alat,5780.0,4573.0,0.7912,-28.663,True,2,0-2 trains,0,675,173.1,True
+V00712,2025-02-19,2025-02-01,winter,Aktau,container,Alat,5410.0,3974.0,0.7346,-28.663,True,2,0-2 trains,1,1332,166.2,True
+V00713,2025-02-20,2025-02-01,winter,Aktau,dry cargo,Alat,5520.0,4216.4,0.7638,-28.663,True,2,0-2 trains,1,804,61.9,True
+V00714,2025-02-20,2025-02-01,winter,Aktau,container,Turkmenbashi,6260.0,4725.8,0.7549,-28.663,True,2,0-2 trains,1,1141,115.8,True
+V00715,2025-02-20,2025-02-01,winter,Kuryk,ferry,Alat,7230.0,6976.1,0.9649,-28.663,True,2,0-2 trains,0,,201.3,True
+V00716,2025-02-21,2025-02-01,winter,Kuryk,ferry,Alat,5960.0,5596.0,0.9389,-28.663,True,1,0-2 trains,0,1590,165.6,True
+V00717,2025-02-22,2025-02-01,winter,Aktau,dry cargo,Alat,3480.0,2818.3,0.8099,-28.663,True,1,0-2 trains,1,542,,
+V00719,2025-02-22,2025-02-01,winter,Kuryk,ferry,Turkmenbashi,5040.0,4980.1,0.9881,-28.663,True,2,0-2 trains,0,959,101.7,True
+V00720,2025-02-22,2025-02-01,winter,Kuryk,ferry,Turkmenbashi,5330.0,5229.9,0.9812,-28.663,True,2,0-2 trains,0,603,70.0,True
+V00721,2025-02-22,2025-02-01,winter,Aktau,container,Alat,6030.0,4712.5,0.7815,-28.663,True,1,0-2 trains,1,879,107.5,True
+V00722,2025-02-24,2025-02-01,winter,Kuryk,ferry,Alat,4600.0,4359.3,0.9477,-28.663,True,1,0-2 trains,0,431,78.0,True
+V00723,2025-02-24,2025-02-01,winter,Kuryk,ferry,Alat,7360.0,343.2,0.0466,-28.663,True,1,0-2 trains,0,25,43.4,False
+V00724,2025-02-25,2025-02-01,winter,Kuryk,ferry,Alat,4980.0,1331.7,0.2674,-28.663,True,0,0-2 trains,0,95,32.7,False
+V00725,2025-02-25,2025-02-01,winter,Aktau,dry cargo,Alat,4410.0,3276.1,0.7429,-28.663,True,0,0-2 trains,1,945,117.4,True
+V00726,2025-02-26,2025-02-01,winter,Aktau,ferry,Turkmenbashi,4540.0,3355.0,0.739,-28.663,True,3,3+ trains,0,1015,105.6,True
+V00727,2025-02-28,2025-02-01,winter,Kuryk,ferry,Alat,5790.0,3928.2,0.6784,-28.663,True,3,3+ trains,1,281,46.4,False
+V00728,2025-03-01,2025-03-01,spring,Aktau,container,Alat,4350.0,3654.0,0.84,-28.64,True,3,3+ trains,0,1089,139.2,True
+V00729,2025-03-02,2025-03-01,spring,Kuryk,ferry,Turkmenbashi,5120.0,2982.8,0.5826,-28.64,True,0,0-2 trains,1,213,49.7,True
+V00730,2025-03-05,2025-03-01,spring,Kuryk,dry cargo,Alat,4720.0,4186.8,0.887,-28.64,True,2,0-2 trains,1,299,26.3,False
+V00731,2025-03-05,2025-03-01,spring,Aktau,dry cargo,Alat,4330.0,3144.0,0.7261,-28.64,True,,,0,1594,178.0,True
+V00732,2025-03-05,2025-03-01,spring,Aktau,ferry,Alat,5100.0,4072.3,0.7985,-28.64,True,2,0-2 trains,0,1885,200.8,True
+V00733,2025-03-05,2025-03-01,spring,Aktau,dry cargo,Alat,5350.0,4160.9,0.7777,-28.64,True,2,0-2 trains,0,1369,109.8,True
+V00734,2025-03-06,2025-03-01,spring,Aktau,dry cargo,Turkmenbashi,6130.0,5333.8,0.8701,-28.64,True,1,0-2 trains,0,1072,108.8,True
+V00735,2025-03-07,2025-03-01,spring,Aktau,container,Turkmenbashi,4280.0,3205.3,0.7489,-28.64,True,1,0-2 trains,0,,103.7,True
+V00736,2025-03-08,2025-03-01,spring,Aktau,container,Alat,5600.0,3972.9,0.7094,-28.64,True,0,0-2 trains,0,672,102.7,True
+V00737,2025-03-09,2025-03-01,spring,Kuryk,ferry,Turkmenbashi,4720.0,2712.3,0.5746,-28.64,True,1,0-2 trains,0,194,26.4,False
+V00738,2025-03-09,2025-03-01,spring,Aktau,dry cargo,Alat,5840.0,4692.6,0.8035,-28.64,True,2,0-2 trains,0,389,93.0,True
+V00739,2025-03-10,2025-03-01,spring,Kuryk,ferry,Alat,6940.0,6531.1,0.9411,-28.64,True,4,3+ trains,0,510,27.3,False
+V00740,2025-03-12,2025-03-01,spring,Aktau,dry cargo,Alat,4970.0,4349.1,0.8751,-28.64,True,1,0-2 trains,0,580,70.0,True
+V00741,2025-03-12,2025-03-01,spring,Kuryk,ferry,Alat,6860.0,1877.5,0.2737,-28.64,True,2,0-2 trains,0,134,24.3,False
+V00742,2025-03-13,2025-03-01,spring,Aktau,dry cargo,Alat,3590.0,2489.0,0.6933,-28.64,True,1,0-2 trains,0,270,54.7,True
+V00743,2025-03-13,2025-03-01,spring,Aktau,dry cargo,Alat,5800.0,1288.6,0.2222,-28.64,True,1,0-2 trains,0,92,45.6,False
+V00744,2025-03-14,2025-03-01,spring,Aktau,ferry,Turkmenbashi,6840.0,1405.1,0.2054,-28.64,True,0,0-2 trains,0,100,26.5,False
+V00745,2025-03-16,2025-03-01,spring,Aktau,ferry,Turkmenbashi,7090.0,3110.1,0.4387,-28.64,True,0,0-2 trains,0,222,36.8,False
+V00746,2025-03-16,2025-03-01,spring,Kuryk,ferry,Alat,7800.0,4067.1,0.5214,-28.64,True,1,0-2 trains,0,291,67.3,True
+V00747,2025-03-16,2025-03-01,spring,Kuryk,ferry,Alat,5730.0,1271.0,0.2218,-28.64,True,1,0-2 trains,0,91,8.2,False
+V00748,2025-03-19,2025-03-01,spring,Aktau,dry cargo,Alat,6620.0,2598.4,0.3925,-28.64,True,2,0-2 trains,0,283,41.5,False
+V00749,2025-03-20,2025-03-01,spring,Kuryk,dry cargo,Alat,3950.0,3726.9,0.9435,-28.64,True,1,0-2 trains,0,306,49.2,True
+V00750,2025-03-22,2025-03-01,spring,Aktau,dry cargo,Turkmenbashi,4350.0,3198.1,0.7352,-28.64,True,0,0-2 trains,1,440,91.7,True
+V00751,2025-03-23,2025-03-01,spring,Aktau,dry cargo,Alat,4640.0,3611.7,0.7784,-28.64,True,4,3+ trains,1,491,66.0,True
+V00752,2025-03-24,2025-03-01,spring,Kuryk,ferry,Alat,6940.0,3610.6,0.5203,-28.64,True,0,0-2 trains,1,258,56.5,True
+V00753,2025-03-24,2025-03-01,spring,Aktau,dry cargo,Alat,3080.0,1629.9,0.5292,-28.64,True,0,0-2 trains,1,116,45.1,False
+V00754,2025-03-24,2025-03-01,spring,Aktau,container,Turkmenbashi,4410.0,3256.2,0.7384,-28.64,True,0,0-2 trains,1,349,38.0,False
+V00755,2025-03-26,2025-03-01,spring,Aktau,container,Alat,5570.0,4198.6,0.7538,-28.64,True,3,3+ trains,1,528,41.1,False
+V00756,2025-03-26,2025-03-01,spring,Aktau,ferry,Turkmenbashi,7970.0,392.9,0.0493,-28.64,True,3,3+ trains,1,28,15.9,False
+V00757,2025-03-26,2025-03-01,spring,Aktau,dry cargo,Alat,3820.0,2798.9,0.7327,-28.64,True,3,3+ trains,1,228,14.0,False
+V00758,2025-03-30,2025-03-01,spring,Kuryk,ferry,Turkmenbashi,6990.0,5515.6,0.7891,-28.64,True,0,0-2 trains,2,394,77.9,True
+V00759,2025-04-01,2025-04-01,spring,Aktau,ferry,Turkmenbashi,7110.0,4480.9,0.6302,-28.55,True,1,0-2 trains,2,320,83.2,True
+V00760,2025-04-04,2025-04-01,spring,Aktau,ferry,Alat,4870.0,1315.1,0.27,-28.55,True,1,0-2 trains,2,94,12.9,False
+V00761,2025-04-04,2025-04-01,spring,Aktau,ferry,Alat,5040.0,3426.2,0.6798,-28.55,True,1,0-2 trains,2,245,40.4,False
+V00762,2025-04-06,2025-04-01,spring,Kuryk,ferry,Turkmenbashi,6760.0,6558.1,0.9701,-28.55,True,1,0-2 trains,0,622,104.9,True
+V00763,2025-04-07,2025-04-01,spring,Aktau,dry cargo,Alat,4230.0,3487.1,0.8244,-28.55,True,3,3+ trains,1,831,58.2,True
+V00764,2025-04-11,2025-04-01,spring,Kuryk,ferry,Alat,5150.0,4882.3,0.948,-28.55,True,1,0-2 trains,0,545,119.3,True
+V00765,2025-04-12,2025-04-01,spring,Aktau,dry cargo,Alat,3820.0,3118.3,0.8163,-28.55,True,3,3+ trains,0,1354,165.3,True
+V00766,2025-04-14,2025-04-01,spring,Aktau,dry cargo,Alat,6150.0,4902.6,0.7972,-28.55,True,1,0-2 trains,1,1240,183.1,True
+V00767,2025-04-15,2025-04-01,spring,Aktau,dry cargo,Alat,6110.0,4864.5,0.7962,-28.55,True,3,3+ trains,1,609,95.8,True
+V00768,2025-04-15,2025-04-01,spring,Aktau,dry cargo,Alat,4600.0,3922.6,0.8527,-28.55,True,3,3+ trains,1,971,125.9,True
+V00769,2025-04-16,2025-04-01,spring,Aktau,dry cargo,Turkmenbashi,3660.0,2632.4,0.7192,-28.55,True,1,0-2 trains,1,637,93.6,True
+V00770,2025-04-16,2025-04-01,spring,Kuryk,ferry,Alat,6310.0,5979.5,0.9476,-28.55,True,0,0-2 trains,1,684,158.6,True
+V00771,2025-04-19,2025-04-01,spring,Kuryk,ferry,Alat,7730.0,6809.8,0.881,-28.55,True,0,0-2 trains,1,486,90.4,True
+V00772,2025-04-20,2025-04-01,spring,Aktau,container,Alat,4540.0,3962.6,0.8728,-28.55,True,0,0-2 trains,1,730,128.1,True
+V00773,2025-04-21,2025-04-01,spring,Aktau,ferry,Alat,4700.0,3723.7,0.7923,-28.55,True,3,3+ trains,0,722,130.0,True
+V00774,2025-04-22,2025-04-01,spring,Kuryk,ferry,Turkmenbashi,5340.0,1438.3,0.2693,-28.55,True,1,0-2 trains,0,103,6.8,False
+V00775,2025-04-24,2025-04-01,spring,Kuryk,ferry,Alat,7990.0,1624.3,0.2033,-28.55,True,1,0-2 trains,0,116,15.2,False
+V00776,2025-04-25,2025-04-01,spring,Kuryk,ferry,Alat,5410.0,2945.8,0.5445,-28.55,True,1,0-2 trains,0,210,17.8,False
+V00777,2025-04-25,2025-04-01,spring,Aktau,dry cargo,Alat,6570.0,5303.3,0.8072,-28.55,True,1,0-2 trains,1,869,139.9,True
+V00778,2025-04-26,2025-04-01,spring,Kuryk,ferry,Alat,4610.0,1189.0,0.2579,-28.55,True,,,0,85,8.6,False
+V00779,2025-04-28,2025-04-01,spring,Aktau,dry cargo,Alat,5980.0,5055.5,0.8454,-28.55,True,1,0-2 trains,1,794,150.2,True
+V00780,2025-04-30,2025-04-01,spring,Kuryk,ferry,Alat,6820.0,6445.9,0.9451,-28.55,True,2,0-2 trains,1,799,62.4,True
+V00781,2025-04-30,2025-04-01,spring,Kuryk,ferry,Alat,5460.0,4738.2,0.8678,-28.55,True,2,0-2 trains,1,338,16.9,False
+V00782,2025-05-04,2025-05-01,spring,Kuryk,ferry,Alat,7970.0,7895.5,0.9907,-28.51,True,0,0-2 trains,1,593,57.6,True
+V00783,2025-05-06,2025-05-01,spring,Kuryk,ferry,Alat,5710.0,401.7,0.0704,-28.51,True,0,0-2 trains,1,29,79.9,True
+V00784,2025-05-09,2025-05-01,spring,Kuryk,ferry,Alat,7890.0,4954.3,0.6279,-28.51,True,1,0-2 trains,1,354,44.6,False
+V00785,2025-05-12,2025-05-01,spring,Kuryk,ferry,Alat,7680.0,7502.1,0.9768,-28.51,True,2,0-2 trains,1,669,39.1,False
+V00786,2025-05-13,2025-05-01,spring,Aktau,container,Alat,4980.0,3863.3,0.7758,-28.51,True,0,0-2 trains,1,3275,441.2,True
+V00787,2025-05-13,2025-05-01,spring,Aktau,dry cargo,Turkmenbashi,6860.0,5178.9,0.7549,-28.51,True,0,0-2 trains,1,2999,359.1,True
+V00788,2025-05-13,2025-05-01,spring,Kuryk,ferry,Alat,5490.0,1863.5,0.3394,-28.51,True,1,0-2 trains,0,133,27.1,False
+V00789,2025-05-15,2025-05-01,spring,Aktau,dry cargo,Alat,4220.0,3137.2,0.7434,-28.51,True,0,0-2 trains,1,2629,368.2,True
+V00790,2025-05-18,2025-05-01,spring,Kuryk,dry cargo,Alat,3020.0,2937.1,0.9725,-28.51,True,2,0-2 trains,0,688,97.8,True
+V00791,2025-05-18,2025-05-01,spring,Kuryk,ferry,Alat,7590.0,6695.6,0.8822,-28.51,True,2,0-2 trains,0,478,35.2,False
+V00792,2025-05-21,2025-05-01,spring,Aktau,container,Turkmenbashi,6390.0,4924.0,0.7706,-28.51,True,4,3+ trains,0,3300,493.2,True
+V00793,2025-05-22,2025-05-01,spring,Kuryk,ferry,Alat,5330.0,5049.2,0.9473,-28.51,True,2,0-2 trains,1,477,30.1,False
+V00794,2025-05-22,2025-05-01,spring,Kuryk,ferry,Turkmenbashi,6680.0,1629.9,0.244,-28.51,True,2,0-2 trains,1,116,13.2,False
+V00795,2025-05-24,2025-05-01,spring,Aktau,ferry,Turkmenbashi,5430.0,4423.9,0.8147,-28.51,True,3,3+ trains,0,3625,509.2,True
+V00796,2025-05-26,2025-05-01,spring,Aktau,dry cargo,Alat,4000.0,2929.1,0.7323,-28.51,True,1,0-2 trains,0,3350,,
+V00797,2025-05-26,2025-05-01,spring,Aktau,dry cargo,Turkmenbashi,6870.0,5238.1,0.7625,-28.51,True,1,0-2 trains,0,3724,550.1,True
+V00798,2025-05-28,2025-05-01,spring,Aktau,container,Alat,4780.0,3785.9,0.792,-28.51,True,1,0-2 trains,1,3472,543.5,True
+V00799,2025-05-28,2025-05-01,spring,Kuryk,dry cargo,Alat,5300.0,4187.9,0.7902,-28.51,True,0,0-2 trains,4,299,74.2,True
+V00800,2025-05-30,2025-05-01,spring,Kuryk,ferry,Alat,4520.0,2819.7,0.6238,-28.51,True,2,0-2 trains,3,201,12.4,False
+V00801,2025-05-30,2025-05-01,spring,Aktau,container,Alat,4660.0,3990.6,0.8564,-28.51,True,0,0-2 trains,2,3516,551.7,True
+V00802,2025-06-01,2025-06-01,summer,Aktau,container,Alat,6400.0,5026.9,0.7855,-28.453,False,2,0-2 trains,2,3697,542.4,True
+V00804,2025-06-03,2025-06-01,summer,Kuryk,ferry,Alat,7900.0,1397.6,0.1769,-28.453,False,2,0-2 trains,0,186,37.8,False
+V00805,2025-06-05,2025-06-01,summer,Aktau,dry cargo,Alat,4280.0,3543.0,0.8278,-28.453,False,2,0-2 trains,1,3519,487.8,True
+V00806,2025-06-06,2025-06-01,summer,Aktau,container,Turkmenbashi,5140.0,4038.1,0.7856,-28.453,False,2,0-2 trains,0,3157,388.9,True
+V00807,2025-06-06,2025-06-01,summer,Aktau,container,Alat,5770.0,4565.2,0.7912,-28.453,False,2,0-2 trains,0,3603,457.6,True
+V00808,2025-06-07,2025-06-01,summer,Aktau,container,Turkmenbashi,4270.0,3379.8,0.7915,-28.453,False,1,0-2 trains,0,2607,392.7,True
+V00809,2025-06-07,2025-06-01,summer,Aktau,ferry,Turkmenbashi,6790.0,5345.4,0.7872,-28.453,False,1,0-2 trains,0,2989,406.9,True
+V00810,2025-06-08,2025-06-01,summer,Aktau,dry cargo,Alat,3060.0,2632.4,0.8603,-28.453,False,,,0,2458,373.0,True
+V00811,2025-06-10,2025-06-01,summer,Aktau,container,Alat,5460.0,4555.9,0.8344,-28.453,False,1,0-2 trains,0,,405.0,True
+V00812,2025-06-10,2025-06-01,summer,Kuryk,ferry,Alat,5790.0,5660.2,0.9776,-28.453,False,2,0-2 trains,0,1388,156.6,True
+V00813,2025-06-11,2025-06-01,summer,Kuryk,ferry,Alat,7740.0,7673.2,0.9914,-28.453,False,1,0-2 trains,0,1188,132.8,True
+V00814,2025-06-12,2025-06-01,summer,Aktau,dry cargo,Alat,6830.0,5584.4,0.8176,-28.453,False,1,0-2 trains,0,2401,355.2,True
+V00815,2025-06-12,2025-06-01,summer,Aktau,dry cargo,Turkmenbashi,4070.0,3357.4,0.8249,-28.453,False,1,0-2 trains,0,2721,409.2,True
+V00816,2025-06-13,2025-06-01,summer,Kuryk,dry cargo,Alat,5420.0,5050.4,0.9318,-28.453,False,0,0-2 trains,0,752,153.3,True
+V00817,2025-06-13,2025-06-01,summer,Aktau,container,Alat,5080.0,4292.6,0.845,-28.453,False,2,0-2 trains,0,2296,327.7,True
+V00818,2025-06-13,2025-06-01,summer,Aktau,dry cargo,Alat,5210.0,4513.0,0.8662,-28.453,False,2,0-2 trains,0,1989,292.4,True
+V00819,2025-06-14,2025-06-01,summer,Kuryk,dry cargo,Alat,5220.0,4992.6,0.9564,-28.453,False,0,0-2 trains,0,391,114.1,True
+V00820,2025-06-14,2025-06-01,summer,Aktau,dry cargo,Alat,6210.0,5655.7,0.9107,-28.453,False,1,0-2 trains,0,1667,235.2,True
+V00821,2025-06-17,2025-06-01,summer,Aktau,dry cargo,Alat,6820.0,5855.5,0.8586,-28.453,False,2,0-2 trains,0,2067,249.7,True
+V00822,2025-06-19,2025-06-01,summer,Kuryk,ferry,Turkmenbashi,5110.0,4905.2,0.9599,-28.453,False,0,0-2 trains,0,546,90.7,True
+V00823,2025-06-22,2025-06-01,summer,Aktau,dry cargo,Alat,5760.0,5198.3,0.9025,-28.453,False,4,3+ trains,0,2921,323.3,True
+V00824,2025-06-24,2025-06-01,summer,Aktau,dry cargo,Turkmenbashi,5250.0,4497.2,0.8566,-28.453,False,0,0-2 trains,0,2550,299.0,True
+V00825,2025-06-24,2025-06-01,summer,Kuryk,ferry,Alat,5480.0,5462.9,0.9969,-28.453,False,1,0-2 trains,0,518,106.6,True
+V00826,2025-06-25,2025-06-01,summer,Kuryk,ferry,Alat,7740.0,3143.9,0.4062,-28.453,False,1,0-2 trains,0,225,49.4,True
+V00827,2025-06-26,2025-06-01,summer,Aktau,dry cargo,Alat,3800.0,3054.3,0.8038,-28.453,False,3,3+ trains,0,2466,,
+V00828,2025-06-28,2025-06-01,summer,Aktau,dry cargo,Turkmenbashi,5230.0,4481.3,0.8568,-28.453,False,2,0-2 trains,0,2705,326.3,True
+V00829,2025-06-29,2025-06-01,summer,Kuryk,dry cargo,Alat,6440.0,5541.1,0.8604,-28.453,False,1,0-2 trains,0,396,61.2,True
+V00830,2025-06-30,2025-06-01,summer,Kuryk,ferry,Alat,7540.0,1600.6,0.2123,-28.453,False,0,0-2 trains,0,114,28.9,False
+V00831,2025-07-01,2025-07-01,summer,Aktau,dry cargo,Alat,4130.0,3468.2,0.8398,-28.44,False,0,0-2 trains,0,2756,386.6,True
+V00832,2025-07-04,2025-07-01,summer,Aktau,container,Alat,6420.0,5032.1,0.7838,-28.44,False,1,0-2 trains,0,2826,407.5,True
+V00833,2025-07-07,2025-07-01,summer,Aktau,container,Turkmenbashi,5520.0,4593.2,0.8321,-28.44,False,1,0-2 trains,0,3194,442.6,True
+V00834,2025-07-08,2025-07-01,summer,Kuryk,ferry,Alat,6820.0,6455.5,0.9466,-28.44,False,2,0-2 trains,0,461,67.2,True
+V00835,2025-07-09,2025-07-01,summer,Aktau,dry cargo,Turkmenbashi,6260.0,5650.1,0.9026,-28.44,False,0,0-2 trains,0,3046,450.4,True
+V00836,2025-07-09,2025-07-01,summer,Kuryk,ferry,Alat,5140.0,1658.3,0.3226,-28.44,False,1,0-2 trains,0,118,7.5,False
+V00837,2025-07-09,2025-07-01,summer,Aktau,dry cargo,Alat,3190.0,2571.0,0.806,-28.44,False,0,0-2 trains,0,2643,427.1,True
+V00838,2025-07-12,2025-07-01,summer,Kuryk,dry cargo,Alat,6230.0,5863.0,0.9411,-28.44,False,1,0-2 trains,0,419,43.1,False
+V00839,2025-07-12,2025-07-01,summer,Aktau,ferry,Turkmenbashi,5110.0,4621.1,0.9043,-28.44,False,0,0-2 trains,0,2559,455.7,True
+V00840,2025-07-13,2025-07-01,summer,Aktau,dry cargo,Alat,4870.0,4247.1,0.8721,-28.44,False,2,0-2 trains,0,1894,354.7,True
+V00841,2025-07-13,2025-07-01,summer,Aktau,ferry,Turkmenbashi,6450.0,5811.6,0.901,-28.44,False,2,0-2 trains,0,2309,407.8,True
+V00842,2025-07-14,2025-07-01,summer,Aktau,container,Alat,4420.0,4023.6,0.9103,-28.44,False,0,0-2 trains,0,,228.5,True
+V00843,2025-07-14,2025-07-01,summer,Aktau,ferry,Alat,6960.0,6367.6,0.9149,-28.44,False,0,0-2 trains,0,1673,316.2,True
+V00844,2025-07-15,2025-07-01,summer,Aktau,container,Turkmenbashi,5460.0,5235.8,0.9589,-28.44,False,1,0-2 trains,0,1051,244.8,True
+V00845,2025-07-15,2025-07-01,summer,Kuryk,ferry,Alat,5490.0,2549.3,0.4644,-28.44,False,0,0-2 trains,0,182,58.2,True
+V00846,2025-07-16,2025-07-01,summer,Aktau,container,Alat,4160.0,3713.8,0.8927,-28.44,False,2,0-2 trains,0,795,218.2,True
+V00847,2025-07-17,2025-07-01,summer,Kuryk,ferry,Alat,4910.0,4901.0,0.9982,-28.44,False,0,0-2 trains,0,422,30.1,False
+V00848,2025-07-18,2025-07-01,summer,Aktau,ferry,Alat,5520.0,5019.9,0.9094,-28.44,False,1,0-2 trains,1,754,139.1,True
+V00849,2025-07-19,2025-07-01,summer,Aktau,dry cargo,Turkmenbashi,3580.0,2804.9,0.7835,-28.44,False,1,0-2 trains,1,482,86.6,True
+V00850,2025-07-20,2025-07-01,summer,Kuryk,dry cargo,Alat,6340.0,4036.6,0.6367,-28.44,False,1,0-2 trains,0,288,52.8,True
+V00851,2025-07-20,2025-07-01,summer,Aktau,container,Alat,5540.0,3942.1,0.7116,-28.44,False,1,0-2 trains,1,282,72.4,True
+V00852,2025-07-21,2025-07-01,summer,Kuryk,ferry,Alat,6840.0,1328.2,0.1942,-28.44,False,1,0-2 trains,0,95,19.7,False
+V00853,2025-07-22,2025-07-01,summer,Kuryk,ferry,Turkmenbashi,7160.0,2595.0,0.3624,-28.44,False,1,0-2 trains,0,185,25.6,False
+V00854,2025-07-26,2025-07-01,summer,Kuryk,ferry,Alat,5640.0,2699.8,0.4787,-28.44,False,1,0-2 trains,0,193,,
+V00855,2025-07-27,2025-07-01,summer,Aktau,dry cargo,Alat,6360.0,5300.4,0.8334,-28.44,False,1,0-2 trains,0,1119,156.6,True
+V00856,2025-07-28,2025-07-01,summer,Aktau,container,Alat,4420.0,3699.6,0.837,-28.44,False,2,0-2 trains,0,939,147.8,True
+V00857,2025-07-28,2025-07-01,summer,Aktau,dry cargo,Alat,5170.0,4266.7,0.8253,-28.44,False,2,0-2 trains,0,584,97.5,True
+V00858,2025-07-29,2025-07-01,summer,Aktau,dry cargo,Alat,3320.0,2794.2,0.8416,-28.44,False,0,0-2 trains,0,370,72.7,True
+V00860,2025-08-02,2025-08-01,summer,Aktau,dry cargo,Alat,3020.0,2756.6,0.9128,-28.493,False,1,0-2 trains,1,203,47.7,False
+V00861,2025-08-02,2025-08-01,summer,Aktau,dry cargo,Alat,5930.0,4618.3,0.7788,-28.493,False,1,0-2 trains,1,533,105.9,True
+V00862,2025-08-03,2025-08-01,summer,Aktau,dry cargo,Alat,4100.0,1600.9,0.3905,-28.493,False,0,0-2 trains,1,114,25.1,False
+V00863,2025-08-04,2025-08-01,summer,Aktau,container,Alat,4410.0,3256.5,0.7384,-28.493,False,2,0-2 trains,1,233,22.2,False
+V00864,2025-08-07,2025-08-01,summer,Aktau,ferry,Turkmenbashi,7430.0,4001.6,0.5386,-28.493,False,2,0-2 trains,1,286,55.2,True
+V00865,2025-08-07,2025-08-01,summer,Kuryk,ferry,Alat,4730.0,4646.3,0.9823,-28.493,False,2,0-2 trains,1,1673,224.2,True
+V00866,2025-08-08,2025-08-01,summer,Aktau,container,Alat,4770.0,2824.7,0.5922,-28.493,False,1,0-2 trains,1,202,,
+V00867,2025-08-10,2025-08-01,summer,Aktau,dry cargo,Alat,4080.0,3674.2,0.9005,-28.493,False,0,0-2 trains,0,556,37.4,False
+V00868,2025-08-10,2025-08-01,summer,Aktau,dry cargo,Turkmenbashi,4650.0,4113.6,0.8846,-28.493,False,0,0-2 trains,0,294,32.5,False
+V00869,2025-08-11,2025-08-01,summer,Kuryk,ferry,Alat,5930.0,5685.3,0.9587,-28.493,False,,,1,1687,246.8,True
+V00870,2025-08-12,2025-08-01,summer,Aktau,dry cargo,Alat,5580.0,4927.2,0.883,-28.493,False,4,3+ trains,0,582,32.8,False
+V00871,2025-08-12,2025-08-01,summer,Kuryk,ferry,Alat,6150.0,5841.1,0.9498,-28.493,False,2,0-2 trains,1,1479,192.3,True
+V00872,2025-08-14,2025-08-01,summer,Aktau,container,Alat,6040.0,5067.3,0.839,-28.493,False,0,0-2 trains,0,438,52.8,True
+V00873,2025-08-15,2025-08-01,summer,Kuryk,dry cargo,Turkmenbashi,6050.0,5638.7,0.932,-28.493,False,4,3+ trains,0,1606,223.8,True
+V00874,2025-08-15,2025-08-01,summer,Aktau,dry cargo,Alat,4230.0,1062.6,0.2512,-28.493,False,0,0-2 trains,0,76,54.9,True
+V00875,2025-08-15,2025-08-01,summer,Kuryk,ferry,Alat,5280.0,4925.4,0.9328,-28.493,False,4,3+ trains,0,1429,173.3,True
+V00876,2025-08-16,2025-08-01,summer,Kuryk,ferry,Alat,4720.0,4436.2,0.9399,-28.493,False,1,0-2 trains,0,1161,129.3,True
+V00877,2025-08-18,2025-08-01,summer,Aktau,ferry,Alat,4620.0,1389.9,0.3008,-28.493,False,2,0-2 trains,0,99,,
+V00878,2025-08-18,2025-08-01,summer,Aktau,ferry,Alat,6920.0,1501.3,0.217,-28.493,False,2,0-2 trains,0,107,11.4,False
+V00879,2025-08-21,2025-08-01,summer,Kuryk,ferry,Turkmenbashi,6800.0,6653.7,0.9785,-28.493,False,1,0-2 trains,1,1057,182.9,True
+V00880,2025-08-22,2025-08-01,summer,Kuryk,dry cargo,Alat,6320.0,6087.1,0.9631,-28.493,False,0,0-2 trains,1,682,159.9,True
+V00881,2025-08-23,2025-08-01,summer,Aktau,container,Alat,4880.0,4664.1,0.9558,-28.493,False,2,0-2 trains,0,907,91.8,True
+V00882,2025-08-25,2025-08-01,summer,Kuryk,dry cargo,Alat,5820.0,5758.6,0.9895,-28.493,False,2,0-2 trains,1,,82.7,True
+V00883,2025-08-26,2025-08-01,summer,Kuryk,ferry,Alat,5550.0,64.9,0.0117,-28.493,False,1,0-2 trains,1,,36.6,False
+V00884,2025-08-27,2025-08-01,summer,Aktau,container,Alat,4260.0,3752.1,0.8808,-28.493,False,0,0-2 trains,0,1184,146.9,True
+V00885,2025-08-28,2025-08-01,summer,Kuryk,dry cargo,Alat,5360.0,1626.8,0.3035,-28.493,False,1,0-2 trains,0,116,47.2,False
+V00886,2025-08-28,2025-08-01,summer,Kuryk,ferry,Alat,6060.0,1123.4,0.1854,-28.493,False,1,0-2 trains,0,80,14.5,False
+V00887,2025-08-29,2025-08-01,summer,Aktau,container,Alat,4600.0,3713.8,0.8073,-28.493,False,1,0-2 trains,0,1019,176.1,True
+V00888,2025-08-31,2025-08-01,summer,Aktau,dry cargo,Alat,4140.0,3359.7,0.8115,-28.493,False,2,0-2 trains,0,725,158.4,True
+V00889,2025-08-31,2025-08-01,summer,Aktau,dry cargo,Alat,3630.0,3079.5,0.8483,-28.493,False,2,0-2 trains,0,1037,185.3,True
+V00890,2025-09-01,2025-09-01,autumn,Kuryk,ferry,Alat,7430.0,4562.4,0.6141,-28.53,True,1,0-2 trains,0,326,34.4,False
+V00891,2025-09-02,2025-09-01,autumn,Aktau,dry cargo,Alat,4990.0,4053.4,0.8123,-28.53,True,0,0-2 trains,0,676,181.1,True
+V00892,2025-09-03,2025-09-01,autumn,Aktau,container,Alat,4630.0,4246.4,0.9171,-28.53,True,0,0-2 trains,0,387,96.9,True
+V00893,2025-09-03,2025-09-01,autumn,Aktau,dry cargo,Alat,6590.0,1169.3,0.1774,-28.53,True,0,0-2 trains,0,84,55.8,True
+V00894,2025-09-06,2025-09-01,autumn,Aktau,ferry,Alat,7280.0,2467.6,0.339,-28.53,True,1,0-2 trains,0,176,28.2,False
+V00895,2025-09-06,2025-09-01,autumn,Kuryk,ferry,Turkmenbashi,7850.0,7735.4,0.9854,-28.53,True,2,0-2 trains,1,668,75.5,True
+V00896,2025-09-08,2025-09-01,autumn,Aktau,dry cargo,Alat,5640.0,1536.1,0.2724,-28.53,True,1,0-2 trains,1,110,19.6,False
+V00897,2025-09-11,2025-09-01,autumn,Kuryk,dry cargo,Alat,4960.0,4692.1,0.946,-28.53,True,0,0-2 trains,1,445,97.3,True
+V00898,2025-09-11,2025-09-01,autumn,Aktau,dry cargo,Alat,5330.0,1648.3,0.3092,-28.53,True,1,0-2 trains,1,118,10.1,False
+V00899,2025-09-12,2025-09-01,autumn,Aktau,ferry,Turkmenbashi,6830.0,1298.2,0.1901,-28.53,True,1,0-2 trains,1,93,8.2,False
+V00900,2025-09-13,2025-09-01,autumn,Aktau,container,Alat,4790.0,1384.3,0.289,-28.53,True,2,0-2 trains,1,99,18.2,False
+V00901,2025-09-13,2025-09-01,autumn,Kuryk,ferry,Turkmenbashi,7820.0,4521.6,0.5782,-28.53,True,0,0-2 trains,1,323,48.3,True
+V00902,2025-09-13,2025-09-01,autumn,Aktau,container,Alat,5900.0,1571.8,0.2664,-28.53,True,2,0-2 trains,1,112,13.0,False
+V00903,2025-09-15,2025-09-01,autumn,Aktau,dry cargo,Turkmenbashi,3800.0,2743.1,0.7219,-28.53,True,2,0-2 trains,0,196,17.3,False
+V00904,2025-09-16,2025-09-01,autumn,Kuryk,ferry,Alat,5610.0,5340.2,0.9519,-28.53,True,1,0-2 trains,1,402,47.3,False
+V00905,2025-09-20,2025-09-01,autumn,Aktau,container,Alat,5000.0,4362.5,0.8725,-28.53,True,,,0,312,39.7,False
+V00906,2025-09-20,2025-09-01,autumn,Kuryk,ferry,Turkmenbashi,6440.0,4386.6,0.6811,-28.53,True,1,0-2 trains,0,313,56.0,True
+V00907,2025-09-21,2025-09-01,autumn,Aktau,dry cargo,Alat,5680.0,1441.7,0.2538,-28.53,True,2,0-2 trains,0,216,30.0,False
+V00908,2025-09-22,2025-09-01,autumn,Aktau,dry cargo,Alat,5380.0,4400.9,0.818,-28.53,True,1,0-2 trains,0,314,27.4,False
+V00909,2025-09-24,2025-09-01,autumn,Aktau,dry cargo,Alat,3030.0,2609.8,0.8613,-28.53,True,0,0-2 trains,0,186,18.2,False
+V00910,2025-09-25,2025-09-01,autumn,Aktau,container,Alat,6010.0,1601.4,0.2665,-28.53,True,1,0-2 trains,0,114,17.8,False
+V00911,2025-09-29,2025-09-01,autumn,Aktau,container,Alat,4030.0,3443.0,0.8543,-28.53,True,0,0-2 trains,0,564,72.6,True
+V00912,2025-10-01,2025-10-01,autumn,Kuryk,dry cargo,Alat,3300.0,3137.0,0.9506,-28.702,True,1,0-2 trains,0,1133,226.3,True
+V00913,2025-10-01,2025-10-01,autumn,Aktau,dry cargo,Turkmenbashi,5590.0,4232.8,0.7572,-28.702,True,2,0-2 trains,0,853,105.3,True
+V00914,2025-10-01,2025-10-01,autumn,Kuryk,dry cargo,Alat,4010.0,3871.6,0.9655,-28.702,True,1,0-2 trains,0,909,212.4,True
+V00915,2025-10-02,2025-10-01,autumn,Aktau,container,Alat,4730.0,4231.1,0.8945,-28.702,True,1,0-2 trains,0,550,66.5,True
+V00916,2025-10-04,2025-10-01,autumn,Kuryk,ferry,Alat,5890.0,5853.7,0.9938,-28.702,True,2,0-2 trains,0,1120,185.9,True
+V00917,2025-10-05,2025-10-01,autumn,Aktau,dry cargo,Alat,3230.0,2588.4,0.8014,-28.702,True,2,0-2 trains,0,638,104.9,True
+V00918,2025-10-06,2025-10-01,autumn,Kuryk,ferry,Alat,6110.0,6060.5,0.9919,-28.702,True,1,0-2 trains,1,933,135.0,True
+V00919,2025-10-07,2025-10-01,autumn,Aktau,dry cargo,Alat,3150.0,2628.0,0.8343,-28.702,True,3,3+ trains,1,1184,142.7,True
+V00920,2025-10-08,2025-10-01,autumn,Kuryk,ferry,Turkmenbashi,5220.0,2612.9,0.5006,-28.702,True,3,3+ trains,1,187,12.5,False
+V00921,2025-10-08,2025-10-01,autumn,Kuryk,ferry,Alat,6690.0,6310.9,0.9433,-28.702,True,3,3+ trains,1,790,123.2,True
+V00922,2025-10-08,2025-10-01,autumn,Kuryk,ferry,Turkmenbashi,5060.0,2143.0,0.4235,-28.702,True,3,3+ trains,1,153,,
+V00923,2025-10-09,2025-10-01,autumn,Kuryk,ferry,Alat,6960.0,1234.0,0.1773,-28.702,True,1,0-2 trains,1,88,12.2,False
+V00924,2025-10-10,2025-10-01,autumn,Kuryk,ferry,Alat,5770.0,1375.8,0.2384,-28.702,True,2,0-2 trains,1,98,13.1,False
+V00925,2025-10-10,2025-10-01,autumn,Kuryk,dry cargo,Alat,6470.0,1497.3,0.2314,-28.702,True,2,0-2 trains,1,107,9.0,False
+V00926,2025-10-15,2025-10-01,autumn,Aktau,container,Alat,6370.0,5695.6,0.8941,-28.702,True,0,0-2 trains,1,2621,258.2,True
+V00927,2025-10-16,2025-10-01,autumn,Aktau,ferry,Alat,5430.0,4538.8,0.8359,-28.702,True,2,0-2 trains,1,2329,256.6,True
+V00928,2025-10-17,2025-10-01,autumn,Kuryk,ferry,Alat,6110.0,5942.2,0.9725,-28.702,True,3,3+ trains,1,636,87.7,True
+V00929,2025-10-18,2025-10-01,autumn,Kuryk,dry cargo,Alat,5310.0,4538.0,0.8546,-28.702,True,0,0-2 trains,1,324,43.4,False
+V00930,2025-10-19,2025-10-01,autumn,Aktau,container,Alat,4930.0,4587.9,0.9306,-28.702,True,2,0-2 trains,0,2317,303.4,True
+V00931,2025-10-20,2025-10-01,autumn,Aktau,container,Turkmenbashi,6330.0,5553.1,0.8773,-28.702,True,2,0-2 trains,0,2091,267.2,True
+V00932,2025-10-22,2025-10-01,autumn,Aktau,dry cargo,Alat,6290.0,5504.3,0.8751,-28.702,True,5,3+ trains,0,2369,289.5,True
+V00933,2025-10-24,2025-10-01,autumn,Kuryk,ferry,Alat,7990.0,7554.3,0.9455,-28.702,True,0,0-2 trains,0,866,115.1,True
+V00934,2025-10-24,2025-10-01,autumn,Aktau,dry cargo,Alat,4490.0,3863.4,0.8604,-28.702,True,4,3+ trains,0,2513,,
+V00935,2025-10-26,2025-10-01,autumn,Aktau,dry cargo,Alat,3830.0,3058.2,0.7985,-28.702,True,4,3+ trains,0,2978,343.5,True
+V00936,2025-10-27,2025-10-01,autumn,Aktau,dry cargo,Alat,6790.0,5518.2,0.8127,-28.702,True,4,3+ trains,0,2755,222.1,True
+V00937,2025-10-27,2025-10-01,autumn,Aktau,container,Alat,6190.0,5344.9,0.8635,-28.702,True,4,3+ trains,0,3137,313.7,True
+V00938,2025-10-30,2025-10-01,autumn,Aktau,container,Alat,4980.0,4336.6,0.8708,-28.702,True,3,3+ trains,0,2545,220.7,True
+V00939,2025-10-31,2025-10-01,autumn,Kuryk,ferry,Alat,5430.0,5179.6,0.9539,-28.702,True,4,3+ trains,0,1658,228.5,True
+V00940,2025-11-01,2025-11-01,autumn,Aktau,container,Turkmenbashi,4800.0,3965.7,0.8262,-28.837,True,2,0-2 trains,0,2506,259.8,True
+V00941,2025-11-01,2025-11-01,autumn,Aktau,dry cargo,Alat,3730.0,2944.1,0.7893,-28.837,True,2,0-2 trains,0,2129,237.7,True
+V00942,2025-11-01,2025-11-01,autumn,Kuryk,dry cargo,Alat,6700.0,6683.5,0.9975,-28.837,True,2,0-2 trains,0,1483,143.5,True
+V00943,2025-11-02,2025-11-01,autumn,Kuryk,ferry,Alat,7070.0,7002.3,0.9904,-28.837,True,3,3+ trains,0,1348,101.4,True
+V00944,2025-11-03,2025-11-01,autumn,Kuryk,ferry,Alat,5780.0,5429.8,0.9394,-28.837,True,0,0-2 trains,0,847,75.2,True
+V00945,2025-11-05,2025-11-01,autumn,Aktau,container,Alat,4900.0,4466.8,0.9116,-28.837,True,0,0-2 trains,0,2502,318.0,True
+V00946,2025-11-09,2025-11-01,autumn,Aktau,container,Alat,4650.0,3926.5,0.8444,-28.837,True,3,3+ trains,1,3360,384.4,True
+V00947,2025-11-09,2025-11-01,autumn,Aktau,dry cargo,Alat,4210.0,3549.1,0.843,-28.837,True,3,3+ trains,1,2874,355.0,True
+V00948,2025-11-09,2025-11-01,autumn,Aktau,dry cargo,Alat,3280.0,2887.2,0.8802,-28.837,True,3,3+ trains,1,3080,369.9,True
+V00949,2025-11-10,2025-11-01,autumn,Kuryk,ferry,Alat,5630.0,5584.3,0.9919,-28.837,True,1,0-2 trains,0,1450,208.4,True
+V00950,2025-11-11,2025-11-01,autumn,Aktau,container,Alat,5370.0,4374.8,0.8147,-28.837,True,1,0-2 trains,1,3017,376.1,True
+V00951,2025-11-12,2025-11-01,autumn,Kuryk,dry cargo,Alat,3820.0,3674.8,0.962,-28.837,True,4,3+ trains,0,1454,210.9,True
+V00952,2025-11-13,2025-11-01,autumn,Aktau,dry cargo,Alat,6920.0,5525.6,0.7985,-28.837,True,1,0-2 trains,1,2902,375.2,True
+V00953,2025-11-14,2025-11-01,autumn,Kuryk,ferry,Alat,5600.0,5544.3,0.9901,-28.837,True,1,0-2 trains,0,1727,211.6,True
+V00954,2025-11-15,2025-11-01,autumn,Aktau,dry cargo,Turkmenbashi,6160.0,5026.0,0.8159,-28.837,True,1,0-2 trains,0,3121,365.3,True
+V00955,2025-11-16,2025-11-01,autumn,Aktau,container,Alat,6350.0,5517.8,0.8689,-28.837,True,2,0-2 trains,0,2972,330.3,True
+V00956,2025-11-17,2025-11-01,autumn,Kuryk,dry cargo,Alat,6150.0,6018.2,0.9786,-28.837,True,1,0-2 trains,0,1515,225.4,True
+V00957,2025-11-18,2025-11-01,autumn,Aktau,dry cargo,Turkmenbashi,4550.0,3700.6,0.8133,-28.837,True,4,3+ trains,0,3208,,
+V00958,2025-11-19,2025-11-01,autumn,Kuryk,ferry,Turkmenbashi,5030.0,5015.1,0.997,-28.837,True,1,0-2 trains,0,1185,192.4,True
+V00959,2025-11-19,2025-11-01,autumn,Aktau,container,Alat,6430.0,5684.6,0.8841,-28.837,True,3,3+ trains,0,2724,,
+V00960,2025-11-19,2025-11-01,autumn,Kuryk,dry cargo,Alat,3490.0,3359.9,0.9627,-28.837,True,1,0-2 trains,0,826,174.7,True
+V00961,2025-11-19,2025-11-01,autumn,Aktau,ferry,Alat,6600.0,5731.4,0.8684,-28.837,True,3,3+ trains,0,3036,289.2,True
+V00962,2025-11-23,2025-11-01,autumn,Kuryk,ferry,Alat,6430.0,6377.7,0.9919,-28.837,True,1,0-2 trains,1,971,224.9,True
+V00963,2025-11-23,2025-11-01,autumn,Aktau,container,Alat,4210.0,3549.9,0.8432,-28.837,True,2,0-2 trains,2,3219,347.7,True
+V00964,2025-11-24,2025-11-01,autumn,Aktau,ferry,Alat,7690.0,6821.8,0.8871,-28.837,True,3,3+ trains,2,3353,330.6,True
+V00965,2025-11-25,2025-11-01,autumn,Aktau,container,Alat,5370.0,4660.9,0.868,-28.837,True,0,0-2 trains,2,2969,270.1,True
+V00966,2025-11-27,2025-11-01,autumn,Aktau,dry cargo,Turkmenbashi,3070.0,2368.5,0.7715,-28.837,True,2,0-2 trains,2,3037,319.5,True
+V00967,2025-11-27,2025-11-01,autumn,Aktau,ferry,Turkmenbashi,7260.0,6404.4,0.8821,-28.837,True,2,0-2 trains,2,2760,267.1,True
+V00968,2025-11-27,2025-11-01,autumn,Aktau,ferry,Turkmenbashi,4650.0,3907.2,0.8403,-28.837,True,2,0-2 trains,2,2211,217.8,True
+V00969,2025-11-28,2025-11-01,autumn,Kuryk,ferry,Alat,6370.0,6283.5,0.9864,-28.837,True,0,0-2 trains,1,1135,195.6,True
+V00970,2025-11-30,2025-11-01,autumn,Kuryk,ferry,Turkmenbashi,6870.0,6615.2,0.9629,-28.837,True,0,0-2 trains,0,791,141.8,True
+V00971,2025-12-02,2025-12-01,winter,Kuryk,ferry,Turkmenbashi,5170.0,4463.0,0.8632,-28.827,True,2,0-2 trains,0,319,117.8,True
+V00972,2025-12-02,2025-12-01,winter,Aktau,dry cargo,Alat,6690.0,5568.8,0.8324,-28.827,True,0,0-2 trains,0,3213,327.2,True
+V00973,2025-12-03,2025-12-01,winter,Kuryk,dry cargo,Alat,3680.0,3467.3,0.9422,-28.827,True,1,0-2 trains,0,289,28.7,False
+V00974,2025-12-04,2025-12-01,winter,Aktau,dry cargo,Alat,6080.0,4711.4,0.7749,-28.827,True,2,0-2 trains,0,2630,305.6,True
+V00975,2025-12-04,2025-12-01,winter,Aktau,dry cargo,Turkmenbashi,6600.0,5243.0,0.7944,-28.827,True,2,0-2 trains,0,3004,308.0,True
+V00976,2025-12-05,2025-12-01,winter,Aktau,dry cargo,Alat,5280.0,4435.9,0.8401,-28.827,True,3,3+ trains,0,2388,307.3,True
+V00977,2025-12-05,2025-12-01,winter,Aktau,ferry,Alat,6000.0,5347.9,0.8913,-28.827,True,3,3+ trains,0,2290,266.7,True
+V00978,2025-12-10,2025-12-01,winter,Aktau,ferry,Alat,5840.0,4985.5,0.8537,-28.827,True,3,3+ trains,0,2955,323.0,True
+V00979,2025-12-11,2025-12-01,winter,Kuryk,ferry,Turkmenbashi,6220.0,5799.3,0.9324,-28.827,True,2,0-2 trains,1,1424,153.8,True
+V00980,2025-12-13,2025-12-01,winter,Kuryk,ferry,Alat,7900.0,7542.5,0.9547,-28.827,True,1,0-2 trains,1,1495,145.2,True
+V00981,2025-12-14,2025-12-01,winter,Aktau,dry cargo,Alat,3190.0,2636.6,0.8265,-28.827,True,,,1,3596,367.2,True
+V00982,2025-12-14,2025-12-01,winter,Aktau,container,Alat,6060.0,4738.7,0.782,-28.827,True,2,0-2 trains,1,3934,380.3,True
+V00983,2025-12-15,2025-12-01,winter,Aktau,dry cargo,Alat,6310.0,5346.7,0.8473,-28.827,True,2,0-2 trains,1,3611,373.9,True
+V00984,2025-12-15,2025-12-01,winter,Kuryk,dry cargo,Alat,5350.0,5333.2,0.9969,-28.827,True,1,0-2 trains,1,1483,135.6,True
+V00985,2025-12-16,2025-12-01,winter,Aktau,ferry,Turkmenbashi,6140.0,5318.1,0.8661,-28.827,True,4,3+ trains,1,3253,265.9,True
+V00986,2025-12-16,2025-12-01,winter,Aktau,dry cargo,Turkmenbashi,5960.0,4701.5,0.7888,-28.827,True,4,3+ trains,1,3675,343.9,True
+V00987,2025-12-17,2025-12-01,winter,Kuryk,ferry,Alat,4770.0,4637.8,0.9723,-28.827,True,,,1,1468,139.0,True
+V00988,2025-12-18,2025-12-01,winter,Kuryk,ferry,Turkmenbashi,5550.0,5529.1,0.9962,-28.827,True,5,3+ trains,1,1634,161.4,True
+V00989,2025-12-18,2025-12-01,winter,Aktau,container,Alat,6230.0,5749.2,0.9228,-28.827,True,2,0-2 trains,2,3319,299.8,True
+V00990,2025-12-19,2025-12-01,winter,Kuryk,dry cargo,Alat,5090.0,4802.3,0.9435,-28.827,True,0,0-2 trains,1,775,71.1,True
+V00991,2025-12-19,2025-12-01,winter,Kuryk,dry cargo,Alat,6550.0,6499.1,0.9922,-28.827,True,0,0-2 trains,1,1239,,
+V00992,2025-12-22,2025-12-01,winter,Aktau,dry cargo,Alat,5160.0,4285.1,0.8304,-28.827,True,2,0-2 trains,1,3659,370.2,True
+V00993,2025-12-24,2025-12-01,winter,Aktau,ferry,Alat,7140.0,6760.1,0.9468,-28.827,True,4,3+ trains,1,3850,369.3,True
+V00994,2025-12-25,2025-12-01,winter,Kuryk,ferry,Turkmenbashi,5810.0,4101.8,0.706,-28.827,True,2,0-2 trains,0,293,43.8,False
+V00995,2025-12-25,2025-12-01,winter,Kuryk,ferry,Alat,5920.0,5802.3,0.9801,-28.827,True,2,0-2 trains,0,707,170.1,True
+V00996,2025-12-28,2025-12-01,winter,Kuryk,ferry,Alat,7710.0,4341.7,0.5631,-28.827,True,,,1,493,55.6,True
+V00997,2025-12-28,2025-12-01,winter,Aktau,dry cargo,Alat,5490.0,5027.6,0.9158,-28.827,True,1,0-2 trains,0,3880,425.8,True
+V00998,2025-12-31,2025-12-01,winter,Aktau,dry cargo,Turkmenbashi,3920.0,3113.4,0.7942,-28.827,True,3,3+ trains,0,3943,440.1,True
+V00999,2025-12-31,2025-12-01,winter,Aktau,dry cargo,Alat,5670.0,4894.8,0.8633,-28.827,True,3,3+ trains,0,4212,461.1,True
+V01000,2026-01-01,2026-01-01,winter,Kuryk,ferry,Alat,5760.0,5598.7,0.972,-28.797,True,,,1,662,94.2,True
+V01001,2026-01-01,2026-01-01,winter,Kuryk,ferry,Turkmenbashi,6860.0,3664.5,0.5342,-28.797,True,1,0-2 trains,1,262,43.0,False
+V01002,2026-01-02,2026-01-01,winter,Aktau,ferry,Alat,6040.0,5667.2,0.9383,-28.797,True,1,0-2 trains,0,3907,460.7,True
+V01003,2026-01-03,2026-01-01,winter,Kuryk,dry cargo,Alat,3820.0,1436.0,0.3759,-28.797,True,0,0-2 trains,2,103,22.1,False
+V01004,2026-01-07,2026-01-01,winter,Kuryk,dry cargo,Alat,5980.0,5789.9,0.9682,-28.797,True,3,3+ trains,1,593,36.4,False
+V01005,2026-01-07,2026-01-01,winter,Aktau,dry cargo,Alat,3560.0,3070.0,0.8624,-28.797,True,4,3+ trains,1,4585,556.4,True
+V01006,2026-01-09,2026-01-01,winter,Aktau,container,Turkmenbashi,4800.0,4328.5,0.9018,-28.797,True,1,0-2 trains,2,4635,572.6,True
+V01007,2026-01-09,2026-01-01,winter,Aktau,container,Alat,5550.0,4832.8,0.8708,-28.797,True,1,0-2 trains,2,4326,542.2,True
+V01008,2026-01-09,2026-01-01,winter,Aktau,container,Alat,4860.0,4291.7,0.8831,-28.797,True,1,0-2 trains,2,3981,523.9,True
+V01009,2026-01-11,2026-01-01,winter,Kuryk,ferry,Alat,7380.0,6975.5,0.9452,-28.797,True,0,0-2 trains,0,657,96.0,True
+V01010,2026-01-11,2026-01-01,winter,Aktau,container,Alat,6120.0,5144.1,0.8405,-28.797,True,3,3+ trains,1,3699,462.6,True
+V01011,2026-01-11,2026-01-01,winter,Aktau,ferry,Alat,5490.0,5225.0,0.9517,-28.797,True,3,3+ trains,1,4159,521.4,True
+V01012,2026-01-15,2026-01-01,winter,Aktau,dry cargo,Alat,5190.0,4222.7,0.8136,-28.797,True,3,3+ trains,2,3790,524.0,True
+V01013,2026-01-18,2026-01-01,winter,Kuryk,ferry,Alat,5040.0,4971.2,0.9863,-28.797,True,1,0-2 trains,1,827,163.1,True
+V01014,2026-01-19,2026-01-01,winter,Kuryk,ferry,Alat,7910.0,7667.4,0.9693,-28.797,True,1,0-2 trains,1,586,68.0,True
+V01015,2026-01-20,2026-01-01,winter,Aktau,dry cargo,Alat,3610.0,3216.4,0.891,-28.797,True,1,0-2 trains,1,3934,594.7,True
+V01016,2026-01-23,2026-01-01,winter,Aktau,dry cargo,Alat,3770.0,3108.7,0.8246,-28.797,True,0,0-2 trains,1,4414,621.5,True
+V01017,2026-01-23,2026-01-01,winter,Aktau,ferry,Alat,6250.0,5703.3,0.9125,-28.797,True,0,0-2 trains,1,4192,594.1,True
+V01018,2026-01-25,2026-01-01,winter,Kuryk,ferry,Alat,5660.0,5474.8,0.9673,-28.797,True,1,0-2 trains,1,1392,131.0,True
+V01019,2026-01-28,2026-01-01,winter,Aktau,dry cargo,Alat,6350.0,5236.6,0.8247,-28.797,True,2,0-2 trains,1,4654,672.1,True
+V01020,2026-01-28,2026-01-01,winter,Kuryk,ferry,Alat,6380.0,6117.6,0.9589,-28.797,True,2,0-2 trains,2,1001,162.8,True
+V01021,2026-01-29,2026-01-01,winter,Aktau,container,Alat,5720.0,4872.6,0.8519,-28.797,True,1,0-2 trains,1,4113,548.8,True
+V01022,2026-01-29,2026-01-01,winter,Aktau,container,Turkmenbashi,5800.0,4918.1,0.8479,-28.797,True,1,0-2 trains,1,4465,614.0,True
+V01023,2026-01-30,2026-01-01,winter,Aktau,dry cargo,Alat,3190.0,2558.7,0.8021,-28.797,True,0,0-2 trains,0,3885,567.7,True
+V01024,2026-01-31,2026-01-01,winter,Aktau,container,Alat,4730.0,4212.1,0.8905,-28.797,True,3,3+ trains,0,4003,577.1,True
+V01025,2026-02-01,2026-02-01,winter,Kuryk,ferry,Alat,5030.0,4880.7,0.9703,-28.787,True,1,0-2 trains,2,1105,228.2,True
+V01026,2026-02-02,2026-02-01,winter,Kuryk,ferry,Alat,6120.0,5994.6,0.9795,-28.787,True,2,0-2 trains,2,757,161.4,True
+V01027,2026-02-03,2026-02-01,winter,Kuryk,ferry,Turkmenbashi,6740.0,6667.4,0.9892,-28.787,True,1,0-2 trains,1,622,55.0,True
+V01028,2026-02-03,2026-02-01,winter,Aktau,ferry,Alat,7410.0,6655.9,0.8982,-28.787,True,0,0-2 trains,0,3908,607.0,True
+V01029,2026-02-03,2026-02-01,winter,Aktau,dry cargo,Turkmenbashi,6660.0,6294.3,0.9451,-28.787,True,0,0-2 trains,0,3433,531.4,True
+V01030,2026-02-03,2026-02-01,winter,Aktau,dry cargo,Turkmenbashi,3800.0,3274.8,0.8618,-28.787,True,0,0-2 trains,0,2983,455.3,True
+V01031,2026-02-04,2026-02-01,winter,Aktau,container,Alat,4110.0,3813.3,0.9278,-28.787,True,0,0-2 trains,0,2749,418.4,True
+V01032,2026-02-05,2026-02-01,winter,Kuryk,ferry,Turkmenbashi,6760.0,3328.3,0.4924,-28.787,True,0,0-2 trains,2,238,,
+V01033,2026-02-07,2026-02-01,winter,Aktau,dry cargo,Turkmenbashi,6140.0,5311.0,0.865,-28.787,True,0,0-2 trains,2,2477,418.4,True
+V01034,2026-02-08,2026-02-01,winter,Aktau,container,Alat,4790.0,4230.9,0.8833,-28.787,True,1,0-2 trains,2,2195,421.6,True
+V01035,2026-02-09,2026-02-01,winter,Aktau,dry cargo,Alat,4910.0,4631.3,0.9432,-28.787,True,3,3+ trains,2,1970,372.9,True
+V01036,2026-02-09,2026-02-01,winter,Aktau,dry cargo,Alat,4310.0,3371.4,0.7822,-28.787,True,3,3+ trains,2,2211,412.5,True
+V01037,2026-02-09,2026-02-01,winter,Kuryk,dry cargo,Turkmenbashi,6250.0,6137.4,0.982,-28.787,True,2,0-2 trains,2,712,65.0,True
+V01038,2026-02-12,2026-02-01,winter,Aktau,dry cargo,Alat,3610.0,3380.1,0.9363,-28.787,True,2,0-2 trains,4,1090,138.2,True
+V01040,2026-02-12,2026-02-01,winter,Aktau,dry cargo,Alat,6540.0,5447.5,0.833,-28.787,True,2,0-2 trains,4,1966,359.5,True
+V01041,2026-02-12,2026-02-01,winter,Aktau,ferry,Alat,5790.0,5160.7,0.8913,-28.787,True,2,0-2 trains,4,2249,396.0,True
+V01042,2026-02-18,2026-02-01,winter,Aktau,container,Alat,4780.0,4158.9,0.8701,-28.787,True,3,3+ trains,2,1621,231.2,True
+V01044,2026-02-19,2026-02-01,winter,Kuryk,ferry,Alat,7410.0,7201.0,0.9718,-28.787,True,0,0-2 trains,1,1067,155.1,True
+V01045,2026-02-19,2026-02-01,winter,Kuryk,ferry,Alat,7830.0,7300.7,0.9324,-28.787,True,0,0-2 trains,1,552,92.6,True
+V01046,2026-02-19,2026-02-01,winter,Kuryk,dry cargo,Turkmenbashi,3130.0,430.6,0.1376,-28.787,True,0,0-2 trains,1,31,59.3,True
+V01047,2026-02-19,2026-02-01,winter,Aktau,dry cargo,Alat,5850.0,5312.3,0.9081,-28.787,True,0,0-2 trains,1,1415,233.0,True
+V01048,2026-02-20,2026-02-01,winter,Aktau,dry cargo,Alat,6060.0,5131.9,0.8468,-28.787,True,1,0-2 trains,1,782,105.9,True
+V01049,2026-02-20,2026-02-01,winter,Aktau,ferry,Alat,5600.0,5060.4,0.9036,-28.787,True,1,0-2 trains,1,1144,205.1,True
+V01050,2026-02-21,2026-02-01,winter,Aktau,dry cargo,Alat,5660.0,4779.5,0.8444,-28.787,True,2,0-2 trains,1,506,,
+V01051,2026-02-23,2026-02-01,winter,Aktau,container,Alat,5890.0,4763.5,0.8087,-28.787,True,2,0-2 trains,1,340,48.3,True
+V01052,2026-02-24,2026-02-01,winter,Kuryk,ferry,Alat,7160.0,2899.6,0.405,-28.787,True,2,0-2 trains,2,313,99.9,True
+V01053,2026-02-24,2026-02-01,winter,Kuryk,ferry,Alat,4700.0,2604.6,0.5542,-28.787,True,2,0-2 trains,2,186,15.9,False
+V01054,2026-02-25,2026-02-01,winter,Kuryk,ferry,Alat,5810.0,2949.0,0.5076,-28.787,True,2,0-2 trains,2,211,18.8,False
+V01055,2026-02-27,2026-02-01,winter,Kuryk,dry cargo,Alat,4500.0,4237.6,0.9417,-28.787,True,2,0-2 trains,2,414,33.3,False
+V01057,2026-03-02,2026-03-01,spring,Aktau,dry cargo,Turkmenbashi,6400.0,6203.4,0.9693,-28.7,True,1,0-2 trains,2,462,37.1,False
+V01058,2026-03-02,2026-03-01,spring,Aktau,dry cargo,Alat,5220.0,4786.6,0.917,-28.7,True,1,0-2 trains,2,804,87.6,True
+V01059,2026-03-02,2026-03-01,spring,Aktau,dry cargo,Alat,5950.0,5702.0,0.9583,-28.7,True,1,0-2 trains,2,1211,120.7,True
+V01060,2026-03-04,2026-03-01,spring,Aktau,dry cargo,Alat,5910.0,2750.1,0.4653,-28.7,True,2,0-2 trains,2,196,20.5,False
+V01061,2026-03-08,2026-03-01,spring,Aktau,container,Alat,4660.0,3247.2,0.6968,-28.7,True,2,0-2 trains,0,232,25.8,False
+V01062,2026-03-08,2026-03-01,spring,Aktau,ferry,Turkmenbashi,7160.0,6900.9,0.9638,-28.7,True,2,0-2 trains,0,725,33.4,False
+V01063,2026-03-11,2026-03-01,spring,Aktau,container,Alat,6020.0,5785.0,0.961,-28.7,True,1,0-2 trains,1,611,52.5,True
+V01064,2026-03-12,2026-03-01,spring,Aktau,container,Alat,5190.0,4412.0,0.8501,-28.7,True,2,0-2 trains,1,392,29.7,False
+V01065,2026-03-13,2026-03-01,spring,Kuryk,ferry,Alat,4570.0,4305.3,0.9421,-28.7,True,0,0-2 trains,1,1565,324.6,True
+V01066,2026-03-15,2026-03-01,spring,Kuryk,ferry,Turkmenbashi,7440.0,6990.7,0.9396,-28.7,True,,,1,1359,249.5,True
+V01067,2026-03-16,2026-03-01,spring,Kuryk,ferry,Turkmenbashi,5580.0,5189.6,0.93,-28.7,True,0,0-2 trains,1,860,179.2,True
+V01068,2026-03-18,2026-03-01,spring,Aktau,dry cargo,Alat,3600.0,3311.8,0.9199,-28.7,True,0,0-2 trains,0,1212,140.4,True
+V01069,2026-03-21,2026-03-01,spring,Aktau,container,Alat,5420.0,4775.0,0.881,-28.7,True,1,0-2 trains,1,1278,185.0,True
+V01070,2026-03-25,2026-03-01,spring,Aktau,container,Alat,4900.0,4710.6,0.9613,-28.7,True,0,0-2 trains,2,1097,215.6,True
+V01071,2026-03-25,2026-03-01,spring,Aktau,dry cargo,Turkmenbashi,4980.0,4856.5,0.9752,-28.7,True,0,0-2 trains,2,1444,247.9,True
+V01072,2026-03-28,2026-03-01,spring,Aktau,ferry,Turkmenbashi,5870.0,5642.9,0.9613,-28.7,True,0,0-2 trains,1,1211,169.9,True
+V01073,2026-03-29,2026-03-01,spring,Kuryk,ferry,Alat,5760.0,5555.5,0.9645,-28.7,True,1,0-2 trains,2,2296,444.8,True
+V01074,2026-03-30,2026-03-01,spring,Aktau,container,Alat,4310.0,4252.6,0.9867,-28.7,True,2,0-2 trains,1,917,137.7,True
+V01075,2026-03-30,2026-03-01,spring,Kuryk,ferry,Alat,7950.0,7629.4,0.9597,-28.7,True,1,0-2 trains,2,2116,305.6,True
+V01076,2026-03-31,2026-03-01,spring,Kuryk,ferry,Alat,6730.0,6331.6,0.9408,-28.7,True,1,0-2 trains,2,1571,255.5,True
+V01077,2026-04-04,2026-04-01,spring,Aktau,ferry,Alat,6910.0,6356.4,0.9199,-28.713,True,2,0-2 trains,1,2013,219.9,True
+V01078,2026-04-04,2026-04-01,spring,Kuryk,ferry,Turkmenbashi,5860.0,5613.3,0.9579,-28.713,True,1,0-2 trains,0,1136,263.2,True
+V01079,2026-04-04,2026-04-01,spring,Kuryk,dry cargo,Alat,3770.0,3759.3,0.9972,-28.713,True,1,0-2 trains,0,1405,334.8,True
+V01080,2026-04-05,2026-04-01,spring,Aktau,ferry,Turkmenbashi,5370.0,5306.0,0.9881,-28.713,True,1,0-2 trains,1,1762,175.0,True
+V01081,2026-04-08,2026-04-01,spring,Aktau,container,Alat,4580.0,4366.1,0.9533,-28.713,True,2,0-2 trains,1,1719,203.3,True
+V01082,2026-04-09,2026-04-01,spring,Aktau,ferry,Alat,6800.0,6394.9,0.9404,-28.713,True,2,0-2 trains,1,1407,,
+V01083,2026-04-11,2026-04-01,spring,Aktau,dry cargo,Alat,5210.0,5033.5,0.9661,-28.713,True,1,0-2 trains,0,1341,197.7,True
+V01084,2026-04-11,2026-04-01,spring,Aktau,dry cargo,Alat,4440.0,3992.4,0.8992,-28.713,True,1,0-2 trains,0,981,153.6,True
+V01085,2026-04-13,2026-04-01,spring,Kuryk,ferry,Turkmenbashi,7780.0,7673.6,0.9863,-28.713,True,3,3+ trains,1,1851,367.1,True
+V01086,2026-04-14,2026-04-01,spring,Kuryk,ferry,Alat,7810.0,7759.9,0.9936,-28.713,True,1,0-2 trains,1,1603,245.3,True
+V01087,2026-04-15,2026-04-01,spring,Aktau,dry cargo,Alat,4190.0,3730.9,0.8904,-28.713,True,2,0-2 trains,0,1394,191.6,True
+V01088,2026-04-15,2026-04-01,spring,Aktau,container,Alat,4760.0,4493.1,0.9439,-28.713,True,2,0-2 trains,0,1216,157.1,True
+V01089,2026-04-19,2026-04-01,spring,Kuryk,ferry,Alat,5970.0,5749.2,0.963,-28.713,True,0,0-2 trains,0,1854,,
+V01090,2026-04-19,2026-04-01,spring,Aktau,dry cargo,Turkmenbashi,6810.0,6385.0,0.9376,-28.713,True,2,0-2 trains,1,1625,191.6,True
+V01091,2026-04-19,2026-04-01,spring,Kuryk,ferry,Turkmenbashi,7510.0,7443.1,0.9911,-28.713,True,0,0-2 trains,0,1443,180.8,True
+V01092,2026-04-21,2026-04-01,spring,Aktau,container,Turkmenbashi,5420.0,5176.0,0.955,-28.713,True,0,0-2 trains,1,1442,182.7,True
+V01093,2026-04-22,2026-04-01,spring,Aktau,ferry,Alat,5740.0,5590.9,0.974,-28.713,True,1,0-2 trains,1,1177,154.7,True
+V01094,2026-04-22,2026-04-01,spring,Kuryk,dry cargo,Alat,6310.0,6223.7,0.9863,-28.713,True,1,0-2 trains,0,1356,178.9,True
+V01095,2026-04-25,2026-04-01,spring,Aktau,dry cargo,Alat,3940.0,3681.5,0.9344,-28.713,True,2,0-2 trains,1,1077,182.4,True
+V01096,2026-04-26,2026-04-01,spring,Kuryk,ferry,Turkmenbashi,5890.0,5484.0,0.9311,-28.713,True,0,0-2 trains,0,1722,216.7,True
+V01097,2026-04-26,2026-04-01,spring,Aktau,container,Turkmenbashi,5250.0,5108.0,0.973,-28.713,True,3,3+ trains,0,1039,178.3,True
+V01098,2026-04-27,2026-04-01,spring,Aktau,dry cargo,Alat,5400.0,5316.5,0.9845,-28.713,True,3,3+ trains,0,912,109.3,True
+V01099,2026-04-27,2026-04-01,spring,Aktau,container,Alat,4860.0,4552.5,0.9367,-28.713,True,3,3+ trains,0,743,50.8,True
+V01100,2026-04-28,2026-04-01,spring,Aktau,container,Turkmenbashi,4910.0,4322.8,0.8804,-28.713,True,2,0-2 trains,0,663,,
+V01101,2026-04-29,2026-04-01,spring,Aktau,ferry,Alat,5820.0,126.6,0.0218,-28.713,True,1,0-2 trains,0,9,39.9,False
+V01102,2026-04-29,2026-04-01,spring,Aktau,container,Turkmenbashi,5020.0,4831.3,0.9624,-28.713,True,1,0-2 trains,0,468,53.7,True
+V01103,2026-04-30,2026-04-01,spring,Aktau,container,Alat,5970.0,2761.0,0.4625,-28.713,True,2,0-2 trains,0,197,17.4,False
+V01104,2026-05-01,2026-05-01,spring,Aktau,container,Alat,4720.0,4643.2,0.9837,-28.583,True,3,3+ trains,0,364,,
+V01105,2026-05-02,2026-05-01,spring,Aktau,dry cargo,Turkmenbashi,5910.0,5707.5,0.9657,-28.583,True,6,3+ trains,0,423,,
+V01106,2026-05-04,2026-05-01,spring,Aktau,dry cargo,Alat,3630.0,3514.2,0.9681,-28.583,True,0,0-2 trains,1,522,51.6,True
+V01107,2026-05-06,2026-05-01,spring,Aktau,dry cargo,Alat,3020.0,2851.3,0.9441,-28.583,True,1,0-2 trains,1,564,92.0,True
+V01108,2026-05-07,2026-05-01,spring,Kuryk,ferry,Alat,6100.0,5688.0,0.9325,-28.583,True,1,0-2 trains,1,2626,417.9,True
+V01109,2026-05-07,2026-05-01,spring,Aktau,container,Turkmenbashi,4730.0,4425.3,0.9356,-28.583,True,0,0-2 trains,1,361,60.0,True
+V01110,2026-05-08,2026-05-01,spring,Kuryk,dry cargo,Turkmenbashi,3060.0,2950.6,0.9642,-28.583,True,1,0-2 trains,1,2431,399.4,True
+V01111,2026-05-09,2026-05-01,spring,Aktau,dry cargo,Alat,5280.0,622.7,0.1179,-28.583,True,1,0-2 trains,1,44,84.3,True
+V01112,2026-05-10,2026-05-01,spring,Aktau,container,Alat,6310.0,1437.2,0.2278,-28.583,True,0,0-2 trains,1,103,33.3,False
+V01113,2026-05-12,2026-05-01,spring,Kuryk,dry cargo,Alat,5660.0,5274.8,0.9319,-28.583,True,1,0-2 trains,0,2618,453.2,True
+V01114,2026-05-14,2026-05-01,spring,Kuryk,dry cargo,Alat,5820.0,5497.9,0.9447,-28.583,True,0,0-2 trains,0,2541,461.2,True
+V01115,2026-05-14,2026-05-01,spring,Aktau,ferry,Turkmenbashi,4560.0,2626.0,0.5759,-28.583,True,3,3+ trains,0,307,89.3,True
+V01116,2026-05-16,2026-05-01,spring,Aktau,ferry,Turkmenbashi,5540.0,5221.8,0.9426,-28.583,True,2,0-2 trains,0,529,54.0,True
+V01117,2026-05-18,2026-05-01,spring,Aktau,container,Alat,5680.0,5326.2,0.9377,-28.583,True,1,0-2 trains,0,464,60.2,True
+V01118,2026-05-19,2026-05-01,spring,Kuryk,dry cargo,Alat,3530.0,3352.3,0.9497,-28.583,True,3,3+ trains,0,2770,524.4,True
+V01119,2026-05-20,2026-05-01,spring,Kuryk,ferry,Alat,4940.0,4807.3,0.9731,-28.583,True,1,0-2 trains,0,2614,471.8,True
+V01120,2026-05-22,2026-05-01,spring,Kuryk,ferry,Alat,6060.0,5804.0,0.9578,-28.583,True,1,0-2 trains,0,2353,455.4,True
+V01121,2026-05-24,2026-05-01,spring,Kuryk,ferry,Alat,5510.0,5410.8,0.982,-28.583,True,1,0-2 trains,1,1869,368.6,True
+V01122,2026-05-24,2026-05-01,spring,Kuryk,dry cargo,Alat,5310.0,5171.1,0.9738,-28.583,True,1,0-2 trains,1,2238,455.8,True
+V01123,2026-05-25,2026-05-01,spring,Aktau,dry cargo,Alat,3210.0,3159.6,0.9843,-28.583,True,1,0-2 trains,2,1553,158.2,True
+V01124,2026-05-25,2026-05-01,spring,Aktau,dry cargo,Turkmenbashi,5680.0,5647.2,0.9942,-28.583,True,1,0-2 trains,2,1327,138.0,True
+V01125,2026-05-26,2026-05-01,spring,Aktau,dry cargo,Alat,5760.0,5456.4,0.9473,-28.583,True,1,0-2 trains,2,1028,104.6,True
+V01126,2026-05-27,2026-05-01,spring,Kuryk,ferry,Alat,4720.0,4576.7,0.9696,-28.583,True,0,0-2 trains,2,1700,369.3,True
+V01127,2026-05-28,2026-05-01,spring,Aktau,ferry,Turkmenbashi,5080.0,4928.9,0.9703,-28.583,True,1,0-2 trains,2,846,135.3,True
+V01128,2026-05-28,2026-05-01,spring,Aktau,dry cargo,Alat,3600.0,3396.5,0.9435,-28.583,True,1,0-2 trains,2,494,88.9,True
+V01129,2026-05-28,2026-05-01,spring,Kuryk,ferry,Turkmenbashi,5580.0,5278.0,0.9459,-28.583,True,4,3+ trains,2,1838,316.8,True
+V01130,2026-05-29,2026-05-01,spring,Aktau,container,Turkmenbashi,5720.0,4866.5,0.8508,-28.583,True,1,0-2 trains,2,348,52.1,True
+V01131,2026-05-29,2026-05-01,spring,Aktau,dry cargo,Alat,3510.0,1677.4,0.4779,-28.583,True,1,0-2 trains,2,120,8.5,False
+V01132,2026-05-30,2026-05-01,spring,Aktau,dry cargo,Alat,4730.0,1530.7,0.3236,-28.583,True,2,0-2 trains,1,109,16.1,False
+V01133,2026-05-31,2026-05-01,spring,Aktau,ferry,Alat,4740.0,1532.8,0.3234,-28.583,True,0,0-2 trains,0,109,27.6,False
+V01135,2026-06-04,2026-06-01,summer,Kuryk,ferry,Turkmenbashi,6150.0,5809.6,0.9447,-28.493,False,2,0-2 trains,0,2412,,
+V01136,2026-06-05,2026-06-01,summer,Kuryk,dry cargo,Alat,4200.0,3940.5,0.9382,-28.493,False,0,0-2 trains,0,1997,326.7,True
+V01137,2026-06-06,2026-06-01,summer,Aktau,dry cargo,Alat,4640.0,4317.7,0.9305,-28.493,False,0,0-2 trains,0,400,41.8,False
+V01138,2026-06-06,2026-06-01,summer,Aktau,container,Alat,5660.0,1282.4,0.2266,-28.493,False,0,0-2 trains,0,92,38.9,False
+V01139,2026-06-09,2026-06-01,summer,Aktau,ferry,Alat,5430.0,2344.8,0.4318,-28.493,False,2,0-2 trains,0,167,24.8,False
+V01140,2026-06-10,2026-06-01,summer,Kuryk,ferry,Alat,4790.0,4590.5,0.9584,-28.493,False,0,0-2 trains,0,2304,388.7,True
+V01141,2026-06-11,2026-06-01,summer,Aktau,ferry,Alat,7880.0,5849.0,0.7423,-28.493,False,2,0-2 trains,0,418,23.0,False
+V01142,2026-06-12,2026-06-01,summer,Aktau,container,Alat,4130.0,1307.1,0.3165,-28.493,False,1,0-2 trains,0,93,12.6,False
+V01143,2026-06-12,2026-06-01,summer,Kuryk,dry cargo,Alat,3220.0,3187.1,0.9898,-28.493,False,0,0-2 trains,0,2062,360.1,True
+V01144,2026-06-12,2026-06-01,summer,Kuryk,ferry,Alat,4960.0,4813.2,0.9704,-28.493,False,0,0-2 trains,0,1834,364.0,True
+V01145,2026-06-13,2026-06-01,summer,Aktau,container,Alat,6040.0,4220.4,0.6987,-28.493,False,3,3+ trains,0,301,13.9,False
+V01146,2026-06-15,2026-06-01,summer,Aktau,dry cargo,Alat,6060.0,2891.5,0.4771,-28.493,False,2,0-2 trains,0,207,15.9,False
+V01147,2026-06-17,2026-06-01,summer,Aktau,dry cargo,Alat,5300.0,5013.3,0.9459,-28.493,False,3,3+ trains,0,733,38.3,False
+V01148,2026-06-20,2026-06-01,summer,Aktau,dry cargo,Turkmenbashi,3090.0,3041.3,0.9842,-28.493,False,1,0-2 trains,0,558,93.6,True
+V01149,2026-06-21,2026-06-01,summer,Kuryk,ferry,Alat,4700.0,4662.3,0.992,-28.493,False,2,0-2 trains,1,2497,506.2,True
+V01150,2026-06-24,2026-06-01,summer,Aktau,container,Alat,5260.0,4929.8,0.9372,-28.493,False,1,0-2 trains,1,640,163.8,True
+V01151,2026-06-24,2026-06-01,summer,Aktau,dry cargo,Alat,4450.0,4410.3,0.9911,-28.493,False,1,0-2 trains,1,390,62.3,True
+V01152,2026-06-24,2026-06-01,summer,Kuryk,ferry,Alat,4680.0,4620.6,0.9873,-28.493,False,0,0-2 trains,0,2456,508.3,True
+V01153,2026-06-25,2026-06-01,summer,Aktau,dry cargo,Alat,6960.0,1047.5,0.1505,-28.493,False,2,0-2 trains,1,75,29.4,False
+V01154,2026-06-26,2026-06-01,summer,Aktau,container,Turkmenbashi,4630.0,4591.2,0.9916,-28.493,False,4,3+ trains,1,573,25.7,False
+V01155,2026-06-26,2026-06-01,summer,Kuryk,ferry,Alat,7010.0,6747.3,0.9625,-28.493,False,1,0-2 trains,0,2479,477.6,True
+V01156,2026-06-26,2026-06-01,summer,Kuryk,dry cargo,Alat,4420.0,4144.7,0.9377,-28.493,False,1,0-2 trains,0,1997,402.2,True
+V01157,2026-06-27,2026-06-01,summer,Aktau,dry cargo,Alat,5130.0,4884.5,0.9521,-28.493,False,3,3+ trains,1,560,31.4,False
+V01158,2026-06-29,2026-06-01,summer,Kuryk,dry cargo,Alat,3790.0,3614.9,0.9538,-28.493,False,0,0-2 trains,0,1250,304.3,True
+V01159,2026-06-29,2026-06-01,summer,Aktau,dry cargo,Alat,6490.0,6379.3,0.9829,-28.493,False,3,3+ trains,1,607,52.3,True
+V01160,2026-06-29,2026-06-01,summer,Kuryk,ferry,Alat,7800.0,7499.8,0.9615,-28.493,False,0,0-2 trains,0,1785,355.6,True
+V01161,2026-06-30,2026-06-01,summer,Kuryk,ferry,Alat,7250.0,6832.8,0.9425,-28.493,False,4,3+ trains,0,1099,224.3,True
+V01162,2026-07-01,2026-07-01,summer,Kuryk,dry cargo,Alat,3680.0,3606.5,0.98,-28.4,False,0,0-2 trains,0,909,164.0,True
+V01163,2026-07-01,2026-07-01,summer,Aktau,ferry,Alat,7860.0,7618.1,0.9692,-28.4,False,2,0-2 trains,0,884,41.7,False
+V01164,2026-07-02,2026-07-01,summer,Aktau,ferry,Alat,6890.0,5943.7,0.8627,-28.4,False,5,3+ trains,0,664,44.1,False
+V01165,2026-07-02,2026-07-01,summer,Aktau,ferry,Turkmenbashi,7130.0,6589.7,0.9242,-28.4,False,5,3+ trains,0,471,14.5,False
+V01166,2026-07-04,2026-07-01,summer,Aktau,container,Alat,6040.0,1235.0,0.2045,-28.4,False,0,0-2 trains,0,88,26.4,False
+V01167,2026-07-05,2026-07-01,summer,Aktau,dry cargo,Alat,6200.0,3055.4,0.4928,-28.4,False,2,0-2 trains,0,218,7.9,False
+V01168,2026-07-07,2026-07-01,summer,Aktau,dry cargo,Alat,4540.0,2283.6,0.503,-28.4,False,3,3+ trains,0,163,16.5,False
+V01169,2026-07-07,2026-07-01,summer,Kuryk,ferry,Turkmenbashi,6230.0,5853.4,0.9396,-28.4,False,0,0-2 trains,0,1427,,
+V01170,2026-07-07,2026-07-01,summer,Aktau,dry cargo,Alat,4560.0,4315.2,0.9463,-28.4,False,3,3+ trains,0,585,40.9,False
+V01171,2026-07-08,2026-07-01,summer,Aktau,ferry,Alat,6780.0,6493.2,0.9577,-28.4,False,4,3+ trains,0,515,23.7,False
+V01172,2026-07-08,2026-07-01,summer,Aktau,dry cargo,Alat,5940.0,722.8,0.1217,-28.4,False,4,3+ trains,0,52,16.4,False
+V01173,2026-07-08,2026-07-01,summer,Kuryk,dry cargo,Alat,4700.0,4452.0,0.9472,-28.4,False,2,0-2 trains,0,1241,179.2,True
+V01174,2026-07-09,2026-07-01,summer,Aktau,dry cargo,Alat,5990.0,1242.8,0.2075,-28.4,False,1,0-2 trains,0,89,15.2,False
+V01175,2026-07-11,2026-07-01,summer,Aktau,container,Alat,5910.0,2613.0,0.4421,-28.4,False,2,0-2 trains,0,285,32.0,False
+V01176,2026-07-12,2026-07-01,summer,Aktau,dry cargo,Alat,6740.0,5453.6,0.8091,-28.4,False,2,0-2 trains,0,390,22.7,False
+V01177,2026-07-14,2026-07-01,summer,Aktau,dry cargo,Alat,6600.0,2985.4,0.4523,-28.4,False,1,0-2 trains,0,213,28.6,False
+V01178,2026-07-15,2026-07-01,summer,Aktau,dry cargo,Alat,6020.0,3689.2,0.6128,-28.4,False,2,0-2 trains,0,264,27.8,False
+V01179,2026-07-16,2026-07-01,summer,Aktau,ferry,Alat,4840.0,1559.0,0.3221,-28.4,False,1,0-2 trains,0,111,24.5,False
+V01180,2026-07-17,2026-07-01,summer,Aktau,ferry,Alat,6330.0,3538.0,0.5589,-28.4,False,3,3+ trains,0,253,21.2,False
+V01181,2026-07-17,2026-07-01,summer,Kuryk,dry cargo,Alat,3660.0,3557.1,0.9719,-28.4,False,2,0-2 trains,0,2176,326.2,True
+V01182,2026-07-17,2026-07-01,summer,Kuryk,dry cargo,Alat,5420.0,5375.9,0.9919,-28.4,False,2,0-2 trains,0,2560,335.1,True
+V01183,2026-07-19,2026-07-01,summer,Kuryk,dry cargo,Alat,6930.0,6858.4,0.9897,-28.4,False,1,0-2 trains,0,2121,264.6,True
+V01184,2026-07-22,2026-07-01,summer,Aktau,container,Alat,4910.0,1206.5,0.2457,-28.4,False,2,0-2 trains,1,86,9.9,False
+V01185,2026-07-22,2026-07-01,summer,Aktau,ferry,Alat,6570.0,4394.6,0.6689,-28.4,False,2,0-2 trains,1,314,55.8,True
+V01186,2026-07-23,2026-07-01,summer,Kuryk,ferry,Alat,5370.0,5178.0,0.9642,-28.4,False,2,0-2 trains,0,2239,321.8,True
+V01187,2026-07-29,2026-07-01,summer,Aktau,container,Alat,5660.0,5377.8,0.9501,-28.4,False,0,0-2 trains,1,1211,148.9,True
+V01188,2026-07-30,2026-07-01,summer,Aktau,dry cargo,Alat,3190.0,3024.1,0.948,-28.4,False,1,0-2 trains,1,827,172.8,True
+V01189,2026-07-31,2026-07-01,summer,Aktau,dry cargo,Turkmenbashi,5090.0,5045.4,0.9912,-28.4,False,1,0-2 trains,1,796,153.9,True
+V01190,2026-07-31,2026-07-01,summer,Aktau,container,Alat,5250.0,5241.8,0.9984,-28.4,False,1,0-2 trains,1,435,68.5,True
+V01191,2026-08-01,2026-08-01,summer,Aktau,ferry,Turkmenbashi,7960.0,2204.8,0.277,-28.463,False,1,0-2 trains,0,157,25.9,False
+V01192,2026-08-01,2026-08-01,summer,Kuryk,dry cargo,Alat,5300.0,5160.4,0.9737,-28.463,False,1,0-2 trains,0,3329,474.6,True
+V01193,2026-08-03,2026-08-01,summer,Aktau,container,Turkmenbashi,5020.0,1310.0,0.261,-28.463,False,1,0-2 trains,0,94,5.6,False
+V01194,2026-08-03,2026-08-01,summer,Kuryk,ferry,Turkmenbashi,5930.0,5738.4,0.9677,-28.463,False,2,0-2 trains,0,3160,473.8,True
+V01195,2026-08-05,2026-08-01,summer,Aktau,dry cargo,Alat,5520.0,5337.6,0.967,-28.463,False,0,0-2 trains,0,484,33.1,False
+V01196,2026-08-06,2026-08-01,summer,Aktau,dry cargo,Alat,3370.0,3250.4,0.9645,-28.463,False,2,0-2 trains,0,289,33.6,False
+V01197,2026-08-07,2026-08-01,summer,Kuryk,ferry,Alat,7850.0,7713.4,0.9826,-28.463,False,1,0-2 trains,0,3032,497.9,True
+V01198,2026-08-07,2026-08-01,summer,Aktau,container,Turkmenbashi,4760.0,793.0,0.1666,-28.463,False,1,0-2 trains,0,57,35.4,False
+V01199,2026-08-10,2026-08-01,summer,Kuryk,ferry,Alat,5500.0,5427.5,0.9868,-28.463,False,3,3+ trains,0,2909,493.9,True
+V01200,2026-08-11,2026-08-01,summer,Aktau,dry cargo,Turkmenbashi,4960.0,4729.3,0.9535,-28.463,False,3,3+ trains,0,917,95.0,True
+V01201,2026-08-12,2026-08-01,summer,Aktau,dry cargo,Alat,3500.0,3344.6,0.9556,-28.463,False,1,0-2 trains,0,685,76.8,True
+V01202,2026-08-12,2026-08-01,summer,Kuryk,ferry,Alat,5220.0,5109.2,0.9788,-28.463,False,0,0-2 trains,0,2822,468.0,True
+V01203,2026-08-13,2026-08-01,summer,Aktau,dry cargo,Alat,5760.0,502.6,0.0873,-28.463,False,1,0-2 trains,0,36,,
+V01204,2026-08-13,2026-08-01,summer,Aktau,container,Turkmenbashi,6170.0,5738.4,0.93,-28.463,False,1,0-2 trains,0,446,53.0,True
+V01205,2026-08-14,2026-08-01,summer,Kuryk,ferry,Alat,7660.0,7491.4,0.978,-28.463,False,1,0-2 trains,0,2235,394.7,True
+V01207,2026-08-16,2026-08-01,summer,Aktau,ferry,Alat,4520.0,4291.1,0.9494,-28.463,False,3,3+ trains,0,769,60.6,True
+V01208,2026-08-18,2026-08-01,summer,Aktau,container,Alat,4220.0,3996.7,0.9471,-28.463,False,3,3+ trains,0,830,88.2,True
+V01209,2026-08-19,2026-08-01,summer,Aktau,ferry,Alat,5780.0,5535.4,0.9577,-28.463,False,3,3+ trains,0,763,52.2,True
+V01210,2026-08-19,2026-08-01,summer,Kuryk,dry cargo,Alat,3280.0,3167.8,0.9658,-28.463,False,2,0-2 trains,0,2462,437.9,True
+V01211,2026-08-20,2026-08-01,summer,Kuryk,ferry,Turkmenbashi,5200.0,5099.0,0.9806,-28.463,False,0,0-2 trains,0,2455,396.1,True
+V01212,2026-08-20,2026-08-01,summer,Aktau,dry cargo,Alat,5080.0,4802.3,0.9453,-28.463,False,1,0-2 trains,0,453,36.1,False
+V01213,2026-08-21,2026-08-01,summer,Kuryk,ferry,Alat,4640.0,4523.6,0.9749,-28.463,False,2,0-2 trains,0,2189,311.9,True
+V01214,2026-08-22,2026-08-01,summer,Aktau,dry cargo,Alat,5730.0,5411.2,0.9444,-28.463,False,1,0-2 trains,0,455,51.9,True
+V01215,2026-08-23,2026-08-01,summer,Aktau,container,Alat,4500.0,4433.7,0.9853,-28.463,False,4,3+ trains,0,573,33.4,False
+V01216,2026-08-24,2026-08-01,summer,Aktau,dry cargo,Alat,6130.0,4807.9,0.7843,-28.463,False,1,0-2 trains,0,343,28.3,False
+V01217,2026-08-25,2026-08-01,summer,Kuryk,ferry,Alat,4570.0,4568.4,0.9996,-28.463,False,1,0-2 trains,0,2382,372.5,True
+V01218,2026-08-25,2026-08-01,summer,Aktau,container,Alat,4800.0,3838.1,0.7996,-28.463,False,3,3+ trains,0,274,21.9,False
+V01219,2026-08-27,2026-08-01,summer,Aktau,dry cargo,Alat,5890.0,4258.4,0.723,-28.463,False,3,3+ trains,0,304,10.7,False
+V01220,2026-08-29,2026-08-01,summer,Aktau,dry cargo,Alat,4100.0,3961.6,0.9662,-28.463,False,2,0-2 trains,0,295,20.9,False
+V01221,2026-08-29,2026-08-01,summer,Aktau,dry cargo,Alat,4860.0,167.7,0.0345,-28.463,False,2,0-2 trains,0,12,15.2,False
+V01222,2026-08-30,2026-08-01,summer,Kuryk,ferry,Alat,6250.0,5903.8,0.9446,-28.463,False,3,3+ trains,0,2605,386.6,True
+V01223,2026-08-30,2026-08-01,summer,Kuryk,dry cargo,Turkmenbashi,4550.0,4453.5,0.9788,-28.463,False,3,3+ trains,0,2923,453.9,True
+V01224,2026-08-31,2026-08-01,summer,Kuryk,ferry,Alat,7740.0,7446.4,0.9621,-28.463,False,0,0-2 trains,0,2183,325.5,True
+V01225,2026-09-01,2026-09-01,autumn,Aktau,container,Alat,4990.0,4675.5,0.937,-28.557,True,1,0-2 trains,1,382,48.5,True
+V01226,2026-09-03,2026-09-01,autumn,Kuryk,ferry,Alat,5550.0,5318.0,0.9582,-28.557,True,0,0-2 trains,1,1967,,
+V01227,2026-09-04,2026-09-01,autumn,Aktau,container,Alat,4660.0,4391.3,0.9423,-28.557,True,3,3+ trains,1,639,79.9,True
+V01228,2026-09-04,2026-09-01,autumn,Kuryk,dry cargo,Alat,3200.0,3194.8,0.9984,-28.557,True,0,0-2 trains,1,1587,308.2,True
+V01229,2026-09-04,2026-09-01,autumn,Aktau,container,Alat,5180.0,374.2,0.0722,-28.557,True,3,3+ trains,1,117,56.1,True
+V01230,2026-09-05,2026-09-01,autumn,Aktau,dry cargo,Turkmenbashi,3280.0,3258.7,0.9935,-28.557,True,1,0-2 trains,1,299,27.5,False
+V01231,2026-09-07,2026-09-01,autumn,Aktau,container,Alat,6330.0,5203.6,0.8221,-28.557,True,3,3+ trains,1,372,39.7,False
+V01232,2026-09-08,2026-09-01,autumn,Aktau,container,Alat,4670.0,3066.6,0.6567,-28.557,True,2,0-2 trains,0,219,16.2,False
+V01233,2026-09-10,2026-09-01,autumn,Kuryk,ferry,Alat,5100.0,5084.8,0.997,-28.557,True,2,0-2 trains,1,2322,303.7,True
+V01234,2026-09-10,2026-09-01,autumn,Kuryk,dry cargo,Alat,6590.0,6240.8,0.947,-28.557,True,2,0-2 trains,1,2768,368.7,True
+V01235,2026-09-10,2026-09-01,autumn,Aktau,ferry,Alat,4930.0,4775.9,0.9687,-28.557,True,1,0-2 trains,0,497,41.3,False
+V01236,2026-09-11,2026-09-01,autumn,Kuryk,ferry,Alat,5140.0,5131.8,0.9984,-28.557,True,1,0-2 trains,1,1826,199.4,True
+V01237,2026-09-11,2026-09-01,autumn,Kuryk,ferry,Alat,5000.0,4655.6,0.9311,-28.557,True,1,0-2 trains,1,2061,267.1,True
+V01238,2026-09-13,2026-09-01,autumn,Aktau,container,Alat,6150.0,5924.7,0.9634,-28.557,True,0,0-2 trains,0,467,61.5,True
+V01239,2026-09-14,2026-09-01,autumn,Aktau,container,Turkmenbashi,4320.0,4315.7,0.999,-28.557,True,4,3+ trains,0,470,35.0,False
+V01240,2026-09-16,2026-09-01,autumn,Kuryk,ferry,Turkmenbashi,5240.0,5028.8,0.9597,-28.557,True,1,0-2 trains,0,2064,278.3,True
+V01241,2026-09-16,2026-09-01,autumn,Aktau,dry cargo,Alat,4400.0,3774.3,0.8578,-28.557,True,1,0-2 trains,0,270,46.2,False
+V01242,2026-09-17,2026-09-01,autumn,Aktau,dry cargo,Alat,6410.0,3828.2,0.5972,-28.557,True,4,3+ trains,0,273,15.8,False
+V01243,2026-09-17,2026-09-01,autumn,Aktau,dry cargo,Alat,3210.0,3124.3,0.9733,-28.557,True,4,3+ trains,0,497,25.2,False
+V01244,2026-09-20,2026-09-01,autumn,Aktau,ferry,Turkmenbashi,6760.0,2868.4,0.4243,-28.557,True,1,0-2 trains,0,205,28.8,False
+V01245,2026-09-20,2026-09-01,autumn,Aktau,dry cargo,Alat,4620.0,1518.5,0.3287,-28.557,True,1,0-2 trains,0,108,8.4,False
+V01246,2026-09-21,2026-09-01,autumn,Aktau,dry cargo,Alat,5610.0,1632.3,0.291,-28.557,True,3,3+ trains,0,208,13.5,False
+V01247,2026-09-21,2026-09-01,autumn,Kuryk,ferry,Turkmenbashi,4990.0,4933.3,0.9886,-28.557,True,2,0-2 trains,1,2517,,
+V01249,2026-09-24,2026-09-01,autumn,Kuryk,ferry,Alat,7230.0,7145.5,0.9883,-28.557,True,1,0-2 trains,1,1967,316.5,True
+V01250,2026-09-24,2026-09-01,autumn,Kuryk,ferry,Alat,5800.0,5487.4,0.9461,-28.557,True,1,0-2 trains,1,2474,385.4,True
+V01251,2026-09-24,2026-09-01,autumn,Aktau,container,Turkmenbashi,4810.0,1476.9,0.307,-28.557,True,3,3+ trains,0,309,31.5,False
+V01252,2026-09-26,2026-09-01,autumn,Aktau,dry cargo,Alat,4230.0,4123.6,0.9748,-28.557,True,2,0-2 trains,1,478,48.8,True
+V01253,2026-09-28,2026-09-01,autumn,Aktau,dry cargo,Alat,3310.0,3276.5,0.9899,-28.557,True,3,3+ trains,1,686,78.2,True
+V01254,2026-09-28,2026-09-01,autumn,Kuryk,ferry,Alat,5220.0,5016.7,0.9611,-28.557,True,1,0-2 trains,1,1950,336.8,True
+V01255,2026-09-29,2026-09-01,autumn,Kuryk,ferry,Alat,5930.0,5838.0,0.9845,-28.557,True,1,0-2 trains,1,1348,241.4,True
+V01256,2026-09-29,2026-09-01,autumn,Kuryk,ferry,Alat,5210.0,4914.0,0.9432,-28.557,True,1,0-2 trains,1,1699,303.1,True
+V01257,2026-09-30,2026-09-01,autumn,Kuryk,ferry,Turkmenbashi,4630.0,4539.1,0.9804,-28.557,True,2,0-2 trains,1,,128.4,True
+V01258,2026-09-30,2026-09-01,autumn,Aktau,container,Alat,5780.0,5338.0,0.9235,-28.557,True,0,0-2 trains,1,381,38.5,False
+V01259,2026-09-30,2026-09-01,autumn,Aktau,container,Alat,4030.0,3751.7,0.9309,-28.557,True,0,0-2 trains,1,649,49.3,True
+V01260,2026-09-30,2026-09-01,autumn,Aktau,dry cargo,Turkmenbashi,3350.0,3325.3,0.9926,-28.557,True,0,0-2 trains,1,887,94.7,True
+V01261,2026-09-30,2026-09-01,autumn,Kuryk,ferry,Alat,5510.0,5266.7,0.9558,-28.557,True,2,0-2 trains,1,1151,208.1,True
+V01262,2026-10-01,2026-10-01,autumn,Aktau,dry cargo,Alat,5050.0,4855.9,0.9616,-28.613,True,4,3+ trains,1,,23.0,False
+V01263,2026-10-01,2026-10-01,autumn,Kuryk,dry cargo,Alat,6000.0,5843.9,0.974,-28.613,True,2,0-2 trains,1,540,56.7,True
+V01264,2026-10-03,2026-10-01,autumn,Kuryk,ferry,Alat,5410.0,5215.5,0.964,-28.613,True,0,0-2 trains,1,427,49.0,True
+V01265,2026-10-04,2026-10-01,autumn,Aktau,dry cargo,Turkmenbashi,6440.0,6247.1,0.97,-28.613,True,,,1,697,53.5,True
+V01266,2026-10-07,2026-10-01,autumn,Aktau,container,Alat,5640.0,5353.1,0.9491,-28.613,True,3,3+ trains,1,846,64.0,True
+V01267,2026-10-07,2026-10-01,autumn,Kuryk,ferry,Alat,7950.0,7461.1,0.9385,-28.613,True,1,0-2 trains,0,539,77.0,True
+V01268,2026-10-07,2026-10-01,autumn,Aktau,dry cargo,Alat,3650.0,3569.6,0.978,-28.613,True,3,3+ trains,1,545,44.4,False
+V01269,2026-10-08,2026-10-01,autumn,Aktau,dry cargo,Turkmenbashi,3550.0,3386.8,0.954,-28.613,True,2,0-2 trains,1,488,49.5,True
+V01270,2026-10-09,2026-10-01,autumn,Aktau,ferry,Turkmenbashi,6820.0,6602.0,0.968,-28.613,True,2,0-2 trains,1,655,48.6,True
+V01271,2026-10-10,2026-10-01,autumn,Aktau,container,Alat,5580.0,5549.1,0.9945,-28.613,True,3,3+ trains,0,497,31.9,False
+V01272,2026-10-12,2026-10-01,autumn,Aktau,container,Alat,5880.0,5700.9,0.9695,-28.613,True,,,0,716,48.1,True
+V01273,2026-10-13,2026-10-01,autumn,Aktau,container,Alat,4900.0,4318.2,0.8813,-28.613,True,3,3+ trains,0,491,41.4,False
+V01274,2026-10-13,2026-10-01,autumn,Kuryk,ferry,Alat,6150.0,6007.3,0.9768,-28.613,True,0,0-2 trains,0,632,95.8,True
+V01275,2026-10-14,2026-10-01,autumn,Aktau,container,Alat,4990.0,4928.9,0.9878,-28.613,True,4,3+ trains,0,717,28.3,False
+V01276,2026-10-14,2026-10-01,autumn,Kuryk,ferry,Turkmenbashi,6070.0,4005.5,0.6599,-28.613,True,3,3+ trains,0,386,62.2,True
+V01277,2026-10-15,2026-10-01,autumn,Aktau,container,Alat,5000.0,1475.6,0.2951,-28.613,True,3,3+ trains,0,196,28.0,False
+V01278,2026-10-15,2026-10-01,autumn,Aktau,container,Alat,5200.0,4962.9,0.9544,-28.613,True,3,3+ trains,0,642,43.4,False
+V01279,2026-10-16,2026-10-01,autumn,Kuryk,ferry,Turkmenbashi,5770.0,2611.8,0.4527,-28.613,True,1,0-2 trains,0,187,45.4,False
+V01280,2026-10-19,2026-10-01,autumn,Kuryk,ferry,Alat,6910.0,3743.5,0.5418,-28.613,True,1,0-2 trains,0,267,52.3,True
+V01281,2026-10-20,2026-10-01,autumn,Kuryk,ferry,Turkmenbashi,7720.0,5958.5,0.7718,-28.613,True,3,3+ trains,0,426,23.3,False
+V01282,2026-10-21,2026-10-01,autumn,Kuryk,ferry,Turkmenbashi,5930.0,2710.5,0.4571,-28.613,True,2,0-2 trains,0,,17.6,False
+V01283,2026-10-21,2026-10-01,autumn,Aktau,dry cargo,Alat,3120.0,2998.9,0.9612,-28.613,True,3,3+ trains,1,1481,143.7,True
+V01284,2026-10-24,2026-10-01,autumn,Aktau,ferry,Alat,5410.0,5228.7,0.9665,-28.613,True,0,0-2 trains,0,2058,193.4,True
+V01285,2026-10-24,2026-10-01,autumn,Kuryk,ferry,Alat,5290.0,5197.5,0.9825,-28.613,True,6,3+ trains,0,862,44.0,False
+V01286,2026-10-28,2026-10-01,autumn,Aktau,dry cargo,Turkmenbashi,5880.0,5824.5,0.9906,-28.613,True,3,3+ trains,1,2442,294.8,True
+V01287,2026-10-30,2026-10-01,autumn,Kuryk,ferry,Alat,7360.0,7087.3,0.9629,-28.613,True,2,0-2 trains,0,1511,157.3,True

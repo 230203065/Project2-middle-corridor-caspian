@@ -1,0 +1,19 @@
+column,meaning,type,unit,allowed_range,missing_value_code
+voyage_id,Synthetic voyage number (no vessel names),text (ID),-,"V00001-V01287, unique",never missing
+departure_date,Day the vessel left the port,date,YYYY-MM-DD,2023-01-01 to 2026-10-31,never missing (bad dates dropped)
+month,First day of the departure month (join key to sea level),date,YYYY-MM-DD,2023-01 to 2026-10,never missing
+season,Season of the departure date,categorical,-,winter/spring/summer/autumn,never missing
+port,KTZ port of loading,categorical,-,"Aktau, Kuryk",never missing
+vessel_type,Type of vessel,categorical,-,"ferry, dry cargo, container",never missing
+destination,Port of discharge across the Caspian,categorical,-,"Alat (Port of Baku), Turkmenbashi",never missing
+design_deadweight_t,Vessel deadweight by design,numeric,tonnes,"3,000-8,000",rows without it dropped
+cargo_loaded_t,Cargo actually loaded,numeric,tonnes,> 0 and <= 1.05 x deadweight,never missing
+load_factor,cargo_loaded_t / design_deadweight_t (test 1 outcome),numeric,share,0-1.05,never missing
+sea_level_m,"REAL monthly mean Caspian level, G-REALM altimetry",numeric,"metres, EGM2008",-28.9 to -28.0,never missing
+low_water_month,Month level below study-period median (test 1 groups),boolean,-,True/False,never missing
+trains_arrived_that_day,Rail trains that arrived at the port on the departure day,integer,trains/day,0-12,empty cell = not recorded
+train_group,0-2 trains vs 3+ trains (test 2 groups),categorical,-,"0-2 trains, 3+ trains",empty cell = trains not recorded
+storm_days_prev7,Port closure days for storm in the 7 days before departure,integer,days,0-7,never missing
+containers_waiting,"Cargo in the port yard at departure, TEU-equivalent (14 t = 1 TEU)",integer,TEU,>= 0,empty cell = not recorded
+wait_hours,Tonnage-weighted hours the loaded cargo waited in port (TARGET),numeric,hours,0-744,empty cell = not recorded / invalid
+wait_over_48h,wait_hours > 48 (test 2 outcome),boolean,-,True/False,empty cell when wait_hours missing
